@@ -1,0 +1,26 @@
+{
+  "repo": "Ahmadarjan1/beoutq-v9",
+  "items": [
+    {
+      "type": "ota",
+      "name": "beoutQ_B9S2X_V9_OTA.zip",
+      "version": "v9.0 (2026-12-18)",
+      "url": "https://github.com/Ahmadarjan1/beoutq-v9/releases/download/v9.0/beoutQ_B9S2X_V9_OTA.zip",
+      "sha256": "0ea3b1b7635b4f3cbdf38507f0862cc5e6ef7f36a39312f1257c4f2b83fe5bb2"
+    },
+    {
+      "type": "softcam",
+      "name": "SoftCam.Key",
+      "version": "2026-12-18",
+      "url": "https://raw.githubusercontent.com/Ahmadarjan1/beoutq-v9/main/SoftCam.Key",
+      "sha256": "b96b6e2633eda323838773763490a265d915db2d781839081dbed206a00a1fc5"
+    },
+    {
+      "type": "picons",
+      "name": "picons_transparent.tar",
+      "version": "6422 Picons",
+      "url": "https://github.com/Ahmadarjan1/beoutq-v9/releases/download/v9.0/picons_transparent.tar",
+      "sha256": "f9fe087bcee9221f2d96d12fe6baaa37ad356cdb3d5dec8b09a4aa44576e7c95"
+    }
+  ]
+}
