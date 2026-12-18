@@ -1,0 +1,59 @@
+{
+  "repo": "Ahmadarjan1/beoutq-v9",
+  "apps": [
+    {
+      "name": "SmartTube (YouTube TV)",
+      "pkg": "org.smarttube.stable",
+      "category": "Video",
+      "version": "Latest",
+      "size": "28 MB",
+      "desc": "يوتيوب بدون إعلانات لأجهزة أندرويد TV",
+      "url": "https://github.com/yuliskov/SmartTube/releases/latest/download/SmartTube_stable_armeabi-v7a.apk"
+    },
+    {
+      "name": "Aptoide TV",
+      "pkg": "cm.aptoidetv.pt",
+      "category": "Store",
+      "version": "5.1.2",
+      "size": "18 MB",
+      "desc": "متجر تطبيقات أندرويد TV المفتوح",
+      "url": "https://github.com/Ahmadarjan1/beoutq-v9/releases/download/v9.0/AptoideTV.apk"
+    },
+    {
+      "name": "X-plore File Manager",
+      "pkg": "com.lonelycatgames.Xplore",
+      "category": "Tools",
+      "version": "4.38",
+      "size": "12 MB",
+      "desc": "مدير ملفات احترافي للشبكة و USB",
+      "url": "https://github.com/Ahmadarjan1/beoutq-v9/releases/download/v9.0/Xplore.apk"
+    },
+    {
+      "name": "VLC for Android TV",
+      "pkg": "org.videolan.vlc",
+      "category": "Media",
+      "version": "3.5.4",
+      "size": "34 MB",
+      "desc": "مشغّل وسائط و IPTV شامل",
+      "url": "https://github.com/Ahmadarjan1/beoutq-v9/releases/download/v9.0/VLC_TV.apk"
+    },
+    {
+      "name": "TiviMate IPTV",
+      "pkg": "ar.tvplayer.tv",
+      "category": "IPTV",
+      "version": "5.1",
+      "size": "16 MB",
+      "desc": "أفضل مشغّل قوائم IPTV و Xtream",
+      "url": "https://github.com/Ahmadarjan1/beoutq-v9/releases/download/v9.0/TiviMate.apk"
+    },
+    {
+      "name": "IPTV Smarters Pro",
+      "pkg": "com.nst.iptvsmarterstvbox",
+      "category": "IPTV",
+      "version": "4.0",
+      "size": "22 MB",
+      "desc": "مشغّل IPTV الشهير بالواجهة العربية",
+      "url": "https://github.com/Ahmadarjan1/beoutq-v9/releases/download/v9.0/SmartersPro.apk"
+    }
+  ]
+}
