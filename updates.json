@@ -5,7 +5,7 @@
       "name": "beoutQ V9 Update v1.0",
       "version": "1.0",
       "desc": "beoutQ V9 v1.0 - Shared Auto BISS & Live Feeds",
-      "url": "https://github.com/Ahmadarjan1/beoutq-v9/releases/download/v1.0/beoutq_v9_1.0.b9ota",
+      "url": "https://github.com/Ahmadarjan1/beoutq-v9/releases/download/v9.0/beoutq_v9_1.0.b9ota",
       "sha256": "8f1c4820ccac90c80b19d508ef4a171981df853d6ccbd14d82d23aa7f7e8d12d",
       "size": 1279990
     },
@@ -14,6 +14,12 @@
       "name": "SoftCam.Key (Shared BISS)",
       "desc": "تحديث شفرات BISS التشاركية الفورية",
       "url": "https://beoutq-biss.ahmadalarjan2.workers.dev/SoftCam.Key"
+    },
+    {
+      "type": "picons",
+      "name": "Transparent Picons",
+      "desc": "بيكونات القنوات الشفافة",
+      "url": "https://github.com/Ahmadarjan1/beoutq-v9/releases/download/v9.0/picons_transparent.tar"
     }
   ]
 }
