@@ -1,0 +1,64 @@
+{
+  "apps": [
+    {
+      "name": "MovieBox TV",
+      "pkg": "com.moviebox.tv",
+      "category": "Video",
+      "version": "1.2.3",
+      "size": "79.4 MB",
+      "rating": "4.8",
+      "desc": "تطبيق أفلام ومسلسلات لأجهزة أندرويد TV",
+      "url": "https://github.com/Ahmadarjan1/beoutq-v9/releases/download/v9.0/MovieBoxTV-v1.2.3.1113.03_SIZE83267310.apk",
+      "icon": "",
+      "banner": ""
+    },
+    {
+      "name": "ClipBox",
+      "pkg": "com.clipbox.tv",
+      "category": "Video",
+      "version": "1.6.3.2",
+      "size": "75.1 MB",
+      "rating": "4.7",
+      "desc": "مشاهدة الفيديوهات والأفلام بجودة عالية",
+      "url": "https://github.com/Ahmadarjan1/beoutq-v9/releases/download/v9.0/ClipBox-v1.6.3.2_SIZE78727509.apk",
+      "icon": "",
+      "banner": ""
+    },
+    {
+      "name": "MaxTube TV",
+      "pkg": "com.maxtube.tv",
+      "category": "Video",
+      "version": "1.0.1",
+      "size": "44.7 MB",
+      "rating": "4.8",
+      "desc": "مشغّل يوتيوب مخصص للشاشات وأجهزة التلفاز",
+      "url": "https://github.com/Ahmadarjan1/beoutq-v9/releases/download/v9.0/MaxTubeTv-v1.0.1_SIZE46868194.apk",
+      "icon": "",
+      "banner": ""
+    },
+    {
+      "name": "TCL Channel",
+      "pkg": "com.tcl.channel",
+      "category": "IPTV",
+      "version": "7.3.3",
+      "size": "19.7 MB",
+      "rating": "4.7",
+      "desc": "قنوات بث مباشر ومحتوى ترفيهي مجاني",
+      "url": "https://github.com/Ahmadarjan1/beoutq-v9/releases/download/v9.0/TCL.Channel-v7.3.3.59f57ec.tongjiu.2025121910_SIZE20688510.apk",
+      "icon": "",
+      "banner": ""
+    },
+    {
+      "name": "TV App (base)",
+      "pkg": "com.b9.baseapp",
+      "category": "Apps",
+      "version": "1.0",
+      "size": "37.2 MB",
+      "rating": "4.6",
+      "desc": "تطبيق أندرويد TV مضاف من إصدار v9.0",
+      "url": "https://github.com/Ahmadarjan1/beoutq-v9/releases/download/v9.0/base_.apk",
+      "icon": "",
+      "banner": ""
+    }
+  ]
+}
