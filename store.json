@@ -1,0 +1,76 @@
+{
+  "apps": [
+    {
+      "name": "SmartTube (YouTube TV)",
+      "pkg": "org.smarttube.stable",
+      "category": "Video",
+      "version": "Latest",
+      "size": "28 MB",
+      "rating": "4.9",
+      "desc": "يوتيوب بدون إعلانات لأندرويد TV",
+      "url": "https://github.com/yuliskov/SmartTube/releases/latest/download/SmartTube_stable_armeabi-v7a.apk",
+      "icon": "",
+      "banner": ""
+    },
+    {
+      "name": "Aptoide TV",
+      "pkg": "cm.aptoidetv.pt",
+      "category": "Store",
+      "version": "5.1.2",
+      "size": "18 MB",
+      "rating": "4.7",
+      "desc": "متجر تطبيقات أندرويد TV المفتوح",
+      "url": "https://aptoidtv.en.aptoide.com/app",
+      "icon": "",
+      "banner": ""
+    },
+    {
+      "name": "VLC for Android TV",
+      "pkg": "org.videolan.vlc",
+      "category": "Video",
+      "version": "3.5.4",
+      "size": "34 MB",
+      "rating": "4.8",
+      "desc": "مشغّل وسائط و IPTV شامل لكل الصيغ",
+      "url": "https://raw.githubusercontent.com/Ahmadarjan1/beoutq-v9/main/apps/vlc.apk",
+      "icon": "",
+      "banner": ""
+    },
+    {
+      "name": "TiviMate IPTV",
+      "pkg": "ar.tvplayer.tv",
+      "category": "IPTV",
+      "version": "5.1",
+      "size": "16 MB",
+      "rating": "4.8",
+      "desc": "أفضل مشغّل قوائم IPTV و Xtream",
+      "url": "https://raw.githubusercontent.com/Ahmadarjan1/beoutq-v9/main/apps/tivimate.apk",
+      "icon": "",
+      "banner": ""
+    },
+    {
+      "name": "IPTV Smarters Pro",
+      "pkg": "com.nst.iptvsmarterstvbox",
+      "category": "IPTV",
+      "version": "4.0",
+      "size": "22 MB",
+      "rating": "4.6",
+      "desc": "مشغّل IPTV الشهير بالواجهة العربية",
+      "url": "https://raw.githubusercontent.com/Ahmadarjan1/beoutq-v9/main/apps/smarters.apk",
+      "icon": "",
+      "banner": ""
+    },
+    {
+      "name": "X-plore File Manager",
+      "pkg": "com.lonelycatgames.Xplore",
+      "category": "Tools",
+      "version": "4.38",
+      "size": "12 MB",
+      "rating": "4.8",
+      "desc": "مدير ملفات احترافي للشبكة و USB",
+      "url": "https://raw.githubusercontent.com/Ahmadarjan1/beoutq-v9/main/apps/xplore.apk",
+      "icon": "",
+      "banner": ""
+    }
+  ]
+}
