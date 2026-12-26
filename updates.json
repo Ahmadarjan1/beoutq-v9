@@ -2,12 +2,13 @@
   "items": [
     {
       "type": "ota",
-      "name": "beoutQ V9 Update v1.7",
-      "version": "1.7",
+      "name": "beoutQ V9 Update v1.7 (2026-12-26)",
+      "version": "1.7 · 2026-12-26",
       "desc": "دعم تيونر S2 (M88RS6000) بجانب S2X (M88RS6060) تلقائياً + إصلاح تقطيع قنوات HEVC 1080i50 + نافذة All ECM List (CAID/ECM/ProvID/SID/PMT)",
       "url": "https://raw.githubusercontent.com/Ahmadarjan1/beoutq-v9/main/ota/beoutq_v9_1.7.b9ota",
       "sha256": "e75c6f64e34b34d63ca0a9cfc3109461c86ff49375b31b9329386e5d90cde5fa",
-      "size": 2848630
+      "size": 2848630,
+      "date": "2026-12-26"
     },
     {
       "type": "picons",
