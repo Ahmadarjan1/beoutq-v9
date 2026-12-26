@@ -1,0 +1,278 @@
+================ beoutQ V9 HARDWARE DUMP ================
+Date: 2026-12-26 20:33:42
+Model: S905X
+Device: franklin
+Board: franklin
+Hardware: amlogic
+Product: franklin
+Android: 9 (SDK 28)
+Fingerprint: Amlogic/ampere/ampere:9/PI/20190625:userdebug/release-keys
+Kernel: Linux version 4.9.113 (nayam@ubuntu-bionic-android-reference) (gcc version 6.3.1 20170109 (Linaro GCC 6.3-2017.02) ) #1 SMP PREEMPT Sun May 24 14:41:43 UTC 2020
+DT Compatible: amlogic, Gxl
+DT Model: Amlogic
+Cmdline: 
+
+--- SDIO DEVICES (Wi-Fi) ---
+sdio:0001:1 -> 024c:f179 [RTL8189FTV / 8189FS (SDIO)] | sdio:c07v024CdF179
+
+--- USB DEVICES ---
+1-2 -> 0781:558a | SanDisk Ultra
+
+--- LOADED MODULES (/proc/modules) ---
+8189fs 1703936 0 - Live 0x00000000 (O)
+b9s2x_fe 65536 0 - Live 0x00000000 (O)
+aml_hardware_dmx 131072 1 b9s2x_fe, Live 0x00000000 (O)
+b9wifi 16384 0 - Live 0x00000000 (O)
+btusb 81920 0 - Live 0x00000000 (O)
+rtk_btusb 57344 0 - Live 0x00000000 (O)
+mali 290816 46 - Live 0x00000000 (O)
+encoder 45056 0 - Live 0x00000000 (O)
+amvdec_avs2 176128 0 - Live 0x00000000 (O)
+amvdec_vp9 135168 0 - Live 0x00000000 (O)
+amvdec_vc1 49152 0 - Live 0x00000000 (O)
+amvdec_real 32768 0 - Live 0x00000000 (O)
+amvdec_mmpeg4 32768 0 - Live 0x00000000 (O)
+amvdec_mpeg4 49152 0 - Live 0x00000000 (O)
+amvdec_mmpeg12 40960 0 - Live 0x00000000 (O)
+amvdec_mpeg12 81920 0 - Live 0x00000000 (O)
+amvdec_mmjpeg 24576 0 - Live 0x00000000 (O)
+amvdec_mjpeg 32768 0 - Live 0x00000000 (O)
+amvdec_h265 126976 0 - Live 0x00000000 (O)
+amvdec_h264mvc 49152 0 - Live 0x00000000 (O)
+amvdec_mh264 143360 0 - Live 0x00000000 (O)
+amvdec_h264 110592 0 - Live 0x00000000 (O)
+amvdec_avs 57344 0 - Live 0x00000000 (O)
+stream_input 151552 11 aml_hardware_dmx,amvdec_avs2,amvdec_vp9,amvdec_real,amvdec_mmpeg12,amvdec_mpeg12,amvdec_h265,amvdec_h264mvc,amvdec_mh264,amvdec_h264,amvdec_avs, Live 0x00000000 (O)
+decoder_common 143360 17 encoder,amvdec_avs2,amvdec_vp9,amvdec_vc1,amvdec_real,amvdec_mmpeg4,amvdec_mpeg4,amvdec_mmpeg12,amvdec_mpeg12,amvdec_mmjpeg,amvdec_mjpeg,amvdec_h265,amvdec_h264mvc,amvdec_mh264,amvdec_h264,amvdec_avs,stream_input, Live 0x00000000 (O)
+firmware 24576 18 encoder,amvdec_avs2,amvdec_vp9,amvdec_vc1,amvdec_real,amvdec_mmpeg4,amvdec_mpeg4,amvdec_mmpeg12,amvdec_mpeg12,amvdec_mmjpeg,amvdec_mjpeg,amvdec_h265,amvdec_h264mvc,amvdec_mh264,amvdec_h264,amvdec_avs,stream_input,decoder_common, Live 0x00000000 (O)
+media_clock 36864 12 aml_hardware_dmx,encoder,amvdec_avs2,amvdec_vp9,amvdec_mpeg12,amvdec_h265,amvdec_mh264,amvdec_h264,amvdec_avs,stream_input,decoder_common,firmware, Live 0x00000000 (O)
+tb_detect 20480 0 - Live 0x00000000 (O)
+
+
+--- I2C DEVICES ---
+0-0069 -> m88rs6060
+i2c-0 -> Meson I2C adapter
+
+--- /dev/dvb* & /sys/class/dvb ---
+/dev/dvb0.frontend0
+/dev/dvb0.net2
+/dev/dvb0.dvr2
+/dev/dvb0.demux2
+/dev/dvb0.net1
+/dev/dvb0.dvr1
+/dev/dvb0.demux1
+/dev/dvb0.net0
+/dev/dvb0.dvr0
+/dev/dvb0.demux0
+/dev/dvb0.ca1
+/dev/dvb0.ca0
+/sys/class/dvb/dvb0.ca0
+/sys/class/dvb/dvb0.demux2
+/sys/class/dvb/dvb0.net2
+/sys/class/dvb/dvb0.demux0
+/sys/class/dvb/dvb0.dvr2
+/sys/class/dvb/dvb0.net0
+/sys/class/dvb/dvb0.dvr0
+/sys/class/dvb/dvb0.ca1
+/sys/class/dvb/dvb0.demux1
+/sys/class/dvb/dvb0.net1
+/sys/class/dvb/dvb0.dvr1
+/sys/class/dvb/dvb0.frontend0
+
+--- DEVICE TREE DVB/FE/WIFI NODES ---
+DT:/b9s2x-fe -> compatible=beoutq,b9s2x-fe status=okay
+DT:/defendkey -> compatible=amlogic, defendkey status=okay
+DT:/wifi -> compatible=amlogic, aml_wifi status=okay
+DT:/sdio@d0070000 -> compatible=amlogic, meson-mmc-gxl status=okay
+DT:/dvb -> compatible=amlogic, dvb status=okay
+
+--- MODULE FILES (/vendor/lib/modules & /system/lib/modules) ---
+/vendor/lib/modules/8188eu.ko
+/vendor/lib/modules/8189es.ko
+/vendor/lib/modules/8189fs.ko
+/vendor/lib/modules/8723bs.ko
+/vendor/lib/modules/8723bu.ko
+/vendor/lib/modules/8723ds.ko
+/vendor/lib/modules/8723du.ko
+/vendor/lib/modules/8822bs.ko
+/vendor/lib/modules/8822bu.ko
+/vendor/lib/modules/8822cs.ko
+/vendor/lib/modules/aml_hardware_dmx.ko
+/vendor/lib/modules/amvdec_avs.ko
+/vendor/lib/modules/amvdec_avs2.ko
+/vendor/lib/modules/amvdec_h264.ko
+/vendor/lib/modules/amvdec_h264mvc.ko
+/vendor/lib/modules/amvdec_h265.ko
+/vendor/lib/modules/amvdec_mh264.ko
+/vendor/lib/modules/amvdec_mjpeg.ko
+/vendor/lib/modules/amvdec_mmjpeg.ko
+/vendor/lib/modules/amvdec_mmpeg12.ko
+/vendor/lib/modules/amvdec_mmpeg4.ko
+/vendor/lib/modules/amvdec_mpeg12.ko
+/vendor/lib/modules/amvdec_mpeg4.ko
+/vendor/lib/modules/amvdec_real.ko
+/vendor/lib/modules/amvdec_vc1.ko
+/vendor/lib/modules/amvdec_vp9.ko
+/vendor/lib/modules/b9s2x-fe.ko
+/vendor/lib/modules/b9wifi.ko
+/vendor/lib/modules/bcmdhd.ko
+/vendor/lib/modules/btmtksdio.ko
+/vendor/lib/modules/btusb.ko
+/vendor/lib/modules/decoder_common.ko
+/vendor/lib/modules/dhd.ko
+/vendor/lib/modules/encoder.ko
+/vendor/lib/modules/firmware.ko
+/vendor/lib/modules/mali.ko
+/vendor/lib/modules/media_clock.ko
+/vendor/lib/modules/modules.alias
+/vendor/lib/modules/modules.dep
+/vendor/lib/modules/mt7601usta.ko
+/vendor/lib/modules/mt7603usta.ko
+/vendor/lib/modules/mtprealloc.ko
+/vendor/lib/modules/rtk_btusb.ko
+/vendor/lib/modules/ssv6051.ko
+/vendor/lib/modules/ssv6x5x.ko
+/vendor/lib/modules/ssv_hwif_ctrl.ko
+/vendor/lib/modules/stream_input.ko
+/vendor/lib/modules/tb_detect.ko
+/vendor/lib/modules/vpu.ko
+/vendor/lib/modules/wlan_6174.ko
+/vendor/lib/modules/wlan_9377.ko
+/vendor/lib/modules/wlan_mt76x8_sdio.ko
+/vendor/lib/modules/wlan_mt76x8_usb.ko
+/system/vendor/lib/modules/8188eu.ko
+/system/vendor/lib/modules/8189es.ko
+/system/vendor/lib/modules/8189fs.ko
+/system/vendor/lib/modules/8723bs.ko
+/system/vendor/lib/modules/8723bu.ko
+/system/vendor/lib/modules/8723ds.ko
+/system/vendor/lib/modules/8723du.ko
+/system/vendor/lib/modules/8822bs.ko
+/system/vendor/lib/modules/8822bu.ko
+/system/vendor/lib/modules/8822cs.ko
+/system/vendor/lib/modules/aml_hardware_dmx.ko
+/system/vendor/lib/modules/amvdec_avs.ko
+/system/vendor/lib/modules/amvdec_avs2.ko
+/system/vendor/lib/modules/amvdec_h264.ko
+/system/vendor/lib/modules/amvdec_h264mvc.ko
+/system/vendor/lib/modules/amvdec_h265.ko
+/system/vendor/lib/modules/amvdec_mh264.ko
+/system/vendor/lib/modules/amvdec_mjpeg.ko
+/system/vendor/lib/modules/amvdec_mmjpeg.ko
+/system/vendor/lib/modules/amvdec_mmpeg12.ko
+/system/vendor/lib/modules/amvdec_mmpeg4.ko
+/system/vendor/lib/modules/amvdec_mpeg12.ko
+/system/vendor/lib/modules/amvdec_mpeg4.ko
+/system/vendor/lib/modules/amvdec_real.ko
+/system/vendor/lib/modules/amvdec_vc1.ko
+/system/vendor/lib/modules/amvdec_vp9.ko
+/system/vendor/lib/modules/b9s2x-fe.ko
+/system/vendor/lib/modules/b9wifi.ko
+/system/vendor/lib/modules/bcmdhd.ko
+/system/vendor/lib/modules/btmtksdio.ko
+/system/vendor/lib/modules/btusb.ko
+/system/vendor/lib/modules/decoder_common.ko
+/system/vendor/lib/modules/dhd.ko
+/system/vendor/lib/modules/encoder.ko
+/system/vendor/lib/modules/firmware.ko
+/system/vendor/lib/modules/mali.ko
+/system/vendor/lib/modules/media_clock.ko
+/system/vendor/lib/modules/modules.alias
+/system/vendor/lib/modules/modules.dep
+/system/vendor/lib/modules/mt7601usta.ko
+/system/vendor/lib/modules/mt7603usta.ko
+/system/vendor/lib/modules/mtprealloc.ko
+/system/vendor/lib/modules/rtk_btusb.ko
+/system/vendor/lib/modules/ssv6051.ko
+/system/vendor/lib/modules/ssv6x5x.ko
+/system/vendor/lib/modules/ssv_hwif_ctrl.ko
+/system/vendor/lib/modules/stream_input.ko
+/system/vendor/lib/modules/tb_detect.ko
+/system/vendor/lib/modules/vpu.ko
+/system/vendor/lib/modules/wlan_6174.ko
+/system/vendor/lib/modules/wlan_9377.ko
+/system/vendor/lib/modules/wlan_mt76x8_sdio.ko
+/system/vendor/lib/modules/wlan_mt76x8_usb.ko
+
+--- DMESG (Wi-Fi / DVB / Tuner / Fe) ---
+[   66.335031] <38>[   66.335031@0] type=1400 audit(1798305241.568:1176): avc: denied { transfer } for pid=6260 comm="droid.bluetooth" scontext=u:r:zygote:s0 tcontext=u:r:system_server:s0 tclass=binder permissive=1
+[   66.555869] <38>[   66.555869@1] type=1400 audit(1798305245.976:1194): avc: denied { transfer } for pid=3130 comm="android.io" scontext=u:r:system_server:s0 tcontext=u:r:zygote:s0 tclass=binder permissive=1
+[   72.543298] <6>[   72.543298@1] aml_wifi wifi: [wifi_power_ioctl] ioctl Set sdio wifi power down!
+[   72.543685] <6>[   72.543685@1] aml_wifi wifi: [wifi_power_ioctl] ioctl Set sdio wifi power down!
+[   72.779942] <38>[   72.779942@0] type=1400 audit(1798305252.192:1305): avc: denied { transfer } for pid=6814 comm="AdapterState" scontext=u:r:zygote:s0 tcontext=u:r:system_server:s0 tclass=binder permissive=1
+[   72.780169] <38>[   72.780169@0] type=1400 audit(1798305252.192:1305): avc: denied { transfer } for pid=6814 comm="AdapterState" scontext=u:r:zygote:s0 tcontext=u:r:system_server:s0 tclass=binder permissive=1
+[   72.780198] <38>[   72.780198@0] type=1400 audit(1798305252.200:1306): avc: denied { transfer } for pid=3130 comm="Binder:3130_9" scontext=u:r:system_server:s0 tcontext=u:r:zygote:s0 tclass=binder permissive=1
+[   72.802011] <6>[   72.802011@3] aml_wifi wifi: [usb_power_control] Set WiFi power on !
+[   72.804327] <38>[   72.804327@1] type=1400 audit(1798305252.200:1306): avc: denied { transfer } for pid=3130 comm="Binder:3130_9" scontext=u:r:system_server:s0 tcontext=u:r:zygote:s0 tclass=binder permissive=1
+[   73.003619] <6>[   73.003619@3] aml_wifi wifi: [pci_reinit] pci wifi reinit!
+[   73.003631] <6>[   73.003631@3] aml_wifi wifi: [wifi_power_ioctl] Set sdio wifi power up!
+[   73.003759] <6>[   73.003759@3] aml_wifi wifi: [wifi_power_ioctl] wifi interface dev type: sdio, length = 4
+[   73.015534] <4>[   73.015534@3] 8189fs: disagrees about version of symbol skb_pull
+[   73.015702] <4>[   73.015702@3] 8189fs: disagrees about version of symbol __cfg80211_alloc_event_skb
+[   73.015717] <4>[   73.015717@3] 8189fs: disagrees about version of symbol wiphy_register
+[   73.015740] <4>[   73.015740@3] 8189fs: disagrees about version of symbol cfg80211_remain_on_channel_expired
+[   73.015772] <4>[   73.015772@3] 8189fs: disagrees about version of symbol __netdev_alloc_skb
+[   73.015788] <4>[   73.015788@3] 8189fs: disagrees about version of symbol sdio_f0_readb
+[   73.015820] <4>[   73.015820@3] 8189fs: disagrees about version of symbol cfg80211_vendor_cmd_reply
+[   73.015829] <4>[   73.015829@3] 8189fs: disagrees about version of symbol sdio_f0_writeb
+[   73.015851] <4>[   73.015851@3] 8189fs: disagrees about version of symbol cfg80211_del_sta_sinfo
+[   73.015876] <4>[   73.015876@3] 8189fs: disagrees about version of symbol wiphy_unregister
+[   73.015912] <4>[   73.015912@3] 8189fs: disagrees about version of symbol cfg80211_connect_bss
+[   73.015940] <4>[   73.015940@3] 8189fs: disagrees about version of symbol __pskb_pull_tail
+[   73.016004] <4>[   73.016004@3] 8189fs: disagrees about version of symbol cfg80211_ch_switch_notify
+[   73.016051] <4>[   73.016051@3] 8189fs: disagrees about version of symbol skb_clone
+[   73.016086] <4>[   73.016086@3] 8189fs: disagrees about version of symbol cfg80211_ready_on_channel
+[   73.016102] <4>[   73.016102@3] 8189fs: disagrees about version of symbol __ieee80211_get_channel
+[   73.016112] <4>[   73.016112@3] 8189fs: disagrees about version of symbol skb_put
+[   73.016123] <4>[   73.016123@3] 8189fs: disagrees about version of symbol sdio_disable_func
+[   73.016133] <4>[   73.016133@3] 8189fs: disagrees about version of symbol sdio_readsb
+[   73.016189] <4>[   73.016189@3] 8189fs: disagrees about version of symbol sdio_unregister_driver
+[   73.016197] <4>[   73.016197@3] 8189fs: disagrees about version of symbol sdio_readl
+[   73.016211] <4>[   73.016211@3] 8189fs: disagrees about version of symbol wiphy_free
+[   73.016225] <4>[   73.016225@3] 8189fs: disagrees about version of symbol wiphy_new_nm
+[   73.016234] <4>[   73.016234@3] 8189fs: disagrees about version of symbol cfg80211_get_bss
+[   73.016254] <4>[   73.016254@3] 8189fs: disagrees about version of symbol sdio_readw
+[   73.016279] <4>[   73.016279@3] 8189fs: disagrees about version of symbol sdio_claim_host
+[   73.016300] <4>[   73.016300@3] 8189fs: disagrees about version of symbol __cfg80211_send_event_skb
+[   73.016309] <4>[   73.016309@3] 8189fs: disagrees about version of symbol init_net
+[   73.016339] <4>[   73.016339@3] 8189fs: disagrees about version of symbol cfg80211_disconnected
+[   73.016357] <4>[   73.016357@3] 8189fs: disagrees about version of symbol cfg80211_michael_mic_failure
+[   73.016364] <4>[   73.016364@3] 8189fs: disagrees about version of symbol skb_dequeue
+[   73.016384] <4>[   73.016384@3] 8189fs: disagrees about version of symbol cfg80211_ibss_joined
+[   73.016396] <4>[   73.016396@3] 8189fs: disagrees about version of symbol skb_copy_bits
+[   73.016414] <4>[   73.016414@3] 8189fs: disagrees about version of symbol skb_copy
+[   73.016485] <4>[   73.016485@3] 8189fs: disagrees about version of symbol netif_carrier_off
+[   73.016506] <4>[   73.016506@3] 8189fs: disagrees about version of symbol sdio_register_driver
+[   73.016520] <4>[   73.016520@3] 8189fs: disagrees about version of symbol sdio_readb
+[   73.016543] <4>[   73.016543@3] 8189fs: disagrees about version of symbol sdio_claim_irq
+[   73.016550] <4>[   73.016550@3] 8189fs: disagrees about version of symbol cfg80211_scan_done
+[   73.016575] <4>[   73.016575@3] 8189fs: disagrees about version of symbol cfg80211_roamed
+[   73.016581] <4>[   73.016581@3] 8189fs: disagrees about version of symbol cfg80211_put_bss
+[   73.016589] <4>[   73.016589@3] 8189fs: disagrees about version of symbol sdio_writesb
+[   73.016595] <4>[   73.016595@3] 8189fs: disagrees about version of symbol sdio_memcpy_toio
+[   73.016606] <4>[   73.016606@3] 8189fs: disagrees about version of symbol sdio_enable_func
+[   73.016644] <4>[   73.016644@3] 8189fs: disagrees about version of symbol skb_trim
+[   73.016661] <4>[   73.016661@3] 8189fs: disagrees about version of symbol dev_err
+[   73.016680] <4>[   73.016680@3] 8189fs: disagrees about version of symbol skb_push
+[   73.016689] <4>[   73.016689@3] 8189fs: disagrees about version of symbol sdio_set_block_size
+[   73.016718] <4>[   73.016718@3] 8189fs: disagrees about version of symbol cfg80211_unlink_bss
+[   73.016724] <4>[   73.016724@3] 8189fs: disagrees about version of symbol netif_carrier_on
+[   73.016761] <4>[   73.016761@3] 8189fs: disagrees about version of symbol cfg80211_inform_bss_frame_data
+[   73.016775] <4>[   73.016775@3] 8189fs: disagrees about version of symbol sdio_get_host_pm_caps
+[   73.016784] <4>[   73.016784@3] 8189fs: disagrees about version of symbol sdio_set_host_pm_flags
+[   73.016791] <4>[   73.016791@3] 8189fs: disagrees about version of symbol cfg80211_new_sta
+[   73.016796] <4>[   73.016796@3] 8189fs: disagrees about version of symbol alloc_etherdev_mqs
+[   73.016804] <4>[   73.016804@3] 8189fs: disagrees about version of symbol sdio_release_irq
+[   73.016832] <4>[   73.016832@3] 8189fs: disagrees about version of symbol sdio_release_host
+[   73.016840] <4>[   73.016840@3] 8189fs: disagrees about version of symbol __pskb_copy_fclone
+[   73.016852] <4>[   73.016852@3] 8189fs: disagrees about version of symbol __cfg80211_alloc_reply_skb
+[   73.016864] <4>[   73.016864@3] 8189fs: disagrees about version of symbol cfg80211_rx_mgmt
+[   73.016869] <4>[   73.016869@3] 8189fs: disagrees about version of symbol sdio_memcpy_fromio
+[   73.016883] <4>[   73.016883@3] 8189fs: disagrees about version of symbol wiphy_apply_custom_regulatory
+[   73.016888] <4>[   73.016888@3] 8189fs: disagrees about version of symbol sdio_writeb
+[   73.016908] <4>[   73.016908@3] 8189fs: disagrees about version of symbol sdio_writel
+[   73.016913] <4>[   73.016913@3] 8189fs: disagrees about version of symbol cfg80211_mgmt_tx_status
+[   73.016921] <4>[   73.016921@3] 8189fs: disagrees about version of symbol skb_queue_tail
+[   73.016937] <4>[   73.016937@3] 8189fs: disagrees about version of symbol sdio_writew
+[   73.016953] <4>[   73.016953@3] 8189fs: disagrees about version of symbol eth_type_trans
+
