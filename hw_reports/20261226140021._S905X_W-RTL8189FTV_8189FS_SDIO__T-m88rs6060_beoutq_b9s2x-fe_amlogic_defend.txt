@@ -1,0 +1,276 @@
+================ beoutQ V9 HARDWARE DUMP ================
+Date: 2026-12-26 17:00:03
+Model: S905X
+Device: franklin
+Board: franklin
+Hardware: amlogic
+Product: franklin
+Android: 9 (SDK 28)
+Fingerprint: Amlogic/ampere/ampere:9/PI/20190625:userdebug/release-keys
+Kernel: Linux version 4.9.113 (nayam@ubuntu-bionic-android-reference) (gcc version 6.3.1 20170109 (Linaro GCC 6.3-2017.02) ) #1 SMP PREEMPT Sun May 24 14:41:43 UTC 2020
+DT Compatible: amlogic, Gxl
+DT Model: Amlogic
+Cmdline: 
+
+--- SDIO DEVICES (Wi-Fi) ---
+sdio:0001:1 -> 024c:f179 [RTL8189FTV / 8189FS (SDIO)] | sdio:c07v024CdF179
+
+--- USB DEVICES ---
+
+--- LOADED MODULES (/proc/modules) ---
+b9s2x_fe 40960 0 - Live 0x00000000 (O)
+aml_hardware_dmx 131072 2 b9s2x_fe, Live 0x00000000 (O)
+b9wifi 16384 0 - Live 0x00000000 (O)
+btusb 81920 0 - Live 0x00000000 (O)
+rtk_btusb 57344 0 - Live 0x00000000 (O)
+mali 290816 16 - Live 0x00000000 (O)
+encoder 45056 0 - Live 0x00000000 (O)
+amvdec_avs2 176128 0 - Live 0x00000000 (O)
+amvdec_vp9 135168 0 - Live 0x00000000 (O)
+amvdec_vc1 49152 0 - Live 0x00000000 (O)
+amvdec_real 32768 0 - Live 0x00000000 (O)
+amvdec_mmpeg4 32768 0 - Live 0x00000000 (O)
+amvdec_mpeg4 49152 0 - Live 0x00000000 (O)
+amvdec_mmpeg12 40960 0 - Live 0x00000000 (O)
+amvdec_mpeg12 81920 0 - Live 0x00000000 (O)
+amvdec_mmjpeg 24576 0 - Live 0x00000000 (O)
+amvdec_mjpeg 32768 0 - Live 0x00000000 (O)
+amvdec_h265 126976 0 - Live 0x00000000 (O)
+amvdec_h264mvc 49152 0 - Live 0x00000000 (O)
+amvdec_mh264 143360 0 - Live 0x00000000 (O)
+amvdec_h264 110592 0 - Live 0x00000000 (O)
+amvdec_avs 57344 0 - Live 0x00000000 (O)
+stream_input 151552 13 aml_hardware_dmx,amvdec_avs2,amvdec_vp9,amvdec_real,amvdec_mmpeg12,amvdec_mpeg12,amvdec_h265,amvdec_h264mvc,amvdec_mh264,amvdec_h264,amvdec_avs, Live 0x00000000 (O)
+decoder_common 143360 17 encoder,amvdec_avs2,amvdec_vp9,amvdec_vc1,amvdec_real,amvdec_mmpeg4,amvdec_mpeg4,amvdec_mmpeg12,amvdec_mpeg12,amvdec_mmjpeg,amvdec_mjpeg,amvdec_h265,amvdec_h264mvc,amvdec_mh264,amvdec_h264,amvdec_avs,stream_input, Live 0x00000000 (O)
+firmware 24576 18 encoder,amvdec_avs2,amvdec_vp9,amvdec_vc1,amvdec_real,amvdec_mmpeg4,amvdec_mpeg4,amvdec_mmpeg12,amvdec_mpeg12,amvdec_mmjpeg,amvdec_mjpeg,amvdec_h265,amvdec_h264mvc,amvdec_mh264,amvdec_h264,amvdec_avs,stream_input,decoder_common, Live 0x00000000 (O)
+media_clock 36864 12 aml_hardware_dmx,encoder,amvdec_avs2,amvdec_vp9,amvdec_mpeg12,amvdec_h265,amvdec_mh264,amvdec_h264,amvdec_avs,stream_input,decoder_common,firmware, Live 0x00000000 (O)
+tb_detect 20480 0 - Live 0x00000000 (O)
+
+
+--- I2C DEVICES ---
+0-0069 -> m88rs6060
+i2c-0 -> Meson I2C adapter
+
+--- /dev/dvb* & /sys/class/dvb ---
+/dev/dvb0.frontend0
+/dev/dvb0.net2
+/dev/dvb0.dvr2
+/dev/dvb0.demux2
+/dev/dvb0.net1
+/dev/dvb0.dvr1
+/dev/dvb0.demux1
+/dev/dvb0.net0
+/dev/dvb0.dvr0
+/dev/dvb0.demux0
+/dev/dvb0.ca1
+/dev/dvb0.ca0
+/sys/class/dvb/dvb0.ca0
+/sys/class/dvb/dvb0.demux2
+/sys/class/dvb/dvb0.net2
+/sys/class/dvb/dvb0.demux0
+/sys/class/dvb/dvb0.dvr2
+/sys/class/dvb/dvb0.net0
+/sys/class/dvb/dvb0.dvr0
+/sys/class/dvb/dvb0.ca1
+/sys/class/dvb/dvb0.demux1
+/sys/class/dvb/dvb0.net1
+/sys/class/dvb/dvb0.dvr1
+/sys/class/dvb/dvb0.frontend0
+
+--- DEVICE TREE DVB/FE/WIFI NODES ---
+DT:/b9s2x-fe -> compatible=beoutq,b9s2x-fe status=okay
+DT:/defendkey -> compatible=amlogic, defendkey status=okay
+DT:/wifi -> compatible=amlogic, aml_wifi status=okay
+DT:/sdio@d0070000 -> compatible=amlogic, meson-mmc-gxl status=okay
+DT:/dvb -> compatible=amlogic, dvb status=okay
+
+--- MODULE FILES (/vendor/lib/modules & /system/lib/modules) ---
+/vendor/lib/modules/8188eu.ko
+/vendor/lib/modules/8189es.ko
+/vendor/lib/modules/8189fs.ko
+/vendor/lib/modules/8723bs.ko
+/vendor/lib/modules/8723bu.ko
+/vendor/lib/modules/8723ds.ko
+/vendor/lib/modules/8723du.ko
+/vendor/lib/modules/8822bs.ko
+/vendor/lib/modules/8822bu.ko
+/vendor/lib/modules/8822cs.ko
+/vendor/lib/modules/aml_hardware_dmx.ko
+/vendor/lib/modules/amvdec_avs.ko
+/vendor/lib/modules/amvdec_avs2.ko
+/vendor/lib/modules/amvdec_h264.ko
+/vendor/lib/modules/amvdec_h264mvc.ko
+/vendor/lib/modules/amvdec_h265.ko
+/vendor/lib/modules/amvdec_mh264.ko
+/vendor/lib/modules/amvdec_mjpeg.ko
+/vendor/lib/modules/amvdec_mmjpeg.ko
+/vendor/lib/modules/amvdec_mmpeg12.ko
+/vendor/lib/modules/amvdec_mmpeg4.ko
+/vendor/lib/modules/amvdec_mpeg12.ko
+/vendor/lib/modules/amvdec_mpeg4.ko
+/vendor/lib/modules/amvdec_real.ko
+/vendor/lib/modules/amvdec_vc1.ko
+/vendor/lib/modules/amvdec_vp9.ko
+/vendor/lib/modules/b9s2x-fe.ko
+/vendor/lib/modules/b9wifi.ko
+/vendor/lib/modules/bcmdhd.ko
+/vendor/lib/modules/btmtksdio.ko
+/vendor/lib/modules/btusb.ko
+/vendor/lib/modules/decoder_common.ko
+/vendor/lib/modules/dhd.ko
+/vendor/lib/modules/encoder.ko
+/vendor/lib/modules/firmware.ko
+/vendor/lib/modules/mali.ko
+/vendor/lib/modules/media_clock.ko
+/vendor/lib/modules/modules.alias
+/vendor/lib/modules/modules.dep
+/vendor/lib/modules/mt7601usta.ko
+/vendor/lib/modules/mt7603usta.ko
+/vendor/lib/modules/mtprealloc.ko
+/vendor/lib/modules/rtk_btusb.ko
+/vendor/lib/modules/ssv6051.ko
+/vendor/lib/modules/ssv6x5x.ko
+/vendor/lib/modules/ssv_hwif_ctrl.ko
+/vendor/lib/modules/stream_input.ko
+/vendor/lib/modules/tb_detect.ko
+/vendor/lib/modules/vpu.ko
+/vendor/lib/modules/wlan_6174.ko
+/vendor/lib/modules/wlan_9377.ko
+/vendor/lib/modules/wlan_mt76x8_sdio.ko
+/vendor/lib/modules/wlan_mt76x8_usb.ko
+/system/vendor/lib/modules/8188eu.ko
+/system/vendor/lib/modules/8189es.ko
+/system/vendor/lib/modules/8189fs.ko
+/system/vendor/lib/modules/8723bs.ko
+/system/vendor/lib/modules/8723bu.ko
+/system/vendor/lib/modules/8723ds.ko
+/system/vendor/lib/modules/8723du.ko
+/system/vendor/lib/modules/8822bs.ko
+/system/vendor/lib/modules/8822bu.ko
+/system/vendor/lib/modules/8822cs.ko
+/system/vendor/lib/modules/aml_hardware_dmx.ko
+/system/vendor/lib/modules/amvdec_avs.ko
+/system/vendor/lib/modules/amvdec_avs2.ko
+/system/vendor/lib/modules/amvdec_h264.ko
+/system/vendor/lib/modules/amvdec_h264mvc.ko
+/system/vendor/lib/modules/amvdec_h265.ko
+/system/vendor/lib/modules/amvdec_mh264.ko
+/system/vendor/lib/modules/amvdec_mjpeg.ko
+/system/vendor/lib/modules/amvdec_mmjpeg.ko
+/system/vendor/lib/modules/amvdec_mmpeg12.ko
+/system/vendor/lib/modules/amvdec_mmpeg4.ko
+/system/vendor/lib/modules/amvdec_mpeg12.ko
+/system/vendor/lib/modules/amvdec_mpeg4.ko
+/system/vendor/lib/modules/amvdec_real.ko
+/system/vendor/lib/modules/amvdec_vc1.ko
+/system/vendor/lib/modules/amvdec_vp9.ko
+/system/vendor/lib/modules/b9s2x-fe.ko
+/system/vendor/lib/modules/b9wifi.ko
+/system/vendor/lib/modules/bcmdhd.ko
+/system/vendor/lib/modules/btmtksdio.ko
+/system/vendor/lib/modules/btusb.ko
+/system/vendor/lib/modules/decoder_common.ko
+/system/vendor/lib/modules/dhd.ko
+/system/vendor/lib/modules/encoder.ko
+/system/vendor/lib/modules/firmware.ko
+/system/vendor/lib/modules/mali.ko
+/system/vendor/lib/modules/media_clock.ko
+/system/vendor/lib/modules/modules.alias
+/system/vendor/lib/modules/modules.dep
+/system/vendor/lib/modules/mt7601usta.ko
+/system/vendor/lib/modules/mt7603usta.ko
+/system/vendor/lib/modules/mtprealloc.ko
+/system/vendor/lib/modules/rtk_btusb.ko
+/system/vendor/lib/modules/ssv6051.ko
+/system/vendor/lib/modules/ssv6x5x.ko
+/system/vendor/lib/modules/ssv_hwif_ctrl.ko
+/system/vendor/lib/modules/stream_input.ko
+/system/vendor/lib/modules/tb_detect.ko
+/system/vendor/lib/modules/vpu.ko
+/system/vendor/lib/modules/wlan_6174.ko
+/system/vendor/lib/modules/wlan_9377.ko
+/system/vendor/lib/modules/wlan_mt76x8_sdio.ko
+/system/vendor/lib/modules/wlan_mt76x8_usb.ko
+
+--- DMESG (Wi-Fi / DVB / Tuner / Fe) ---
+[   73.720952] <6>[   73.720952@1] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:52
+[   73.720996] <3>[   73.720996@0] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   73.720998] <3>[   73.720998@0] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   73.721009] <6>[   73.721009@1] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:52
+[   73.721028] <4>[   73.721028@3] RTW: ERROR sdio_chk_hci_resume((null)) err:-110
+[   73.721048] <3>[   73.721048@0] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   73.721050] <3>[   73.721050@0] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   73.721060] <6>[   73.721060@1] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:52
+[   73.721104] <3>[   73.721104@0] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   73.721105] <3>[   73.721105@0] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   73.721126] <6>[   73.721126@1] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:52
+[   73.721144] <4>[   73.721144@3] RTW: ERROR sdio_chk_hci_resume((null)) err:-110
+[   73.721165] <3>[   73.721165@0] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   73.721167] <3>[   73.721167@0] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   73.721180] <6>[   73.721180@1] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:52
+[   73.721229] <3>[   73.721229@0] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   73.721232] <3>[   73.721232@0] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   73.721244] <6>[   73.721244@1] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:52
+[   73.721264] <4>[   73.721264@3] RTW: ERROR sdio_chk_hci_resume((null)) err:-110
+[   73.721284] <3>[   73.721284@0] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   73.721286] <3>[   73.721286@0] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   73.721296] <6>[   73.721296@1] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:52
+[   73.721342] <3>[   73.721342@0] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   73.721344] <3>[   73.721344@0] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   73.721356] <6>[   73.721356@1] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:52
+[   73.721375] <4>[   73.721375@3] RTW: ERROR sdio_chk_hci_resume((null)) err:-110
+[   73.721397] <3>[   73.721397@0] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   73.721399] <3>[   73.721399@0] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   73.721410] <6>[   73.721410@1] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:52
+[   73.721456] <3>[   73.721456@0] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   73.721458] <3>[   73.721458@0] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   73.721473] <6>[   73.721473@1] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:52
+[   73.721500] <4>[   73.721500@3] RTW: ERROR sdio_chk_hci_resume((null)) err:-110
+[   73.721520] <3>[   73.721520@0] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   73.721522] <3>[   73.721522@0] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   73.721533] <6>[   73.721533@1] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:52
+[   73.721579] <3>[   73.721579@0] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   73.721581] <3>[   73.721581@0] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   73.721593] <6>[   73.721593@1] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:52
+[   73.721610] <4>[   73.721610@3] RTW: ERROR sdio_chk_hci_resume((null)) err:-110
+[   73.721629] <3>[   73.721629@0] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   73.721631] <3>[   73.721631@0] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   73.721642] <6>[   73.721642@1] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:52
+[   73.721683] <3>[   73.721683@0] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   73.721685] <3>[   73.721685@0] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   73.721699] <6>[   73.721699@1] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:52
+[   73.721714] <4>[   73.721714@3] RTW: ERROR sdio_chk_hci_resume((null)) err:-110
+[   73.721733] <3>[   73.721733@0] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   73.721735] <3>[   73.721735@0] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   73.721746] <6>[   73.721746@1] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:52
+[   73.721788] <3>[   73.721788@0] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   73.721790] <3>[   73.721790@0] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   73.721800] <6>[   73.721800@1] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:52
+[   73.721827] <4>[   73.721827@2] RTW: ERROR sdio_chk_hci_resume((null)) err:-110
+[   73.721859] <3>[   73.721859@0] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   73.721861] <3>[   73.721861@0] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   73.721873] <6>[   73.721873@1] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:52
+[   73.721998] <3>[   73.721998@0] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   73.722001] <3>[   73.722001@0] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   73.722018] <6>[   73.722018@1] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:52
+[   73.722044] <4>[   73.722044@2] RTW: ERROR sdio_chk_hci_resume((null)) err:-110
+[   73.722068] <3>[   73.722068@0] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   73.722070] <3>[   73.722070@0] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   73.722083] <6>[   73.722083@1] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:52
+[   73.722129] <3>[   73.722129@0] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   73.722131] <3>[   73.722131@0] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   73.722141] <6>[   73.722141@1] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:52
+[   73.722158] <4>[   73.722158@2] RTW: ERROR sdio_chk_hci_resume((null)) err:-110
+[   73.722178] <3>[   73.722178@0] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   73.722180] <3>[   73.722180@0] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   73.722191] <6>[   73.722191@1] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:52
+[   73.722457] <3>[   73.722457@0] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   73.722460] <3>[   73.722460@0] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   73.722485] <6>[   73.722485@1] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:52
+[   73.722521] <4>[   73.722521@2] RTW: ERROR sdio_chk_hci_resume((null)) err:-110
+[   73.722546] <3>[   73.722546@0] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   73.722548] <3>[   73.722548@0] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   73.722563] <6>[   73.722563@1] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:52
+[   73.722617] <3>[   73.722617@0] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   73.722619] <3>[   73.722619@0] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+
