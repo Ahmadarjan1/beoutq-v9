@@ -12,11 +12,11 @@
     },
     {
       "type": "picons",
-      "name": "picons_transparent.tar",
-      "version": "15874 Picons",
-      "desc": "حزمة شعارات القنوات الشفافة (15,874 شعار)",
-      "url": "https://github.com/Ahmadarjan1/beoutq-v9/releases/download/v9.0/picons_transparent.tar",
-      "sha256": "f5704c8cca014131cf55e996e81b6fb49910e555fc4ca04c8d13efd464a59342"
+      "name": "picons_transparent_28k.tar",
+      "version": "28,088 Picons · 149 MB",
+      "desc": "حزمة شعارات القنوات الشفافة الشاملة (28,088 شعار — مضغوطة بذكاء)",
+      "url": "https://github.com/Ahmadarjan1/beoutq-v9/releases/download/v9.0/picons_transparent_28k.tar",
+      "sha256": "3b39afc21233ef80c175bb21c5548c4301e68d99c6cacdedbaabdb3ffd09c36d"
     },
     {
       "type": "softcam",
