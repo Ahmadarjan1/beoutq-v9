@@ -1,0 +1,147 @@
+================ beoutQ V9 HARDWARE DUMP ================
+Date: 2026-12-26 14:22:40
+Model: Nexus 6P
+Device: angler
+Board: SS5B7AD_AF008
+Hardware: amlogic
+Product: angler
+Android: 6.0.1 (SDK 23)
+Fingerprint: google/angler/angler:6.0.1/MMB29M/2649311:user/release-keys
+Kernel: Linux version 3.14.29 (jenkins@builder2) (gcc version 4.9.2 20140904 (prerelease) (crosstool-NG linaro-1.13.1-4.9-2014.09 - Linaro GCC 4.9-2014.09) ) #8 SMP PREEMPT Fri Mar 23 14:25:28 CST 2018
+DT Compatible: 
+DT Model: 
+Cmdline: 
+
+--- SDIO DEVICES (Wi-Fi) ---
+sdio:0001:1 -> 024c:f179 [RTL8189FTV / 8189FS (SDIO)] | sdio:c07v024CdF179
+
+--- USB DEVICES ---
+1-2 -> ffff:5678 | USB Disk 2.0
+
+--- LOADED MODULES (/proc/modules) ---
+dwc_otg 282604 0 - Live 0x0000000000000000
+dwc3 17989 0 - Live 0x0000000000000000
+8189fs 1316420 0 - Live 0x0000000000000000 (O)
+mali 234769 31 - Live 0x0000000000000000 (O)
+
+
+--- I2C DEVICES ---
+i2c-0 -> i2c_gpio.39
+i2c-2 -> aml_i2c_adap2
+i2c-3 -> aml_i2c_adap3
+0-0050 -> i2c-gpio-edid
+2-003d -> encryption_chip
+
+--- /dev/dvb* & /sys/class/dvb ---
+/dev/dvb0.net2
+/dev/dvb0.net1
+/dev/dvb0.net0
+/dev/dvb0.dvr2
+/dev/dvb0.dvr1
+/dev/dvb0.dvr0
+/dev/dvb0.dsc1
+/dev/dvb0.dsc0
+/dev/dvb0.demux2
+/dev/dvb0.demux1
+/dev/dvb0.demux0
+/dev/dvb0.frontend0
+/sys/class/dvb/dvb0.frontend0
+/sys/class/dvb/dvb0.demux0
+/sys/class/dvb/dvb0.demux1
+/sys/class/dvb/dvb0.demux2
+/sys/class/dvb/dvb0.dsc0
+/sys/class/dvb/dvb0.dsc1
+/sys/class/dvb/dvb0.dvr0
+/sys/class/dvb/dvb0.dvr1
+/sys/class/dvb/dvb0.dvr2
+/sys/class/dvb/dvb0.net0
+/sys/class/dvb/dvb0.net1
+/sys/class/dvb/dvb0.net2
+
+--- DEVICE TREE DVB/FE/WIFI NODES ---
+
+--- MODULE FILES (/vendor/lib/modules & /system/lib/modules) ---
+
+--- DMESG (Wi-Fi / DVB / Tuner / Fe) ---
+[    0.000000@0] Kernel command line: rootfstype=ramfs init=/init console=ttyS0,115200 no_console_suspend earlyprintk=aml-uart,0xc81004c0 ramoops.pstore_en=1 ramoops.record_size=0x8000 ramoops.console_size=0x4000 battery_enable=false internal_wifi_disable=false androidboot.selinux=permissive logo=osd1,loaded,0x3d800000,1080p60hz maxcpus=4 vout=1080p60hz,enable hdmimode=1080p60hz cvbsmode=576cvbs hdmitx=,rgb0 cvbsdrv=0 androidboot.firstboot=0 jtag=apao androidboot.hardware=amlogic mac=02:A3:B5:0E:A5:3A androidboot.mac=02:A3:B5:0E:A5:3A 
+[    0.157842@0] hw perfevents: enabled with arm/armv8-pmuv3 PMU driver, 7 counters available
+[    1.260898@0] [amlatvdemod..]aml_atvdemod_init.
+[    1.260932@0] RS6060: register rs6060 demod driver
+[    1.333229@0] aml_wifi wifi.34: [wifi_dev_probe] no power_on_pin2
+[    1.339145@0] aml_wifi wifi.34: [wifi_dev_probe] set pwm as 32k output
+[    1.345755@0] aml_wifi wifi.34: [wifi_dev_probe] dhd_static_buf setup
+[    1.352293@0] Wifi: bcmdhd_init_wlan_mem: bcmdhd_init_wlan_mem: WIFI MEM Allocated
+[    1.359795@0] aml_wifi wifi.34: [wifi_dev_probe] interrupt_pin=241
+[    1.366031@0] aml_wifi wifi.34: [wifi_dev_probe] irq_num=100, irq_trigger_type=1
+[    1.373451@0] aml_wifi wifi.34: [wifi_dev_probe] power_on_pin=240
+[    1.379569@0] aml_wifi wifi.34: [wifi_dev_probe] clock_32k_pin=0
+[    1.385922@0] aml_wifi wifi.34: [wifi_setup_dt] wifi_setup_dt
+[    1.391411@0] aml_wifi wifi.34: [wifi_setup_dt] interrupt_pin(241)
+[    1.397637@0] aml_wifi wifi.34: [wifi_setup_dt] power_on_pin(240)
+[    1.615898@1] meson_uart c11084c0.serial: ==uart1 reg addr = ffffff80000fe4c0
+[    2.517524@0] get property:                  pinname, str:sdio
+[    2.529173@0] sdio:pdata->caps = 7810f
+[    2.532910@0] sdio:pdata->caps2 = 0
+[    2.807919@1] efusekeyname:        mac_wifi	offset:    12	size:     6
+[    2.813407@1] tvafe_drv_init: major 232
+[    2.813771@1] tvafe: tvafe_init.
+[    2.820819@1] aml dvb init
+[    2.821016@1] DVB: probe amlogic dvb driver
+[    2.821042@1] DVB: dmx rst ctl = ffffffc025304480
+[    2.821049@1] DVB: asyncfifo rst ctl = ffffffc025304280
+[    2.821054@1] DVB: ahbarb0 rst ctl = ffffffc025304040
+[    2.821061@1] DVB: uparsertop rst ctl = ffffffc025304d80
+[    2.821070@1] DVB: ts0: parallel
+[    2.821172@1] DVB: ts0_control: 0x0
+[    2.821174@1] DVB: ts1: serial
+[    2.821190@1] DVB: ts1_control: 0x800
+[    2.821192@1] DVB: ts1_invert: 0x1
+[    2.821199@1] DVB: registering new adapter (amlogic-dvb)
+[    2.821895@1] DVB: demux init
+[    2.822615@1] DVB: demux init
+[    2.823139@1] DVB: demux init
+[    2.823352@1] DVB: async fifo 0 buf size 524288, flush size 262144
+[    2.823416@1] DVB: async fifo 1 buf size 524288, flush size 262144
+[    2.824164@1] FE: cannot find resource "tuner0"
+[    2.824167@1] FE: cannot find resource "atv_demod0"
+[    2.824198@1] FE: cannot find resource "dtv_demod0_tunerpower-gpios"
+[    2.824205@1] FE: cannot find resource "dtv_demod0_ant_power-gpios"
+[    2.824209@1] FE: cannot find resource "dtv_demod0_lnbpower-gpios"
+[    2.824212@1] FE: cannot find resource "dtv_demod0_antoverload-gpios"
+[    2.824215@1] FE: cannot find resource "dtv_demod0_highvoltage_gpio-gpi"
+[    2.824218@1] FE: cannot find resource "dtv_demod0_lnb_hz_gpio-gpios"
+[    2.824222@1] FE: cannot find resource "dtv_demod0_lock_led-gpios"
+[    2.824232@1] RS6060:  =========================demod init
+[    2.862110@2] FE: cannot find resource "tuner1"
+[    2.862112@2] FE: cannot find resource "atv_demod1"
+[    2.862115@2] FE: cannot find resource "dtv_demod1"
+[    2.862140@2] amlogic-dvb dvb.50: DVB: registering adapter 0 frontend 0 ()...
+[    2.864440@1] defendkey c8834500.defendkey: defendkey_devno:e300000
+[    2.864747@1] defendkey c8834500.defendkey: defendkey: device defendkey created ok
+[    2.864971@1] defendkey: driver init
+[    2.872399@1] Enter neowine_check
+[    3.052746@2] DUMP read <-: 0f 58 4e 74 a7 84 2b 1e 4a c1 fe ca 4e a0 8e 34
+[    3.094313@0] Smartcard: INTR: 0x01fe0000
+[    5.032817@2] init: (Parsing init.amlogic.wifi.rc took 0.00s.)
+[    6.167136@3] amlkey_init() storagekey_info.buffer=ffffff8001900000, storagekey_info.size = 40000!
+[    6.171953@2] aml_wifi wifi.34: [extern_wifi_set_enable] WIFI  Disable! 240
+[    6.389772@2] aml_wifi wifi.34: [extern_wifi_set_enable] WIFI  Enable! 240
+[    6.468303@0] fb: Frame buffer memory assigned at
+[    6.538934@0] fb: Frame buffer memory assigned at
+[    6.598222@2] aml_sd_emmc d0070000.sdio: card claims to support voltages below defined range
+[    6.616190@2] sdio: new high speed SDIO card at address 0001
+[    6.616205@2] sdio: clock 50000000, 4-bit-bus-width
+[    6.617137@2] [sdio_reinit] finish
+[    6.617159@2] aml_wifi wifi.34: [wifi_power_ioctl] Set sdio wifi power up!
+[    6.617459@2] aml_wifi wifi.34: [extern_wifi_set_enable] WIFI  Disable! 240
+[    7.154659@1] DVB: demux0 smallsec buf disable
+[    7.154676@1] DVB: demux0 timeout disable
+[    7.154682@1] DVB: demux0 timeout enable:timeout(9000),ch(0xfffffff8),match(1)
+[    7.154720@1] DVB: demux1 smallsec buf disable
+[    7.154724@1] DVB: demux1 timeout disable
+[    7.154730@1] DVB: demux1 timeout enable:timeout(9000),ch(0xfffffff8),match(1)
+[    7.154769@1] DVB: demux2 smallsec buf disable
+[    7.154773@1] DVB: demux2 timeout disable
+[    7.154778@1] DVB: demux2 timeout enable:timeout(9000),ch(0xfffffff8),match(1)
+dmesg: xwrite: Broken pipe
+
