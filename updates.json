@@ -2,13 +2,13 @@
   "items": [
     {
       "type": "ota",
-      "name": "beoutQ V9 Update v1.8 [S2X] (2026-12-26)",
-      "version": "1.8 · 2026-12-26",
+      "name": "beoutQ V9 Update v1.9 [S2X + S2] (2026-12-26)",
+      "version": "1.9 · 2026-12-26",
       "date": "2026-12-26",
-      "desc": "نسخة مستقرة [S2X] — إصلاح تقطيع قنوات HEVC 1080i50 + نافذة All ECM List (CAID/ECM/ProvID/SID/PMT) + إصلاح الواي فاي + قائمة الأقمار",
-      "url": "https://raw.githubusercontent.com/Ahmadarjan1/beoutq-v9/main/ota/beoutq_v9_1.8.b9ota",
-      "sha256": "bf28f506115c1ef949c8591fa3d297a5354ce46c70e71687baf4f856f3231c03",
-      "size": 2811814
+      "desc": "دعم آمن ومنفصل لتيونر S2 (M88RS6000) بدون المساس بتعريف S2X الأصلي + إصلاح تقطيع قنوات HEVC 1080i50 + نافذة All ECM List + إصلاح الواي فاي",
+      "url": "https://raw.githubusercontent.com/Ahmadarjan1/beoutq-v9/main/ota/beoutq_v9_1.9.b9ota",
+      "sha256": "a5ee212da9cf12049cadc586fae4438b2977d83929dfe777a0cd2b1141d1473d",
+      "size": 2833526
     },
     {
       "type": "picons",
