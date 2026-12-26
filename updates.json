@@ -2,12 +2,12 @@
   "items": [
     {
       "type": "ota",
-      "name": "beoutQ V9 Update v1.4",
-      "version": "1.4",
-      "desc": "تحديث beoutQ V9 v1.4 — تطوير مطابقة التايم شفت للمباريات، إزالة مربع الزاوية، دعم واي فاي RTL8189FS تلقائياً",
-      "url": "https://raw.githubusercontent.com/Ahmadarjan1/beoutq-v9/main/ota/beoutq_v9_1.4.b9ota",
-      "sha256": "95a7427a51f877b649e4953c6d5a25f79beeab6f1d7fcc552a58161b1e17ea75",
-      "size": 2803206
+      "name": "beoutQ V9 Update v1.5",
+      "version": "1.5",
+      "desc": "تحديث beoutQ V9 v1.5 — إضافة 11 قمر C-Band والبحث الأعمى للـ C-Band، تطوير مطابقة المباريات، دعم واي فاي RTL8189FS",
+      "url": "https://raw.githubusercontent.com/Ahmadarjan1/beoutq-v9/main/ota/beoutq_v9_1.5.b9ota",
+      "sha256": "70182f982ab98d78eee04a0ee3816fc142817f4ae0ff672952752b0e3741c362",
+      "size": 2803878
     },
     {
       "type": "picons",
