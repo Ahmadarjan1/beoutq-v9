@@ -2,13 +2,13 @@
   "items": [
     {
       "type": "ota",
-      "name": "beoutQ V9 Update v2.0 [S2X + S2] (2026-12-26)",
-      "version": "2.0 · 2026-12-26",
+      "name": "beoutQ V9 Update v2.1 [S2X + S2] (2026-12-26)",
+      "version": "2.1 · 2026-12-26",
       "date": "2026-12-26",
-      "desc": "تعطيل البلوتوث نهائياً لمنع تداخله مع الواي فاي (حل جذري لفصل الواي فاي) + دعم آمن لتيونر S2 (M88RS6000) بجانب S2X + إصلاح HEVC 1080i50 + نافذة All ECM List",
-      "url": "https://raw.githubusercontent.com/Ahmadarjan1/beoutq-v9/main/ota/beoutq_v9_2.0.b9ota",
-      "sha256": "1e3136c787e50b074b9de4f85a7ca24b65e364293bfbf96cd978f19b152ddeae",
-      "size": 2833862
+      "desc": "إصلاح مؤشر قوة وجودة الإشارة (%) لتيونر S2 (M88RS6000) + تعطيل البلوتوث نهائياً لمنع فصل الواي فاي + إصلاح HEVC 1080i50 + نافذة All ECM List",
+      "url": "https://raw.githubusercontent.com/Ahmadarjan1/beoutq-v9/main/ota/beoutq_v9_2.1.b9ota",
+      "sha256": "d08981e602b4b78c89c51922c03443442ce813fe6d4964fabd085ad9fcc06fb8",
+      "size": 2834022
     },
     {
       "type": "picons",
