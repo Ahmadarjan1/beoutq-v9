@@ -2,13 +2,13 @@
   "items": [
     {
       "type": "ota",
-      "name": "beoutQ V9 Update v2.2 [S2X + S2] (2026-12-26)",
-      "version": "2.2 · 2026-12-26",
+      "name": "beoutQ V9 Update v2.3 [S2X + S2] (2026-12-26)",
+      "version": "2.3 · 2026-12-26",
       "date": "2026-12-26",
-      "desc": "إصلاح التحديث الهوائي والبيكونات بدون su + إصلاح مؤشر إشارة S2 (M88RS6000) + تعطيل البلوتوث نهائياً + إصلاح HEVC 1080i50 + نافذة All ECM List",
-      "url": "https://raw.githubusercontent.com/Ahmadarjan1/beoutq-v9/main/ota/beoutq_v9_2.2.b9ota",
-      "sha256": "9fd83c1ac29a20ee68868f3456eaa0e36a80b4c75685d458df1f2cda32fc2c40",
-      "size": 2837222
+      "desc": "إصلاح ظهور شبكات الواي فاي تلقائياً عند الإقلاع بدون تطبيقات خارجية (تفعيل المسح النشط + الموقع) + إصلاح التحديث بدون su + دعم S2X و S2",
+      "url": "https://raw.githubusercontent.com/Ahmadarjan1/beoutq-v9/main/ota/beoutq_v9_2.3.b9ota",
+      "sha256": "4f0e59e17299460d934d616136a7a5a165bfa4914017c692960b46b246080dac",
+      "size": 2837654
     },
     {
       "type": "picons",
