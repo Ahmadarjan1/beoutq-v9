@@ -1,0 +1,280 @@
+================ beoutQ V9 HARDWARE DUMP ================
+Date: 2026-12-26 20:42:51
+Model: S905X
+Device: franklin
+Board: franklin
+Hardware: amlogic
+Product: franklin
+Android: 9 (SDK 28)
+Fingerprint: Amlogic/ampere/ampere:9/PI/20190625:userdebug/release-keys
+Kernel: Linux version 4.9.113 (nayam@ubuntu-bionic-android-reference) (gcc version 6.3.1 20170109 (Linaro GCC 6.3-2017.02) ) #1 SMP PREEMPT Sun May 24 14:41:43 UTC 2020
+DT Compatible: amlogic, Gxl
+DT Model: Amlogic
+Cmdline: 
+
+--- SDIO DEVICES (Wi-Fi) ---
+sdio:0001:1 -> 024c:8179 [RTL8188EUS (SDIO)] | sdio:c07v024Cd8179
+
+--- USB DEVICES ---
+1-2 -> 0781:55a3 | USB SanDisk 3.2Gen1
+
+--- LOADED MODULES (/proc/modules) ---
+b9s2_fe 32768 0 - Live 0x00000000 (O)
+aml_hardware_dmx 131072 2 b9s2_fe, Live 0x00000000 (O)
+8189es 1458176 0 - Live 0x00000000 (O)
+b9wifi 16384 0 - Live 0x00000000 (O)
+mali 290816 16 - Live 0x00000000 (O)
+encoder 45056 0 - Live 0x00000000 (O)
+amvdec_avs2 176128 0 - Live 0x00000000 (O)
+amvdec_vp9 135168 0 - Live 0x00000000 (O)
+amvdec_vc1 49152 0 - Live 0x00000000 (O)
+amvdec_real 32768 0 - Live 0x00000000 (O)
+amvdec_mmpeg4 32768 0 - Live 0x00000000 (O)
+amvdec_mpeg4 49152 0 - Live 0x00000000 (O)
+amvdec_mmpeg12 40960 0 - Live 0x00000000 (O)
+amvdec_mpeg12 81920 0 - Live 0x00000000 (O)
+amvdec_mmjpeg 24576 0 - Live 0x00000000 (O)
+amvdec_mjpeg 32768 0 - Live 0x00000000 (O)
+amvdec_h265 126976 0 - Live 0x00000000 (O)
+amvdec_h264mvc 49152 0 - Live 0x00000000 (O)
+amvdec_mh264 143360 0 - Live 0x00000000 (O)
+amvdec_h264 110592 0 - Live 0x00000000 (O)
+amvdec_avs 57344 0 - Live 0x00000000 (O)
+stream_input 151552 11 aml_hardware_dmx,amvdec_avs2,amvdec_vp9,amvdec_real,amvdec_mmpeg12,amvdec_mpeg12,amvdec_h265,amvdec_h264mvc,amvdec_mh264,amvdec_h264,amvdec_avs, Live 0x00000000 (O)
+decoder_common 143360 17 encoder,amvdec_avs2,amvdec_vp9,amvdec_vc1,amvdec_real,amvdec_mmpeg4,amvdec_mpeg4,amvdec_mmpeg12,amvdec_mpeg12,amvdec_mmjpeg,amvdec_mjpeg,amvdec_h265,amvdec_h264mvc,amvdec_mh264,amvdec_h264,amvdec_avs,stream_input, Live 0x00000000 (O)
+firmware 24576 18 encoder,amvdec_avs2,amvdec_vp9,amvdec_vc1,amvdec_real,amvdec_mmpeg4,amvdec_mpeg4,amvdec_mmpeg12,amvdec_mpeg12,amvdec_mmjpeg,amvdec_mjpeg,amvdec_h265,amvdec_h264mvc,amvdec_mh264,amvdec_h264,amvdec_avs,stream_input,decoder_common, Live 0x00000000 (O)
+media_clock 36864 12 aml_hardware_dmx,encoder,amvdec_avs2,amvdec_vp9,amvdec_mpeg12,amvdec_h265,amvdec_mh264,amvdec_h264,amvdec_avs,stream_input,decoder_common,firmware, Live 0x00000000 (O)
+tb_detect 20480 0 - Live 0x00000000 (O)
+
+
+--- I2C DEVICES ---
+i2c-1 -> i2c-0-mux (chan_id 0)
+0-0069 -> m88rs6000
+i2c-0 -> Meson I2C adapter
+1-0021 -> m88rs6000t
+
+--- /dev/dvb* & /sys/class/dvb ---
+/dev/dvb0.frontend0
+/dev/dvb0.net2
+/dev/dvb0.dvr2
+/dev/dvb0.demux2
+/dev/dvb0.net1
+/dev/dvb0.dvr1
+/dev/dvb0.demux1
+/dev/dvb0.net0
+/dev/dvb0.dvr0
+/dev/dvb0.demux0
+/dev/dvb0.ca1
+/dev/dvb0.ca0
+/sys/class/dvb/dvb0.ca0
+/sys/class/dvb/dvb0.demux2
+/sys/class/dvb/dvb0.net2
+/sys/class/dvb/dvb0.demux0
+/sys/class/dvb/dvb0.dvr2
+/sys/class/dvb/dvb0.net0
+/sys/class/dvb/dvb0.dvr0
+/sys/class/dvb/dvb0.ca1
+/sys/class/dvb/dvb0.demux1
+/sys/class/dvb/dvb0.net1
+/sys/class/dvb/dvb0.dvr1
+/sys/class/dvb/dvb0.frontend0
+
+--- DEVICE TREE DVB/FE/WIFI NODES ---
+DT:/b9s2x-fe -> compatible=beoutq,b9s2x-fe status=okay
+DT:/defendkey -> compatible=amlogic, defendkey status=okay
+DT:/wifi -> compatible=amlogic, aml_wifi status=okay
+DT:/sdio@d0070000 -> compatible=amlogic, meson-mmc-gxl status=okay
+DT:/dvb -> compatible=amlogic, dvb status=okay
+
+--- MODULE FILES (/vendor/lib/modules & /system/lib/modules) ---
+/vendor/lib/modules/8188eu.ko
+/vendor/lib/modules/8189es.ko
+/vendor/lib/modules/8189fs.ko
+/vendor/lib/modules/8723bs.ko
+/vendor/lib/modules/8723bu.ko
+/vendor/lib/modules/8723ds.ko
+/vendor/lib/modules/8723du.ko
+/vendor/lib/modules/8822bs.ko
+/vendor/lib/modules/8822bu.ko
+/vendor/lib/modules/8822cs.ko
+/vendor/lib/modules/aml_hardware_dmx.ko
+/vendor/lib/modules/amvdec_avs.ko
+/vendor/lib/modules/amvdec_avs2.ko
+/vendor/lib/modules/amvdec_h264.ko
+/vendor/lib/modules/amvdec_h264mvc.ko
+/vendor/lib/modules/amvdec_h265.ko
+/vendor/lib/modules/amvdec_mh264.ko
+/vendor/lib/modules/amvdec_mjpeg.ko
+/vendor/lib/modules/amvdec_mmjpeg.ko
+/vendor/lib/modules/amvdec_mmpeg12.ko
+/vendor/lib/modules/amvdec_mmpeg4.ko
+/vendor/lib/modules/amvdec_mpeg12.ko
+/vendor/lib/modules/amvdec_mpeg4.ko
+/vendor/lib/modules/amvdec_real.ko
+/vendor/lib/modules/amvdec_vc1.ko
+/vendor/lib/modules/amvdec_vp9.ko
+/vendor/lib/modules/b9s2x-fe.ko
+/vendor/lib/modules/b9wifi.ko
+/vendor/lib/modules/bcmdhd.ko
+/vendor/lib/modules/btmtksdio.ko
+/vendor/lib/modules/btusb.ko
+/vendor/lib/modules/decoder_common.ko
+/vendor/lib/modules/dhd.ko
+/vendor/lib/modules/encoder.ko
+/vendor/lib/modules/firmware.ko
+/vendor/lib/modules/mali.ko
+/vendor/lib/modules/media_clock.ko
+/vendor/lib/modules/modules.alias
+/vendor/lib/modules/modules.dep
+/vendor/lib/modules/mt7601usta.ko
+/vendor/lib/modules/mt7603usta.ko
+/vendor/lib/modules/mtprealloc.ko
+/vendor/lib/modules/rtk_btusb.ko
+/vendor/lib/modules/ssv6051.ko
+/vendor/lib/modules/ssv6x5x.ko
+/vendor/lib/modules/ssv_hwif_ctrl.ko
+/vendor/lib/modules/stream_input.ko
+/vendor/lib/modules/tb_detect.ko
+/vendor/lib/modules/vpu.ko
+/vendor/lib/modules/wlan_6174.ko
+/vendor/lib/modules/wlan_9377.ko
+/vendor/lib/modules/wlan_mt76x8_sdio.ko
+/vendor/lib/modules/wlan_mt76x8_usb.ko
+/vendor/lib/modules/b9s2-fe.ko
+/system/vendor/lib/modules/8188eu.ko
+/system/vendor/lib/modules/8189es.ko
+/system/vendor/lib/modules/8189fs.ko
+/system/vendor/lib/modules/8723bs.ko
+/system/vendor/lib/modules/8723bu.ko
+/system/vendor/lib/modules/8723ds.ko
+/system/vendor/lib/modules/8723du.ko
+/system/vendor/lib/modules/8822bs.ko
+/system/vendor/lib/modules/8822bu.ko
+/system/vendor/lib/modules/8822cs.ko
+/system/vendor/lib/modules/aml_hardware_dmx.ko
+/system/vendor/lib/modules/amvdec_avs.ko
+/system/vendor/lib/modules/amvdec_avs2.ko
+/system/vendor/lib/modules/amvdec_h264.ko
+/system/vendor/lib/modules/amvdec_h264mvc.ko
+/system/vendor/lib/modules/amvdec_h265.ko
+/system/vendor/lib/modules/amvdec_mh264.ko
+/system/vendor/lib/modules/amvdec_mjpeg.ko
+/system/vendor/lib/modules/amvdec_mmjpeg.ko
+/system/vendor/lib/modules/amvdec_mmpeg12.ko
+/system/vendor/lib/modules/amvdec_mmpeg4.ko
+/system/vendor/lib/modules/amvdec_mpeg12.ko
+/system/vendor/lib/modules/amvdec_mpeg4.ko
+/system/vendor/lib/modules/amvdec_real.ko
+/system/vendor/lib/modules/amvdec_vc1.ko
+/system/vendor/lib/modules/amvdec_vp9.ko
+/system/vendor/lib/modules/b9s2x-fe.ko
+/system/vendor/lib/modules/b9wifi.ko
+/system/vendor/lib/modules/bcmdhd.ko
+/system/vendor/lib/modules/btmtksdio.ko
+/system/vendor/lib/modules/btusb.ko
+/system/vendor/lib/modules/decoder_common.ko
+/system/vendor/lib/modules/dhd.ko
+/system/vendor/lib/modules/encoder.ko
+/system/vendor/lib/modules/firmware.ko
+/system/vendor/lib/modules/mali.ko
+/system/vendor/lib/modules/media_clock.ko
+/system/vendor/lib/modules/modules.alias
+/system/vendor/lib/modules/modules.dep
+/system/vendor/lib/modules/mt7601usta.ko
+/system/vendor/lib/modules/mt7603usta.ko
+/system/vendor/lib/modules/mtprealloc.ko
+/system/vendor/lib/modules/rtk_btusb.ko
+/system/vendor/lib/modules/ssv6051.ko
+/system/vendor/lib/modules/ssv6x5x.ko
+/system/vendor/lib/modules/ssv_hwif_ctrl.ko
+/system/vendor/lib/modules/stream_input.ko
+/system/vendor/lib/modules/tb_detect.ko
+/system/vendor/lib/modules/vpu.ko
+/system/vendor/lib/modules/wlan_6174.ko
+/system/vendor/lib/modules/wlan_9377.ko
+/system/vendor/lib/modules/wlan_mt76x8_sdio.ko
+/system/vendor/lib/modules/wlan_mt76x8_usb.ko
+/system/vendor/lib/modules/b9s2-fe.ko
+
+--- DMESG (Wi-Fi / DVB / Tuner / Fe) ---
+[    0.000000] <5>[    0.000000@0] Linux version 4.9.113 (nayam@ubuntu-bionic-android-reference) (gcc version 6.3.1 20170109 (Linaro GCC 6.3-2017.02) ) #1 SMP PREEMPT Sun May 24 14:41:43 UTC 2020
+[    0.000000] <5>[    0.000000@0]     pkmap   : 0xbfe00000 - 0xc0000000   (   2 MB)
+[    0.000000] <5>[    0.000000@0]     modules : 0xbc000000 - 0xbfe00000   (  62 MB)
+[    0.000000] <6>[    0.000000@0] page_trace_pre_work, trace buffer:e9400000, size:100000, used:e9500000, end:e9500000
+[    0.000000] <6>[    0.000000@0] clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0x588fe9dc0, max_idle_ns: 440795202592 ns
+[    0.085558] <6>[    0.085558@0] CPU: Testing write buffer coherency: ok
+[    0.981643] <6>[    0.981643@0] secmon: share in base: 0xc50fe000, share out base: 0xc50ff000
+[    0.988644] <6>[    0.988644@0] secmon: phy_in_base: 0x50fe000, phy_out_base: 0x50ff000
+[    1.483534] <4>[    1.483534@2] dtv_dmd:[amldtvdemod..]aml_dtvdemod_init.
+[    1.552674] <6>[    1.552674@2] wifi: power_on_pin_OD = 0;
+[    1.555176] <6>[    1.555176@2] aml_wifi wifi: [wifi_dev_probe] no power_on_pin2
+[    1.561084] <6>[    1.561084@2] aml_wifi wifi: [pwm_double_channel_conf_dt] wifi pwm dt ok
+[    1.567759] <6>[    1.567759@2] aml_wifi wifi: [pwm_double_channel_conf] wifi pwm conf ok
+[    1.574404] <6>[    1.574404@2] aml_wifi wifi: [wifi_dev_probe] dhd_static_buf setup
+[    1.580611] <6>[    1.580611@2] Wifi: bcmdhd_init_wlan_mem: bcmdhd_init_wlan_mem 1.579.77.41.9
+[    1.588494] <6>[    1.588494@2] Wifi: bcmdhd_init_wlan_mem: bcmdhd_init_wlan_mem prealloc ok
+[    1.594614] <6>[    1.594614@2] aml_wifi wifi: [wifi_dev_probe] interrupt_pin=487
+[    1.600568] <6>[    1.600568@2] aml_wifi wifi: [wifi_dev_probe] irq_num=0, irq_trigger_type=1
+[    1.607558] <6>[    1.607558@2] aml_wifi wifi: [wifi_dev_probe] power_on_pin=486
+[    1.613429] <6>[    1.613429@2] aml_wifi wifi: [wifi_dev_probe] clock_32k_pin=0
+[    1.619440] <6>[    1.619440@2] aml_wifi wifi: [wifi_setup_dt] wifi_setup_dt
+[    1.624841] <6>[    1.624841@2] aml_wifi wifi: [wifi_setup_dt] irq num is:(73)
+[    1.630410] <6>[    1.630410@2] aml_wifi wifi: [wifi_setup_dt] interrupt_pin(487)
+[    1.636370] <6>[    1.636370@2] aml_wifi wifi: [wifi_setup_dt] power_on_pin(486)
+[    1.650256] <6>[    1.650256@2] hw perfevents: clusterb_enabled = 0
+[    1.654987] <6>[    1.654987@2] hw perfevents: cpumasks 0xf, 0x0
+[    1.659477] <6>[    1.659477@2] hw perfevents: cluster A irq = 32
+[    1.664070] <6>[    1.664070@2] hw perfevents: enabled with armv7_cortex_a15 PMU driver, 7 counters available
+[    2.690114] <6>[    2.690114@1] 0x000000fe:Y=fe,U=0,V=0
+[    2.693396] <6>[    2.693396@1] tvin_afe: tvafe_drv_init: major 509
+[    2.693894] <6>[    2.693894@1] tvin_afe: tvafe_drv_init.
+[    2.694236] <6>[    2.694236@1] tvafe_vbi: vbi: vbi_init.
+[    2.883072] <4>[    2.883072@3] aml_atvdemod_init: OK, atv demod version: V2.04.
+[    2.883229] <3>[    2.883229@3] defendkey c8834500.defendkey: Reserved memory is not enough!
+[    2.883245] <4>[    2.883245@3] defendkey: probe of c8834500.defendkey failed with error -22
+[    2.946671] <3>[    2.946671@1] meson-mmc: Tuning transfer error: nmatch=0 tuning_err:0xffffffac
+[    3.779214] <4>[    3.779214@0] dwc_otg: Using Buffer DMA mode
+[   13.488723] <6>[   13.488723@2] hdmitx: j = 6  vid_clk_div = 1
+[   13.746961] <6>[   13.746961@1] fb: use ion buffer for fb memory, fb_index=1
+[   13.753913] <6>[   13.753913@1] fb: Frame buffer memory assigned at
+[   13.775953] <6>[   13.775953@0] assign_ffs_buffer FFS_BUFFER_MAX=100!!!
+[   13.916113] <6>[   13.916113@1] aml_wifi wifi: [usb_power_control] Set BT power on !
+[   13.922955] <3>[   13.922955@0] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   13.923926] <3>[   13.923926@0] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   13.930481] <6>[   13.930481@0] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:8
+[   13.956284] <6>[   13.956284@1] sdio: new high speed SDIO card at address 0001
+[   13.956314] <6>[   13.956314@2] sdio: clock 50000000, 4-bit-bus-width
+[   13.962415] <6>[   13.962415@2] meson-mmc: [sdio_reinit] finish
+[   13.965542] <6>[   13.965542@2] aml_wifi wifi: [usb_power_control] Set BT power on !
+[   14.755052] <12>[   14.755052@1] b9wifi: chip found after 0 tries
+[   14.944505] <12>[   14.944505@1] b9wifi: gpio-486 (                    |sdio_wifi           ) out hi
+[   14.946716] <12>[   14.946716@1] b9wifi: gpio-487 (                    |sdio_wifi           ) in  hi
+[   14.957432] <12>[   14.957432@1] b9wifi: gpio-497 (                    |bt_rfkill           ) out hi
+[   25.790952] <6>[   25.790952@0] aml_wifi wifi: [usb_power_control] Set WiFi power on !
+[   26.018936] <6>[   26.018936@0] aml_wifi wifi: [pci_reinit] pci wifi reinit!
+[   26.019037] <6>[   26.019037@0] aml_wifi wifi: [wifi_power_ioctl] Set sdio wifi power up!
+[   26.028543] <6>[   26.028543@0] aml_wifi wifi: [wifi_power_ioctl] wifi interface dev type: sdio, length = 4
+[   26.092798] <4>[   26.092798@0] 8189es: disagrees about version of symbol cfg80211_inform_bss_frame_data
+[   26.096057] <4>[   26.096057@0] 8189es: disagrees about version of symbol alloc_etherdev_mqs
+[   26.132365] <4>[   26.132365@0] 8189es: disagrees about version of symbol sdio_release_host
+[   26.134718] <4>[   26.134718@0] 8189es: disagrees about version of symbol sdio_disable_func
+[   26.164926] <4>[   26.164926@0] 8189es: disagrees about version of symbol sdio_set_block_size
+[   26.168188] <4>[   26.168188@0] 8189es: disagrees about version of symbol skb_copy_bits
+[   26.175561] <4>[   26.175561@0] 8189es: disagrees about version of symbol skb_put
+[   26.188902] <4>[   26.188902@0] 8189es: disagrees about version of symbol cfg80211_scan_done
+[   26.190478] <4>[   26.190478@0] 8189es: disagrees about version of symbol sdio_claim_host
+[   26.205860] <4>[   26.205860@0] 8189es: disagrees about version of symbol sdio_memcpy_fromio
+[   26.208630] <4>[   26.208630@0] 8189es: disagrees about version of symbol sdio_register_driver
+[   26.215755] <4>[   26.215755@0] 8189es: disagrees about version of symbol sdio_readw
+[   26.224245] <4>[   26.224245@0] 8189es: disagrees about version of symbol cfg80211_remain_on_channel_expired
+[   26.228694] <4>[   26.228694@0] 8189es: disagrees about version of symbol skb_dequeue
+[   26.235297] <4>[   26.235297@0] 8189es: disagrees about version of symbol sdio_writew
+[   26.243503] <4>[   26.243503@0] 8189es: disagrees about version of symbol sdio_memcpy_toio
+[   26.249427] <4>[   26.249427@0] 8189es: disagrees about version of symbol cfg80211_new_sta
+[   26.259542] <4>[   26.259542@1] 8189es: disagrees about version of symbol cfg80211_disconnected
+[   26.261802] <4>[   26.261802@1] 8189es: disagrees about version of symbol sdio_f0_readb
+[   26.270999] <4>[   26.270999@1] 8189es: disagrees about version of symbol eth_type_trans
+[   26.278860] <4>[   26.278860@3] 8189es: disagrees about version of symbol wiphy_new_nm
+[   26.280403] <4>[   26.280403@3] 8189es: disagrees about version of symbol cfg80211_connect_bss
+[   26.287949] <4>[   26.287949@3] 8189es: disagrees about version of symbol cfg80211_ready_on_channel
+
