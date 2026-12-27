@@ -2,14 +2,14 @@
   "items": [
     {
       "type": "ota",
-      "name": "beoutQ V9 Update v2.3 [S2X + S2] (2026-12-27)",
-      "version": "2.3 · 2026-12-27",
+      "name": "beoutQ V9 Update v2.4 [S2X + S2] (2026-12-27)",
+      "version": "2.4 · 2026-12-27",
       "date": "2026-12-27",
-      "desc": "إصلاح نافذة شفرة BISS (زر 0) + إزاحة قائمة الأقمار بجانب قائمة القنوات بدون تداخل + إصلاح ظهور شبكات الواي فاي تلقائياً عند الإقلاع بدون تطبيقات خارجية + تعطيل البلوتوث نهائياً لمنع تداخل الواي فاي + دعم تيونر S2 (M88RS6000) و S2X (M88RS6060) مع إصلاح مؤشر الإشارة + إصلاح التحديث الهوائي والبيكونات بدون su + إضافة صندوق تفاصيل التحديث والإصلاحات بنقاط",
-      "desc_en": "Fixed BISS key dialog (0 button) freeze + Positioned Satellite List cleanly beside Channel List + Auto Wi-Fi scan & location wake on boot + Bluetooth permanently disabled + Dual S2 (M88RS6000) & S2X (M88RS6060) tuner support with fixed signal bars + Rootless Online Update & Picons install + Added What's New & Fixes changelog box",
-      "url": "https://raw.githubusercontent.com/Ahmadarjan1/beoutq-v9/main/ota/beoutq_v9_2.3.b9ota",
-      "sha256": "43a52031e1951cbdc587bde174c10cea79bc232763fd860fdc838cb55605e399",
-      "size": 2838758
+      "desc": "إصلاح نافذة شفرة BISS (زر 0) + إضافة فحص وإصلاح الواي فاي تلقائياً وإرسال تقرير الجهاز المدمج في إعدادات الشبكة + إصلاح ترتيب القنوات عند الاستيراد لجميع الصيغ (.chl / .sdx / .db / lamedb) + إضافة تصدير CHMax (.chl) ورفع القنوات من الجوال عبر صفحة الويب + إزاحة قائمة الأقمار بجانب قائمة القنوات بدون تداخل + إضافة صندوق عرض تفاصيل التحديث بنقاط + دعم تيونر S2 و S2X مع تعطيل البلوتوث نهائياً",
+      "desc_en": "Fixed BISS key dialog (0 button) + Built-in Wi-Fi Auto-Fix & Send Hardware Report in Network Settings + Fixed channel order import for all formats (.chl / .sdx / .db / lamedb) + Added CHMax (.chl) export & phone/web channel upload + Positioned Satellite List cleanly beside Channel List + Added What's New changelog box in Online Update + Dual S2 & S2X tuner support with Bluetooth permanently disabled",
+      "url": "https://raw.githubusercontent.com/Ahmadarjan1/beoutq-v9/main/ota/beoutq_v9_2.4.b9ota",
+      "sha256": "7f331f704002ce75c4095ea39a3bfd259af2b5dc4ea358e341beaececebeccc3",
+      "size": 2846646
     },
     {
       "type": "picons",
