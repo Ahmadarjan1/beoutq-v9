@@ -1,0 +1,135 @@
+================ beoutQ V9 BUILT-IN HW DUMP ================
+Date: 2026-12-27 17:33:43
+Model: S905X | Board: franklin | Android: 9
+Kernel: Linux version 4.9.113 (nayam@ubuntu-bionic-android-reference) (gcc version 6.3.1 20170109 (Linaro GCC 6.3-2017.02) ) #1 SMP PREEMPT Sun May 24 14:41:43 UTC 2020
+WiFi Summary: RTL8189ES_8179
+Tuner Summary: m88rs6060
+wlan0 exists: true
+
+--- SDIO DEVICES ---
+sdio:0001:1 -> 024c:8179 | sdio:c07v024Cd8179
+
+--- USB DEVICES ---
+1-2 -> 125f:c96a | ADATA USB Flash Drive
+
+--- I2C DEVICES ---
+0-0069 -> m88rs6060
+i2c-0 -> Meson I2C adapter
+
+--- /proc/modules ---
+8189es 1458176 0 - Live 0x00000000 (O)
+b9s2x_fe 40960 0 - Live 0x00000000 (O)
+aml_hardware_dmx 131072 2 b9s2x_fe, Live 0x00000000 (O)
+b9wifi 16384 0 - Live 0x00000000 (O)
+mali 290816 16 - Live 0x00000000 (O)
+encoder 45056 0 - Live 0x00000000 (O)
+amvdec_avs2 176128 0 - Live 0x00000000 (O)
+amvdec_vp9 135168 0 - Live 0x00000000 (O)
+amvdec_vc1 49152 0 - Live 0x00000000 (O)
+amvdec_real 32768 0 - Live 0x00000000 (O)
+amvdec_mmpeg4 32768 0 - Live 0x00000000 (O)
+amvdec_mpeg4 49152 0 - Live 0x00000000 (O)
+amvdec_mmpeg12 40960 0 - Live 0x00000000 (O)
+amvdec_mpeg12 81920 0 - Live 0x00000000 (O)
+amvdec_mmjpeg 24576 0 - Live 0x00000000 (O)
+amvdec_mjpeg 32768 0 - Live 0x00000000 (O)
+amvdec_h265 126976 0 - Live 0x00000000 (O)
+amvdec_h264mvc 49152 0 - Live 0x00000000 (O)
+amvdec_mh264 143360 0 - Live 0x00000000 (O)
+amvdec_h264 110592 0 - Live 0x00000000 (O)
+amvdec_avs 57344 0 - Live 0x00000000 (O)
+stream_input 151552 11 aml_hardware_dmx,amvdec_avs2,amvdec_vp9,amvdec_real,amvdec_mmpeg12,amvdec_mpeg12,amvdec_h265,amvdec_h264mvc,amvdec_mh264,amvdec_h264,amvdec_avs, Live 0x00000000 (O)
+decoder_common 143360 17 encoder,amvdec_avs2,amvdec_vp9,amvdec_vc1,amvdec_real,amvdec_mmpeg4,amvdec_mpeg4,amvdec_mmpeg12,amvdec_mpeg12,amvdec_mmjpeg,amvdec_mjpeg,amvdec_h265,amvdec_h264mvc,amvdec_mh264,amvdec_h264,amvdec_avs,stream_input, Live 0x00000000 (O)
+firmware 24576 18 encoder,amvdec_avs2,amvdec_vp9,amvdec_vc1,amvdec_real,amvdec_mmpeg4,amvdec_mpeg4,amvdec_mmpeg12,amvdec_mpeg12,amvdec_mmjpeg,amvdec_mjpeg,amvdec_h265,amvdec_h264mvc,amvdec_mh264,amvdec_h264,amvdec_avs,stream_input,decoder_common, Live 0x00000000 (O)
+media_clock 36864 12 aml_hardware_dmx,encoder,amvdec_avs2,amvdec_vp9,amvdec_mpeg12,amvdec_h265,amvdec_mh264,amvdec_h264,amvdec_avs,stream_input,decoder_common,firmware, Live 0x00000000 (O)
+tb_detect 20480 0 - Live 0x00000000 (O)
+
+--- WIFI / BT SETTINGS ---
+wifi_on=1
+scan_always=1
+loc_mode=3
+bt_on=0
+14: wlan0: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc mq state DOWN group default qlen 1000
+    link/ether 2c:73:60:1c:76:c8 brd ff:ff:ff:ff:ff:ff
+
+--- DMESG (WiFi/SDIO/DVB) ---
+[ 2415.460764] RTL871X: rtl8188e_FirmwareDownload fw:NIC, size: 15262
+[ 2415.466733] RTL871X: rtl8188e_FirmwareDownload: fw_ver=1c fw_subver=0000 sig=0x88e1, Month=14, Date=27, Hour=7e, Minute=3b
+[ 2415.895180] ==> rtl8188e_iol_efuse_patch 
+[ 2416.203877] RTL871X: IS_HARDWARE_TYPE_8188ES=1
+[ 2416.206658] RTL871X: -rtl8188es_hal_init
+[ 2416.210630] RTL871X: rtl8188es_hal_init in 804ms
+[ 2416.217424] RTL871X: wlan0Port-0  set opmode = 2
+[ 2416.243905] RTL871X: SetHwReg8188E:(HW_VAR_CHECK_TXBUF)TXBUF Empty(1) in 0 ms
+[ 2417.641083] RTL871X: survey done event(9) band:0 for wlan0
+[ 2417.641171] RTL871X: rtw_indicate_scan_done(wlan0)
+[ 2417.684424] RTL871X: =>rtl8188es_hal_deinit
+[ 2417.684451] RTL871X: =>hal_poweroff_8188es
+[ 2417.688257] RTL871X: SetHwReg8188E: bMacPwrCtrlOn=0
+[ 2417.693008] RTL871X: SetHwReg8188E: bMacPwrCtrlOn=0
+[ 2417.697528] RTL871X: <=hal_poweroff_8188es
+[ 2417.701648] RTL871X: <=rtl8188es_hal_deinit
+[ 2422.168387] type=1400 audit(1798381935.686:3140): avc: denied { getattr } for pid=3686 comm="b9dvbd" path="/data/data/tv.b9.sat" dev="mmcblk0p15" ino=1165 scontext=u:r:init:s0 tcontext=u:object_r:app_data_file:s0:c512,c768 tclass=dir permissive=1
+[ 2422.190496] type=1400 audit(1798381935.686:3140): avc: denied { getattr } for pid=3686 comm="b9dvbd" path="/data/data/tv.b9.sat" dev="mmcblk0p15" ino=1165 scontext=u:r:init:s0 tcontext=u:object_r:app_data_file:s0:c512,c768 tclass=dir permissive=1
+[ 2422.212159] type=1400 audit(1798381935.690:3141): avc: denied { execute_no_trans } for pid=31148 comm="b9dvbd" path="/system/bin/sh" dev="mmcblk0p12" ino=487 scontext=u:r:init:s0 tcontext=u:object_r:shell_exec:s0 tclass=file permissive=1
+[ 2432.230382] type=1400 audit(1798381935.690:3141): avc: denied { execute_no_trans } for pid=31148 comm="b9dvbd" path="/system/bin/sh" dev="mmcblk0p12" ino=487 scontext=u:r:init:s0 tcontext=u:object_r:shell_exec:s0 tclass=file permissive=1
+[ 2457.943394] type=1400 audit(1798381971.578:3161): avc: denied { getopt } for pid=3686 comm="b9dvbd" laddr=127.0.0.1 lport=8099 faddr=127.0.0.1 fport=52694 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=tcp_socket permissive=1
+[ 2457.963120] type=1400 audit(1798381971.578:3161): avc: denied { getopt } for pid=3686 comm="b9dvbd" laddr=127.0.0.1 lport=8099 faddr=127.0.0.1 fport=52694 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=tcp_socket permissive=1
+[ 2457.983101] type=1400 audit(1798381971.578:3162): avc: denied { write } for pid=3686 comm="b9dvbd" name="fwmarkd" dev="tmpfs" ino=2416 scontext=u:r:init:s0 tcontext=u:object_r:fwmarkd_socket:s0 tclass=sock_file permissive=1
+[ 2462.806200] type=1400 audit(1798381976.402:3173): avc: denied { connectto } for pid=3686 comm="b9dvbd" path="/dev/socket/fwmarkd" scontext=u:r:init:s0 tcontext=u:r:netd:s0 tclass=unix_stream_socket permissive=1
+[ 2462.826414] type=1400 audit(1798381976.402:3173): avc: denied { connectto } for pid=3686 comm="b9dvbd" path="/dev/socket/fwmarkd" scontext=u:r:init:s0 tcontext=u:r:netd:s0 tclass=unix_stream_socket permissive=1
+[ 2462.961121] type=1400 audit(1798381976.406:3177): avc: denied { getattr } for pid=3686 comm="b9dvbd" laddr=127.0.0.1 lport=8099 faddr=127.0.0.1 fport=52702 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=tcp_socket permissive=1
+[ 2466.162870] RTL871X: cfg80211_rtw_scan(wlan0)
+[ 2466.181583] RTL871X: +rtl8188es_hal_init
+[ 2466.191191] RTL871X: =>_InitPowerOn_8188ES
+[ 2466.204018] RTL871X: SetHwReg8188E: bMacPwrCtrlOn=1
+[ 2466.213523] RTL871X: <=_InitPowerOn_8188ES
+[ 2466.238779] RTL871X: rtl8188e_FirmwareDownload fw:NIC, size: 15262
+[ 2466.241240] RTL871X: rtl8188e_FirmwareDownload: fw_ver=1c fw_subver=0000 sig=0x88e1, Month=14, Date=27, Hour=7e, Minute=3b
+[ 2466.738672] ==> rtl8188e_iol_efuse_patch 
+[ 2467.063999] RTL871X: IS_HARDWARE_TYPE_8188ES=1
+[ 2467.066879] RTL871X: -rtl8188es_hal_init
+[ 2467.070788] RTL871X: rtl8188es_hal_init in 892ms
+[ 2467.077604] RTL871X: wlan0Port-0  set opmode = 2
+[ 2467.104332] RTL871X: SetHwReg8188E:(HW_VAR_CHECK_TXBUF)TXBUF Empty(1) in 0 ms
+[ 2468.266749] type=1400 audit(1798381981.902:3245): avc: denied { write } for pid=3686 comm="b9dvbd" name="fwmarkd" dev="tmpfs" ino=2416 scontext=u:r:init:s0 tcontext=u:object_r:fwmarkd_socket:s0 tclass=sock_file permissive=1
+[ 2468.313468] type=1400 audit(1798381981.902:3245): avc: denied { write } for pid=3686 comm="b9dvbd" name="fwmarkd" dev="tmpfs" ino=2416 scontext=u:r:init:s0 tcontext=u:object_r:fwmarkd_socket:s0 tclass=sock_file permissive=1
+[ 2468.588329] RTL871X: survey done event(8) band:0 for wlan0
+[ 2468.588406] RTL871X: rtw_indicate_scan_done(wlan0)
+[ 2468.632966] RTL871X: =>rtl8188es_hal_deinit
+[ 2468.633030] RTL871X: =>hal_poweroff_8188es
+[ 2468.637246] RTL871X: SetHwReg8188E: bMacPwrCtrlOn=0
+[ 2468.641640] RTL871X: SetHwReg8188E: bMacPwrCtrlOn=0
+[ 2468.646112] RTL871X: <=hal_poweroff_8188es
+[ 2468.650263] RTL871X: <=rtl8188es_hal_deinit
+[ 2485.601896] RTL871X: cfg80211_rtw_scan(wlan0)
+[ 2485.620609] RTL871X: +rtl8188es_hal_init
+[ 2485.630024] RTL871X: =>_InitPowerOn_8188ES
+[ 2485.642772] RTL871X: SetHwReg8188E: bMacPwrCtrlOn=1
+[ 2485.646578] RTL871X: <=_InitPowerOn_8188ES
+[ 2485.673816] RTL871X: rtl8188e_FirmwareDownload fw:NIC, size: 15262
+[ 2485.679690] RTL871X: rtl8188e_FirmwareDownload: fw_ver=1c fw_subver=0000 sig=0x88e1, Month=14, Date=27, Hour=7e, Minute=3b
+[ 2486.106695] ==> rtl8188e_iol_efuse_patch 
+[ 2486.430567] RTL871X: IS_HARDWARE_TYPE_8188ES=1
+[ 2486.433498] RTL871X: -rtl8188es_hal_init
+[ 2486.437393] RTL871X: rtl8188es_hal_init in 816ms
+[ 2486.443931] RTL871X: wlan0Port-0  set opmode = 2
+[ 2486.470574] RTL871X: SetHwReg8188E:(HW_VAR_CHECK_TXBUF)TXBUF Empty(1) in 4 ms
+[ 2487.828495] RTL871X: survey done event(8) band:0 for wlan0
+[ 2487.828577] RTL871X: rtw_indicate_scan_done(wlan0)
+[ 2487.871743] RTL871X: =>rtl8188es_hal_deinit
+[ 2487.871773] RTL871X: =>hal_poweroff_8188es
+[ 2487.875584] RTL871X: SetHwReg8188E: bMacPwrCtrlOn=0
+[ 2487.881296] RTL871X: SetHwReg8188E: bMacPwrCtrlOn=0
+[ 2487.884753] RTL871X: <=hal_poweroff_8188es
+[ 2487.888974] RTL871X: <=rtl8188es_hal_deinit
+[ 2491.818942] type=1400 audit(1798382005.458:3461): avc: denied { read write } for pid=2838 comm="netd" path="socket:[242841]" dev="sockfs" ino=242841 scontext=u:r:netd:s0 tcontext=u:r:init:s0 tclass=tcp_socket permissive=1
+[ 2502.597551] type=1400 audit(1798382016.230:3528): avc: denied { write } for pid=3686 comm="b9dvbd" name="value" dev="sysfs" ino=21713 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[ 2502.615996] type=1400 audit(1798382016.230:3528): avc: denied { write } for pid=3686 comm="b9dvbd" name="value" dev="sysfs" ino=21713 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[ 2502.634398] type=1400 audit(1798382016.234:3529): avc: denied { open } for pid=3686 comm="b9dvbd" path="/sys/devices/platform/pinctrl@14/gpiochip0/gpio/gpio507/value" dev="sysfs" ino=21713 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[ 2505.259830] type=1400 audit(1798382016.234:3529): avc: denied { open } for pid=3686 comm="b9dvbd" path="/sys/devices/platform/pinctrl@14/gpiochip0/gpio/gpio507/value" dev="sysfs" ino=21713 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[ 2508.025148] type=1400 audit(1798382021.662:3549): avc: denied { write } for pid=3686 comm="b9dvbd" name="value" dev="sysfs" ino=21713 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[ 2508.043873] type=1400 audit(1798382021.662:3549): avc: denied { write } for pid=3686 comm="b9dvbd" name="value" dev="sysfs" ino=21713 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[ 2508.062425] type=1400 audit(1798382021.662:3550): avc: denied { open } for pid=3686 comm="b9dvbd" path="/sys/devices/platform/pinctrl@14/gpiochip0/gpio/gpio507/value" dev="sysfs" ino=21713 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[ 2509.715711] type=1400 audit(1798382021.662:3550): avc: denied { open } for pid=3686 comm="b9dvbd" path="/sys/devices/platform/pinctrl@14/gpiochip0/gpio/gpio507/value" dev="sysfs" ino=21713 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[ 2509.787013] type=1400 audit(1798382023.374:3552): avc: denied { open } for pid=31401 comm="pool-4-thread-1" path="/sys/bus/sdio/devices" dev="sysfs" ino=7733 scontext=u:r:untrusted_app_27:s0:c512,c768 tcontext=u:object_r:sysfs:s0 tclass=dir permissive=1
