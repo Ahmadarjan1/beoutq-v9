@@ -2,26 +2,29 @@
   "items": [
     {
       "type": "ota",
-      "name": "beoutQ V9 Update v2.3 [S2X + S2] (2026-12-26)",
-      "version": "2.3 · 2026-12-26",
-      "date": "2026-12-26",
-      "desc": "إصلاح ظهور شبكات الواي فاي تلقائياً عند الإقلاع بدون تطبيقات خارجية (تفعيل المسح النشط + الموقع) + إصلاح التحديث بدون su + دعم S2X و S2",
+      "name": "beoutQ V9 Update v2.3 [S2X + S2] (2026-12-27)",
+      "version": "2.3 · 2026-12-27",
+      "date": "2026-12-27",
+      "desc": "إصلاح ظهور شبكات الواي فاي تلقائياً عند الإقلاع بدون تطبيقات خارجية + تعطيل البلوتوث نهائياً لمنع تداخل الواي فاي + دعم تيونر S2 (M88RS6000) و S2X (M88RS6060) مع إصلاح مؤشر الإشارة + إصلاح التحديث الهوائي والبيكونات بدون الحاجة لـ su + إضافة صندوق عرض تفاصيل التحديث والإصلاحات بنقاط + إصلاح تقطيع قنوات HEVC 1080i50 وإضافة نافذة All ECM List",
+      "desc_en": "Auto Wi-Fi scan & location wake on boot (no external apps needed) + Bluetooth permanently disabled to prevent Wi-Fi interference + Dual S2 (M88RS6000) & S2X (M88RS6060) tuner support with fixed signal bars + Rootless Online Update & Picons install (fixes su error=13) + Added What's New & Fixes changelog box in Online Update + Fixed HEVC 1080i50 stutter & added All ECM List modal",
       "url": "https://raw.githubusercontent.com/Ahmadarjan1/beoutq-v9/main/ota/beoutq_v9_2.3.b9ota",
-      "sha256": "4f0e59e17299460d934d616136a7a5a165bfa4914017c692960b46b246080dac",
-      "size": 2837654
+      "sha256": "d8717801288e446995430f6bc51e3a6391830f213e1ee76d756b566432694580",
+      "size": 2838390
     },
     {
       "type": "picons",
       "name": "picons_transparent_28k.tar",
       "version": "28,088 Picons · 149 MB",
-      "desc": "حزمة شعارات القنوات الشفافة الشاملة (28,088 شعار — مضغوطة بذكاء)",
+      "desc": "حزمة شعارات القنوات الشفافة الشاملة (28,088 شعار لجميع الأقمار) + مضغوطة بذكاء لتنزيل أسرع 5 أضعاف وبنفس الجودة والشفافية + تُثبّت مباشرة دون حذف قنواتك أو إعداداتك",
+      "desc_en": "Complete transparent channel logo pack (28,088 picons for all satellites) + Smartly compressed for 5x faster download with full transparency + Installs directly without erasing your channels or settings",
       "url": "https://github.com/Ahmadarjan1/beoutq-v9/releases/download/v9.0/picons_transparent_28k.tar",
       "sha256": "3b39afc21233ef80c175bb21c5548c4301e68d99c6cacdedbaabdb3ffd09c36d"
     },
     {
       "type": "softcam",
       "name": "SoftCam.Key (Shared BISS)",
-      "desc": "تحديث شفرات BISS التشاركية الفورية",
+      "desc": "تحديث فوري لملف شفرات BISS التشاركية لأحدث الفيدات والقنوات + يتم التحديث مباشرة وتفعيل الشفرات تلقائياً في OSCam",
+      "desc_en": "Instant update of shared BISS keys for latest feeds and channels + Applied and reloaded automatically in OSCam",
       "url": "https://beoutq-biss.ahmadalarjan2.workers.dev/SoftCam.Key"
     }
   ]
