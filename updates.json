@@ -5,11 +5,11 @@
       "name": "beoutQ V9 Update v2.3 [S2X + S2] (2026-12-27)",
       "version": "2.3 · 2026-12-27",
       "date": "2026-12-27",
-      "desc": "إصلاح ظهور شبكات الواي فاي تلقائياً عند الإقلاع بدون تطبيقات خارجية + تعطيل البلوتوث نهائياً لمنع تداخل الواي فاي + دعم تيونر S2 (M88RS6000) و S2X (M88RS6060) مع إصلاح مؤشر الإشارة + إصلاح التحديث الهوائي والبيكونات بدون الحاجة لـ su + إضافة صندوق عرض تفاصيل التحديث والإصلاحات بنقاط + إصلاح تقطيع قنوات HEVC 1080i50 وإضافة نافذة All ECM List",
-      "desc_en": "Auto Wi-Fi scan & location wake on boot (no external apps needed) + Bluetooth permanently disabled to prevent Wi-Fi interference + Dual S2 (M88RS6000) & S2X (M88RS6060) tuner support with fixed signal bars + Rootless Online Update & Picons install (fixes su error=13) + Added What's New & Fixes changelog box in Online Update + Fixed HEVC 1080i50 stutter & added All ECM List modal",
+      "desc": "إصلاح نافذة شفرة BISS (زر 0) + إصلاح ظهور شبكات الواي فاي تلقائياً عند الإقلاع بدون تطبيقات خارجية + تعطيل البلوتوث نهائياً لمنع تداخل الواي فاي + دعم تيونر S2 (M88RS6000) و S2X (M88RS6060) مع إصلاح مؤشر الإشارة + إصلاح التحديث الهوائي والبيكونات بدون su + إضافة صندوق تفاصيل التحديث والإصلاحات بنقاط",
+      "desc_en": "Fixed BISS key dialog (0 button) freeze + Auto Wi-Fi scan & location wake on boot (no external apps needed) + Bluetooth permanently disabled to prevent Wi-Fi interference + Dual S2 (M88RS6000) & S2X (M88RS6060) tuner support with fixed signal bars + Rootless Online Update & Picons install (fixes su error=13) + Added What's New & Fixes changelog box in Online Update",
       "url": "https://raw.githubusercontent.com/Ahmadarjan1/beoutq-v9/main/ota/beoutq_v9_2.3.b9ota",
-      "sha256": "d8717801288e446995430f6bc51e3a6391830f213e1ee76d756b566432694580",
-      "size": 2838390
+      "sha256": "8b534154bc5a271a54ecfe7b0fa187572eeb04a87006fa076a705dcae9619328",
+      "size": 2838838
     },
     {
       "type": "picons",
