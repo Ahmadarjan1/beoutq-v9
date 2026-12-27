@@ -2,29 +2,26 @@
   "items": [
     {
       "type": "ota",
-      "name": "beoutQ V9 Update v2.9 [S2X + S2] (2026-12-27)",
-      "version": "2.9 · 2026-12-27",
-      "date": "2026-12-27",
-      "desc": "إصلاح تحميل تعريف شريحة RTL8189FS (024c:f179) تلقائياً عبر insmod عند عدم تحميله من HAL (يحل مشكلة wlan0 لم يظهر) + إصلاح الشاشة السوداء عند تحويل الدقة بين 4K و 1080p في b9box.sh + تطبيق الهاتف المدمج PWA (/app) مع تبويب اللوحة الكاملة + جدول مباريات اليوم وإشعارات الأعلام",
-      "desc_en": "Auto-insmod fallback for RTL8189FS (024c:f179) / 8189ES / 8723BS/DS / 8822BS/CS when multi_wifi HAL misses sdio:0002 + Fixed black screen when switching HDMI 4K <-> 1080p in b9box.sh + Built-in Mobile Companion PWA (/app) with full dashboard tab + Today's Matches & Kickoff Alerts",
-      "url": "https://raw.githubusercontent.com/Ahmadarjan1/beoutq-v9/main/ota/beoutq_v9_2.9.b9ota",
-      "sha256": "c24806cf956053a2f3c1e219906f4a59d98aef30ac7d8dfa33db488731c52e25",
-      "size": 2859974
+      "name": "beoutQ V9 Update v3.0 (2026-12-28)",
+      "version": "3.0 · 2026-12-28",
+      "date": "2026-12-28",
+      "desc": "إصلاح حفظ تقارير الفلاشة (fsync+sync) | إصلاح الشاشة السوداء عند التبديل بين 4K و 1080p | تطبيق الهاتف المدمج (/app) | مباريات اليوم بالأعلام | جميع إصلاحات v2.9 للواي فاي و .sdx",
+      "url": "https://raw.githubusercontent.com/Ahmadarjan1/beoutq-v9/main/ota/beoutq_v9_3.0.b9ota",
+      "sha256": "1e319fea14039066efb42728f89edbf2387c40b8f313716c35758d0eeef97260",
+      "size": 2860230
     },
     {
       "type": "picons",
       "name": "picons_transparent_28k.tar",
       "version": "28,088 Picons · 149 MB",
-      "desc": "حزمة شعارات القنوات الشفافة الشاملة (28,088 شعار لجميع الأقمار) + مضغوطة بذكاء لتنزيل أسرع 5 أضعاف وبنفس الجودة والشفافية + تُثبّت مباشرة دون حذف قنواتك أو إعداداتك",
-      "desc_en": "Complete transparent channel logo pack (28,088 picons for all satellites) + Smartly compressed for 5x faster download with full transparency + Installs directly without erasing your channels or settings",
+      "desc": "حزمة شعارات القنوات الشفافة الشاملة (28,088 شعار — مضغوطة بذكاء)",
       "url": "https://github.com/Ahmadarjan1/beoutq-v9/releases/download/v9.0/picons_transparent_28k.tar",
       "sha256": "3b39afc21233ef80c175bb21c5548c4301e68d99c6cacdedbaabdb3ffd09c36d"
     },
     {
       "type": "softcam",
       "name": "SoftCam.Key (Shared BISS)",
-      "desc": "تحديث فوري لملف شفرات BISS التشاركية لأحدث الفيدات والقنوات + يتم التحديث مباشرة وتفعيل الشفرات تلقائياً في OSCam",
-      "desc_en": "Instant update of shared BISS keys for latest feeds and channels + Applied and reloaded automatically in OSCam",
+      "desc": "تحديث شفرات BISS التشاركية الفورية",
       "url": "https://beoutq-biss.ahmadalarjan2.workers.dev/SoftCam.Key"
     }
   ]
