@@ -2,14 +2,14 @@
   "items": [
     {
       "type": "ota",
-      "name": "beoutQ V9 Update v2.4 [S2X + S2] (2026-12-27)",
-      "version": "2.4 · 2026-12-27",
+      "name": "beoutQ V9 Update v2.5 [S2X + S2] (2026-12-27)",
+      "version": "2.5 · 2026-12-27",
       "date": "2026-12-27",
-      "desc": "إصلاح نافذة شفرة BISS (زر 0) + إضافة فحص وإصلاح الواي فاي تلقائياً وإرسال تقرير الجهاز المدمج في إعدادات الشبكة + إصلاح ترتيب القنوات عند الاستيراد لجميع الصيغ (.chl / .sdx / .db / lamedb) + إضافة تصدير CHMax (.chl) ورفع القنوات من الجوال عبر صفحة الويب + إزاحة قائمة الأقمار بجانب قائمة القنوات بدون تداخل + إضافة صندوق عرض تفاصيل التحديث بنقاط + دعم تيونر S2 و S2X مع تعطيل البلوتوث نهائياً",
-      "desc_en": "Fixed BISS key dialog (0 button) + Built-in Wi-Fi Auto-Fix & Send Hardware Report in Network Settings + Fixed channel order import for all formats (.chl / .sdx / .db / lamedb) + Added CHMax (.chl) export & phone/web channel upload + Positioned Satellite List cleanly beside Channel List + Added What's New changelog box in Online Update + Dual S2 & S2X tuner support with Bluetooth permanently disabled",
-      "url": "https://raw.githubusercontent.com/Ahmadarjan1/beoutq-v9/main/ota/beoutq_v9_2.4.b9ota",
-      "sha256": "7f331f704002ce75c4095ea39a3bfd259af2b5dc4ea358e341beaececebeccc3",
-      "size": 2846646
+      "desc": "إصلاح جذري لتعليق شريحة الواي فاي SDIO (إعادة تغذية كاملة 0->1 + فحص وإصلاح تلقائي) + إصلاح إرسال تقرير الجهاز للمطور (HTTP 200 / USB) + إضافة مواقيت الصلاة وتنبيه الأذان على الشاشة + بحث عدة أقمار دفعة واحدة + البحث السريع FastScan + حذف قنوات قمر كامل + تعديل PIDs القناة + إعدادات VPN + إصلاح نافذة BISS (زر 0) + إصلاح ترتيب القنوات وتصدير CHMax (.chl)",
+      "desc_en": "Hard SDIO Wi-Fi power-cycle fix (0->1 reset + Auto-Fix) + Fixed built-in Hardware Report upload (HTTP 200 / USB) + Added Prayer Times & Adhan On-Screen Alert + Multi-Satellite Search + FastScan NIT + Delete Satellite Channels + Edit Channel PIDs + VPN Settings + Fixed BISS dialog (0) + Fixed ordered channel imports & CHMax (.chl) export",
+      "url": "https://raw.githubusercontent.com/Ahmadarjan1/beoutq-v9/main/ota/beoutq_v9_2.5.b9ota",
+      "sha256": "2f5ca345fbb8555f32f0a16c4de34bcd3d40e5797d8c795988c604a97226b5ac",
+      "size": 2853078
     },
     {
       "type": "picons",
