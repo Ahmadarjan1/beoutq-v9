@@ -1,0 +1,131 @@
+================ beoutQ V9 BUILT-IN HW DUMP ================
+Date: 2026-12-27 18:11:11
+Model: S905X | Board: franklin | Android: 9
+Kernel: Linux version 4.9.113 (nayam@ubuntu-bionic-android-reference) (gcc version 6.3.1 20170109 (Linaro GCC 6.3-2017.02) ) #1 SMP PREEMPT Sun May 24 14:41:43 UTC 2020
+WiFi Summary: NotDetected
+Tuner Summary: m88rs6060
+wlan0 exists: false
+
+--- SDIO DEVICES ---
+
+--- USB DEVICES ---
+
+--- I2C DEVICES ---
+0-0069 -> m88rs6060
+i2c-0 -> Meson I2C adapter
+
+--- /proc/modules ---
+b9s2x_fe 40960 0 - Live 0x00000000 (O)
+aml_hardware_dmx 131072 6 b9s2x_fe, Live 0x00000000 (O)
+b9wifi 16384 0 - Live 0x00000000 (O)
+mali 290816 16 - Live 0x00000000 (O)
+encoder 45056 0 - Live 0x00000000 (O)
+amvdec_avs2 176128 0 - Live 0x00000000 (O)
+amvdec_vp9 135168 0 - Live 0x00000000 (O)
+amvdec_vc1 49152 0 - Live 0x00000000 (O)
+amvdec_real 32768 0 - Live 0x00000000 (O)
+amvdec_mmpeg4 32768 0 - Live 0x00000000 (O)
+amvdec_mpeg4 49152 0 - Live 0x00000000 (O)
+amvdec_mmpeg12 40960 0 - Live 0x00000000 (O)
+amvdec_mpeg12 81920 0 - Live 0x00000000 (O)
+amvdec_mmjpeg 24576 0 - Live 0x00000000 (O)
+amvdec_mjpeg 32768 0 - Live 0x00000000 (O)
+amvdec_h265 126976 0 - Live 0x00000000 (O)
+amvdec_h264mvc 49152 0 - Live 0x00000000 (O)
+amvdec_mh264 143360 0 - Live 0x00000000 (O)
+amvdec_h264 110592 0 - Live 0x00000000 (O)
+amvdec_avs 57344 0 - Live 0x00000000 (O)
+stream_input 151552 13 aml_hardware_dmx,amvdec_avs2,amvdec_vp9,amvdec_real,amvdec_mmpeg12,amvdec_mpeg12,amvdec_h265,amvdec_h264mvc,amvdec_mh264,amvdec_h264,amvdec_avs, Live 0x00000000 (O)
+decoder_common 143360 17 encoder,amvdec_avs2,amvdec_vp9,amvdec_vc1,amvdec_real,amvdec_mmpeg4,amvdec_mpeg4,amvdec_mmpeg12,amvdec_mpeg12,amvdec_mmjpeg,amvdec_mjpeg,amvdec_h265,amvdec_h264mvc,amvdec_mh264,amvdec_h264,amvdec_avs,stream_input, Live 0x00000000 (O)
+firmware 24576 18 encoder,amvdec_avs2,amvdec_vp9,amvdec_vc1,amvdec_real,amvdec_mmpeg4,amvdec_mpeg4,amvdec_mmpeg12,amvdec_mpeg12,amvdec_mmjpeg,amvdec_mjpeg,amvdec_h265,amvdec_h264mvc,amvdec_mh264,amvdec_h264,amvdec_avs,stream_input,decoder_common, Live 0x00000000 (O)
+media_clock 36864 12 aml_hardware_dmx,encoder,amvdec_avs2,amvdec_vp9,amvdec_mpeg12,amvdec_h265,amvdec_mh264,amvdec_h264,amvdec_avs,stream_input,decoder_common,firmware, Live 0x00000000 (O)
+tb_detect 20480 0 - Live 0x00000000 (O)
+
+--- WIFI / BT SETTINGS ---
+wifi_on=1
+scan_always=1
+loc_mode=3
+bt_on=0
+Device "wlan0" does not exist.
+
+--- DMESG (WiFi/SDIO/DVB) ---
+[   62.409698] aml_wifi wifi: [usb_power_control] Set WiFi power on !
+[   62.833775] aml_wifi wifi: [pci_reinit] pci wifi reinit!
+[   62.833817] aml_wifi wifi: [wifi_power_ioctl] Set sdio wifi power up!
+[   62.841808] aml_wifi wifi: [wifi_power_ioctl] wifi interface dev type: sdio, length = 4
+[   63.527294] type=1400 audit(1798384160.004:909): avc: denied { write } for pid=3740 comm="b9dvbd" name="value" dev="sysfs" ino=20927 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[   63.530445] type=1400 audit(1798384160.004:909): avc: denied { write } for pid=3740 comm="b9dvbd" name="value" dev="sysfs" ino=20927 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[   63.530574] type=1400 audit(1798384160.004:910): avc: denied { open } for pid=3740 comm="b9dvbd" path="/sys/devices/platform/pinctrl@14/gpiochip0/gpio/gpio507/value" dev="sysfs" ino=20927 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[   63.530987] type=1400 audit(1798384160.004:910): avc: denied { open } for pid=3740 comm="b9dvbd" path="/sys/devices/platform/pinctrl@14/gpiochip0/gpio/gpio507/value" dev="sysfs" ino=20927 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[   79.975483] aml_wifi wifi: [wifi_power_ioctl] ioctl Set sdio wifi power down!
+[   80.213022] aml_wifi wifi: [usb_power_control] Set WiFi power on !
+[   80.413803] aml_wifi wifi: [pci_reinit] pci wifi reinit!
+[   80.413839] aml_wifi wifi: [wifi_power_ioctl] Set sdio wifi power up!
+[   80.420382] aml_wifi wifi: [wifi_power_ioctl] wifi interface dev type: sdio, length = 4
+[   96.339603] aml_wifi wifi: [wifi_power_ioctl] ioctl Set sdio wifi power down!
+[   96.554084] aml_wifi wifi: [usb_power_control] Set WiFi power on !
+[   96.755108] aml_wifi wifi: [pci_reinit] pci wifi reinit!
+[   96.755206] aml_wifi wifi: [wifi_power_ioctl] Set sdio wifi power up!
+[   96.761944] aml_wifi wifi: [wifi_power_ioctl] wifi interface dev type: sdio, length = 4
+[  112.651206] aml_wifi wifi: [wifi_power_ioctl] ioctl Set sdio wifi power down!
+[  126.834481] type=1400 audit(1798384223.612:1004): avc: denied { write } for pid=3740 comm="b9dvbd" name="value" dev="sysfs" ino=20927 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[  126.848009] type=1400 audit(1798384223.612:1004): avc: denied { write } for pid=3740 comm="b9dvbd" name="value" dev="sysfs" ino=20927 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[  126.866881] type=1400 audit(1798384223.612:1005): avc: denied { open } for pid=3740 comm="b9dvbd" path="/sys/devices/platform/pinctrl@14/gpiochip0/gpio/gpio507/value" dev="sysfs" ino=20927 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[  126.889661] type=1400 audit(1798384223.612:1005): avc: denied { open } for pid=3740 comm="b9dvbd" path="/sys/devices/platform/pinctrl@14/gpiochip0/gpio/gpio507/value" dev="sysfs" ino=20927 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[  127.034379] aml_wifi wifi: [usb_power_control] Set WiFi power on !
+[  127.235519] aml_wifi wifi: [pci_reinit] pci wifi reinit!
+[  127.235556] aml_wifi wifi: [wifi_power_ioctl] Set sdio wifi power up!
+[  127.242335] aml_wifi wifi: [wifi_power_ioctl] wifi interface dev type: sdio, length = 4
+[  143.327537] aml_wifi wifi: [wifi_power_ioctl] ioctl Set sdio wifi power down!
+[  143.552174] aml_wifi wifi: [usb_power_control] Set WiFi power on !
+[  143.752930] aml_wifi wifi: [pci_reinit] pci wifi reinit!
+[  143.752967] aml_wifi wifi: [wifi_power_ioctl] Set sdio wifi power up!
+[  143.759500] aml_wifi wifi: [wifi_power_ioctl] wifi interface dev type: sdio, length = 4
+[  150.749919] type=1400 audit(1798384247.512:1010): avc: denied { open } for pid=3869 comm="pool-4-thread-1" path="/sys/bus/sdio/devices" dev="sysfs" ino=7733 scontext=u:r:untrusted_app_27:s0:c512,c768 tcontext=u:object_r:sysfs:s0 tclass=dir permissive=1
+[  150.772376] type=1400 audit(1798384247.512:1010): avc: denied { open } for pid=3869 comm="pool-4-thread-1" path="/sys/bus/sdio/devices" dev="sysfs" ino=7733 scontext=u:r:untrusted_app_27:s0:c512,c768 tcontext=u:object_r:sysfs:s0 tclass=dir permissive=1
+[  156.726304] aml_wifi wifi: [usb_power_control] Set BT power on !
+[  157.279360] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[  157.280333] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[  157.287064] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:52
+[  157.293759] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[  157.299136] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[  157.305893] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:52
+[  157.320442] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[  157.321434] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[  157.327877] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:8
+[  157.334772] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[  157.340156] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[  157.346925] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:5
+[  157.353403] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[  157.358873] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[  157.365442] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:5
+[  157.372326] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[  157.377579] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[  157.384020] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:5
+[  157.391068] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[  157.396305] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[  157.403026] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:5
+[  157.409713] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[  157.415012] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[  157.421778] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:55
+[  157.428439] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[  157.433814] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[  157.440484] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:55
+[  157.447212] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[  157.452618] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[  157.459343] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:55
+[  157.465955] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[  157.471419] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[  157.478118] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:55
+[  157.484849] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[  157.490229] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[  157.497068] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:1
+[  157.503619] meson-mmc: [sdio_reinit] finish
+[  158.559617] type=1400 audit(1798384253.012:1046): avc: denied { open } for pid=7387 comm="tmp-mksh" path="/sys/module/b9wifi/parameters/rescan" dev="sysfs" ino=20601 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[  159.893005] aml_wifi wifi: [wifi_power_ioctl] ioctl Set sdio wifi power down!
+[  160.113019] aml_wifi wifi: [usb_power_control] Set WiFi power on !
+[  160.313781] aml_wifi wifi: [pci_reinit] pci wifi reinit!
+[  160.313830] aml_wifi wifi: [wifi_power_ioctl] Set sdio wifi power up!
+[  160.320539] aml_wifi wifi: [wifi_power_ioctl] wifi interface dev type: sdio, length = 4
+[  171.842764] type=1400 audit(1798384268.588:1051): avc: denied { open } for pid=3869 comm="pool-4-thread-1" path="/sys/bus/sdio/devices" dev="sysfs" ino=7733 scontext=u:r:untrusted_app_27:s0:c512,c768 tcontext=u:object_r:sysfs:s0 tclass=dir permissive=1
+[  171.864476] type=1400 audit(1798384268.588:1051): avc: denied { open } for pid=3869 comm="pool-4-thread-1" path="/sys/bus/sdio/devices" dev="sysfs" ino=7733 scontext=u:r:untrusted_app_27:s0:c512,c768 tcontext=u:object_r:sysfs:s0 tclass=dir permissive=1
