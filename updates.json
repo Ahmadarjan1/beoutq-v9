@@ -2,14 +2,14 @@
   "items": [
     {
       "type": "ota",
-      "name": "beoutQ V9 Update v2.5 [S2X + S2] (2026-12-27)",
-      "version": "2.5 · 2026-12-27",
+      "name": "beoutQ V9 Update v2.6 [S2X + S2] (2026-12-27)",
+      "version": "2.6 · 2026-12-27",
       "date": "2026-12-27",
-      "desc": "إصلاح جذري لتعليق شريحة الواي فاي SDIO (إعادة تغذية كاملة 0->1 + فحص وإصلاح تلقائي) + إصلاح إرسال تقرير الجهاز للمطور (HTTP 200 / USB) + إضافة مواقيت الصلاة وتنبيه الأذان على الشاشة + بحث عدة أقمار دفعة واحدة + البحث السريع FastScan + حذف قنوات قمر كامل + تعديل PIDs القناة + إعدادات VPN + إصلاح نافذة BISS (زر 0) + إصلاح ترتيب القنوات وتصدير CHMax (.chl)",
-      "desc_en": "Hard SDIO Wi-Fi power-cycle fix (0->1 reset + Auto-Fix) + Fixed built-in Hardware Report upload (HTTP 200 / USB) + Added Prayer Times & Adhan On-Screen Alert + Multi-Satellite Search + FastScan NIT + Delete Satellite Channels + Edit Channel PIDs + VPN Settings + Fixed BISS dialog (0) + Fixed ordered channel imports & CHMax (.chl) export",
-      "url": "https://raw.githubusercontent.com/Ahmadarjan1/beoutq-v9/main/ota/beoutq_v9_2.5.b9ota",
-      "sha256": "2f5ca345fbb8555f32f0a16c4de34bcd3d40e5797d8c795988c604a97226b5ac",
-      "size": 2853078
+      "desc": "إصلاح استيراد قنوات .sdx (قراءة SID الصحيح بدل PMT لتشغيل القنوات فوراً) + إصلاح تعارض إقلاع الواي فاي في b9dvb.sh (إعادة تغذية /dev/wifi_power قبل الفحص + دعم فلاشات Wi-Fi USB) + فتح المسح النشط لكل القنوات 1-13 (chan_plan=0x21) وتعطيل توفير الطاقة لشريحة RTL8189ES/FS + جميع ميزات v2.5",
+      "desc_en": "Fixed .sdx channel import (reads real SID at +16 instead of PMT PID at +12) + Fixed b9dvb.sh Wi-Fi boot race (/dev/wifi_power cycle + rescan before check + USB Wi-Fi safe) + Enabled active scan on all 13 channels (chan_plan=0x21) & disabled FW power-save on RTL8189ES/FS + all v2.5 features",
+      "url": "https://raw.githubusercontent.com/Ahmadarjan1/beoutq-v9/main/ota/beoutq_v9_2.6.b9ota",
+      "sha256": "73c13f40f58870531bb50a2943a94288102b90eb31f1e0d93b5f3844f77b5f2c",
+      "size": 2847974
     },
     {
       "type": "picons",
