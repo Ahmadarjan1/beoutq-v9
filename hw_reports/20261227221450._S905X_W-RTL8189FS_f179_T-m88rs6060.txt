@@ -1,0 +1,133 @@
+================ beoutQ V9 BUILT-IN HW DUMP ================
+Date: 2026-12-28 01:14:49
+Model: S905X | Board: franklin | Android: 9
+Kernel: Linux version 4.9.113 (nayam@ubuntu-bionic-android-reference) (gcc version 6.3.1 20170109 (Linaro GCC 6.3-2017.02) ) #1 SMP PREEMPT Sun May 24 14:41:43 UTC 2020
+WiFi Summary: RTL8189FS_f179
+Tuner Summary: m88rs6060
+wlan0 exists: false
+
+--- SDIO DEVICES ---
+sdio:0001:1 -> 024c:f179 | sdio:c07v024CdF179
+
+--- USB DEVICES ---
+
+--- I2C DEVICES ---
+0-0069 -> m88rs6060
+i2c-0 -> Meson I2C adapter
+
+--- /proc/modules ---
+b9s2x_fe 40960 0 - Live 0x00000000 (O)
+aml_hardware_dmx 131072 6 b9s2x_fe, Live 0x00000000 (O)
+8189fs 2019328 1 - Loading 0x00000000 (O+)
+b9wifi 16384 0 - Live 0x00000000 (O)
+mali 290816 21 - Live 0x00000000 (O)
+encoder 45056 0 - Live 0x00000000 (O)
+amvdec_avs2 176128 0 - Live 0x00000000 (O)
+amvdec_vp9 135168 0 - Live 0x00000000 (O)
+amvdec_vc1 49152 0 - Live 0x00000000 (O)
+amvdec_real 32768 0 - Live 0x00000000 (O)
+amvdec_mmpeg4 32768 0 - Live 0x00000000 (O)
+amvdec_mpeg4 49152 0 - Live 0x00000000 (O)
+amvdec_mmpeg12 40960 0 - Live 0x00000000 (O)
+amvdec_mpeg12 81920 0 - Live 0x00000000 (O)
+amvdec_mmjpeg 24576 0 - Live 0x00000000 (O)
+amvdec_mjpeg 32768 0 - Live 0x00000000 (O)
+amvdec_h265 126976 0 - Live 0x00000000 (O)
+amvdec_h264mvc 49152 0 - Live 0x00000000 (O)
+amvdec_mh264 143360 0 - Live 0x00000000 (O)
+amvdec_h264 110592 0 - Live 0x00000000 (O)
+amvdec_avs 57344 0 - Live 0x00000000 (O)
+stream_input 151552 13 aml_hardware_dmx,amvdec_avs2,amvdec_vp9,amvdec_real,amvdec_mmpeg12,amvdec_mpeg12,amvdec_h265,amvdec_h264mvc,amvdec_mh264,amvdec_h264,amvdec_avs, Live 0x00000000 (O)
+decoder_common 143360 17 encoder,amvdec_avs2,amvdec_vp9,amvdec_vc1,amvdec_real,amvdec_mmpeg4,amvdec_mpeg4,amvdec_mmpeg12,amvdec_mpeg12,amvdec_mmjpeg,amvdec_mjpeg,amvdec_h265,amvdec_h264mvc,amvdec_mh264,amvdec_h264,amvdec_avs,stream_input, Live 0x00000000 (O)
+firmware 24576 18 encoder,amvdec_avs2,amvdec_vp9,amvdec_vc1,amvdec_real,amvdec_mmpeg4,amvdec_mpeg4,amvdec_mmpeg12,amvdec_mpeg12,amvdec_mmjpeg,amvdec_mjpeg,amvdec_h265,amvdec_h264mvc,amvdec_mh264,amvdec_h264,amvdec_avs,stream_input,decoder_common, Live 0x00000000 (O)
+media_clock 36864 12 aml_hardware_dmx,encoder,amvdec_avs2,amvdec_vp9,amvdec_mpeg12,amvdec_h265,amvdec_mh264,amvdec_h264,amvdec_avs,stream_input,decoder_common,firmware, Live 0x00000000 (O)
+tb_detect 20480 0 - Live 0x00000000 (O)
+
+--- WIFI / BT SETTINGS ---
+wifi_on=1
+scan_always=0
+loc_mode=3
+bt_on=1
+Device "wlan0" does not exist.
+
+--- DMESG (WiFi/SDIO/DVB) ---
+[   31.056686] RTW: sdio_power_on_check: 0x100 cmd52 and cmd53 is not the same(index:7).
+[   31.069344] meson-mmc: sdio: warning... data crc, vstat:0xa3ff2001, virqc:3fff
+[   31.089900] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   31.096499] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:53
+[   31.102378] RTW: sdio_power_on_check: 0x100 cmd52 and cmd53 is not the same(index:8).
+[   31.563105] aml dvb init
+[   31.563619] DVB: probe amlogic dvb driver
+[   31.564451] DVB: ts0: parallel
+[   31.568737] DVB: ts0_control: 0x0
+[   31.581799] DVB: read error:ts1_control: 0x0
+[   31.581829] DVB: read error:ts2_control: 0x0
+[   31.585095] DVB: registering new adapter (amlogic-dvb)
+[   31.596452] DVB: demux init
+[   31.607463] DVB: demux init
+[   31.611195] DVB: demux init
+[   31.614788] DVB:++++async fifo 0 buf size 524288, flush size 262144
+[   32.106602] i2c i2c-0: found a 'Montage m88rs6060' in cold state
+[   32.109815] i2c i2c-0: downloading firmware from file 'dvb-demod-m88rs6060.fw'
+[   32.872270] i2c i2c-0: found a 'Montage m88rs6060' in warm state
+[   32.897958] amlogic-dvb dvb: DVB: registering adapter 0 frontend 0 (Montage m88rs6060)...
+[   32.904797] b9s2x-fe b9s2x-fe: M88RS6060 registered
+[   34.338495] DVB: demux0 smallsec buf disable
+[   34.338498] DVB: demux0 timeout disable
+[   34.338502] DVB: demux0 timeout enable:timeout(9000),ch(0xfffffff8),match(1)
+[   35.212623] meson-mmc: sdio: resp_timeout,vstat:0xa3ff3800,virqc:3fff
+[   35.212629] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   35.212677] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:53
+[   35.214157] RTW: sdio_power_on_check: 0x100 cmd52 and cmd53 is not the same(index:9).
+[   39.308623] meson-mmc: sdio: desc_timeout,vstat:0xa3ff3000,virqc:3fff
+[   39.309601] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   39.316430] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:53
+[   39.323527] RTW: sdio_power_on_check: 0x100 cmd52 and cmd53 is not the same(index:10).
+[   39.868637] type=1400 audit(1798409664.183:789): avc: denied { ioctl } for pid=3704 comm="b9dvbd" path="/dev/dvb0.frontend0" dev="tmpfs" ino=33131 ioctlcmd=0x6f52 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file permissive=1
+[   40.075782] type=1400 audit(1798409664.183:789): avc: denied { ioctl } for pid=3704 comm="b9dvbd" path="/dev/dvb0.frontend0" dev="tmpfs" ino=33131 ioctlcmd=0x6f52 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file permissive=1
+[   40.134294] type=1400 audit(1798409664.443:790): avc: denied { write } for pid=3704 comm="b9dvbd" name="dvb0.demux0" dev="tmpfs" ino=22114 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file permissive=1
+[   40.160897] type=1400 audit(1798409664.443:790): avc: denied { write } for pid=3704 comm="b9dvbd" name="dvb0.demux0" dev="tmpfs" ino=22114 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file permissive=1
+[   40.175970] type=1400 audit(1798409664.443:791): avc: granted { read open } for pid=3704 comm="b9dvbd" path="/dev/dvb0.demux0" dev="tmpfs" ino=22114 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[   40.232552] type=1400 audit(1798409664.443:791): avc: granted { read open } for pid=3704 comm="b9dvbd" path="/dev/dvb0.demux0" dev="tmpfs" ino=22114 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[   40.272495] DVB:++++async fifo 0 buf size 524288, flush size 32768
+[   40.343940] type=1400 audit(1798409664.599:792): avc: granted { read } for pid=3704 comm="b9dvbd" name="dvb0.demux0" dev="tmpfs" ino=22114 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[   40.425238] type=1400 audit(1798409664.599:792): avc: granted { read } for pid=3704 comm="b9dvbd" name="dvb0.demux0" dev="tmpfs" ino=22114 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[   40.439319] type=1400 audit(1798409664.599:793): avc: granted { read open } for pid=3704 comm="b9dvbd" path="/dev/dvb0.demux0" dev="tmpfs" ino=22114 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[   43.433632] meson-mmc: sdio: desc_timeout,vstat:0xa3ff3000,virqc:3fff
+[   43.434616] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   43.441279] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:53
+[   43.447531] RTW: sdio_power_on_check: 0x100 cmd52 and cmd53 is not the same(index:11).
+[   45.191148] type=1400 audit(1798409669.431:863): avc: denied { write } for pid=3704 comm="b9dvbd" name="value" dev="sysfs" ino=21043 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[   45.208207] type=1400 audit(1798409669.431:863): avc: denied { write } for pid=3704 comm="b9dvbd" name="value" dev="sysfs" ino=21043 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[   45.223270] type=1400 audit(1798409669.431:864): avc: denied { open } for pid=3704 comm="b9dvbd" path="/sys/devices/platform/pinctrl@14/gpiochip0/gpio/gpio507/value" dev="sysfs" ino=21043 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[   46.682002] type=1400 audit(1798409669.431:864): avc: denied { open } for pid=3704 comm="b9dvbd" path="/sys/devices/platform/pinctrl@14/gpiochip0/gpio/gpio507/value" dev="sysfs" ino=21043 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[   47.553680] meson-mmc: sdio: desc_timeout,vstat:0xa3ff3000,virqc:3fff
+[   47.553686] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   47.553751] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:53
+[   47.553873] RTW: sdio_power_on_check: 0x100 cmd52 and cmd53 is not the same(index:12).
+[   48.174120] b9wifi: switch again
+[   48.641158] type=1400 audit(1798409671.639:866): avc: denied { execute_no_trans } for pid=4592 comm="b9dvb.sh" path="/vendor/bin/toybox_vendor" dev="mmcblk0p12" ino=3300 scontext=u:r:init:s0 tcontext=u:object_r:vendor_toolbox_exec:s0 tclass=file permissive=1
+[   48.641503] type=1400 audit(1798409671.639:866): avc: denied { execute_no_trans } for pid=4592 comm="b9dvb.sh" path="/vendor/bin/toybox_vendor" dev="mmcblk0p12" ino=3300 scontext=u:r:init:s0 tcontext=u:object_r:vendor_toolbox_exec:s0 tclass=file permissive=1
+[   51.308291] type=1400 audit(1798409675.551:874): avc: denied { write } for pid=3704 comm="b9dvbd" name="value" dev="sysfs" ino=21043 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[   51.329000] type=1400 audit(1798409675.551:874): avc: denied { write } for pid=3704 comm="b9dvbd" name="value" dev="sysfs" ino=21043 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[   51.435830] type=1400 audit(1798409675.551:875): avc: denied { open } for pid=3704 comm="b9dvbd" path="/sys/devices/platform/pinctrl@14/gpiochip0/gpio/gpio507/value" dev="sysfs" ino=21043 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[   51.630196] type=1400 audit(1798409675.551:875): avc: denied { open } for pid=3704 comm="b9dvbd" path="/sys/devices/platform/pinctrl@14/gpiochip0/gpio/gpio507/value" dev="sysfs" ino=21043 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[   51.648621] meson-mmc: sdio: desc_timeout,vstat:0xa3ff3000,virqc:3fff
+[   51.648624] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   51.648660] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:53
+[   51.648729] RTW: sdio_power_on_check: 0x100 cmd52 and cmd53 is not the same(index:13).
+[   51.841109] type=1400 audit(1798409675.887:877): avc: denied { execute_no_trans } for pid=4742 comm="b9dvb.sh" path="/system/bin/svc" dev="mmcblk0p12" ino=511 scontext=u:r:init:s0 tcontext=u:object_r:system_file:s0 tclass=file permissive=1
+[   51.864155] type=1400 audit(1798409675.887:877): avc: denied { execute_no_trans } for pid=4742 comm="b9dvb.sh" path="/system/bin/svc" dev="mmcblk0p12" ino=511 scontext=u:r:init:s0 tcontext=u:object_r:system_file:s0 tclass=file permissive=1
+[   55.743623] meson-mmc: sdio: desc_timeout,vstat:0xa3ff3000,virqc:3fff
+[   55.744596] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   55.751383] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:53
+[   55.757272] RTW: sdio_power_on_check: 0x100 cmd52 and cmd53 is not the same(index:14).
+[   55.831972] b9wifi: insmod 8189fs.ko
+[   59.878674] meson-mmc: sdio: desc_timeout,vstat:0xa3ff3000,virqc:3fff
+[   59.879658] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   59.886519] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:53
+[   59.892515] RTW: sdio_power_on_check: 0x100 cmd52 and cmd53 is not the same(index:15).
+[   64.001615] meson-mmc: sdio: desc_timeout,vstat:0xa3ff3000,virqc:3fff
+[   64.002589] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   64.009208] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:53
+[   64.015215] RTW: sdio_power_on_check: 0x100 cmd52 and cmd53 is not the same(index:16).
