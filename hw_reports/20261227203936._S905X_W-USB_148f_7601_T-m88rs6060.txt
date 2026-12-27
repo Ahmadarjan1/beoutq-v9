@@ -1,0 +1,108 @@
+================ beoutQ V9 BUILT-IN HW DUMP ================
+Date: 2026-12-27 23:39:34
+Model: S905X | Board: franklin | Android: 9
+Kernel: Linux version 4.9.113 (nayam@ubuntu-bionic-android-reference) (gcc version 6.3.1 20170109 (Linaro GCC 6.3-2017.02) ) #1 SMP PREEMPT Sun May 24 14:41:43 UTC 2020
+WiFi Summary: USB_148f:7601
+Tuner Summary: m88rs6060
+wlan0 exists: false
+
+--- SDIO DEVICES ---
+
+--- USB DEVICES ---
+1-1 -> ffff:5678 | Disk 2.0
+1-2 -> 148f:7601 | 802.11 n WLAN
+
+--- I2C DEVICES ---
+0-0069 -> m88rs6060
+i2c-0 -> Meson I2C adapter
+
+--- /proc/modules ---
+b9s2x_fe 40960 0 - Live 0x00000000 (O)
+aml_hardware_dmx 131072 7 b9s2x_fe, Live 0x00000000 (O)
+b9wifi 16384 0 - Live 0x00000000 (O)
+mali 290816 26 - Live 0x00000000 (O)
+encoder 45056 0 - Live 0x00000000 (O)
+amvdec_avs2 176128 0 - Live 0x00000000 (O)
+amvdec_vp9 135168 0 - Live 0x00000000 (O)
+amvdec_vc1 49152 0 - Live 0x00000000 (O)
+amvdec_real 32768 0 - Live 0x00000000 (O)
+amvdec_mmpeg4 32768 0 - Live 0x00000000 (O)
+amvdec_mpeg4 49152 0 - Live 0x00000000 (O)
+amvdec_mmpeg12 40960 0 - Live 0x00000000 (O)
+amvdec_mpeg12 81920 0 - Live 0x00000000 (O)
+amvdec_mmjpeg 24576 0 - Live 0x00000000 (O)
+amvdec_mjpeg 32768 0 - Live 0x00000000 (O)
+amvdec_h265 126976 0 - Live 0x00000000 (O)
+amvdec_h264mvc 49152 0 - Live 0x00000000 (O)
+amvdec_mh264 143360 0 - Live 0x00000000 (O)
+amvdec_h264 110592 0 - Live 0x00000000 (O)
+amvdec_avs 57344 0 - Live 0x00000000 (O)
+stream_input 151552 13 aml_hardware_dmx,amvdec_avs2,amvdec_vp9,amvdec_real,amvdec_mmpeg12,amvdec_mpeg12,amvdec_h265,amvdec_h264mvc,amvdec_mh264,amvdec_h264,amvdec_avs, Live 0x00000000 (O)
+decoder_common 143360 17 encoder,amvdec_avs2,amvdec_vp9,amvdec_vc1,amvdec_real,amvdec_mmpeg4,amvdec_mpeg4,amvdec_mmpeg12,amvdec_mpeg12,amvdec_mmjpeg,amvdec_mjpeg,amvdec_h265,amvdec_h264mvc,amvdec_mh264,amvdec_h264,amvdec_avs,stream_input, Live 0x00000000 (O)
+firmware 24576 18 encoder,amvdec_avs2,amvdec_vp9,amvdec_vc1,amvdec_real,amvdec_mmpeg4,amvdec_mpeg4,amvdec_mmpeg12,amvdec_mpeg12,amvdec_mmjpeg,amvdec_mjpeg,amvdec_h265,amvdec_h264mvc,amvdec_mh264,amvdec_h264,amvdec_avs,stream_input,decoder_common, Live 0x00000000 (O)
+media_clock 36864 12 aml_hardware_dmx,encoder,amvdec_avs2,amvdec_vp9,amvdec_mpeg12,amvdec_h265,amvdec_mh264,amvdec_h264,amvdec_avs,stream_input,decoder_common,firmware, Live 0x00000000 (O)
+tb_detect 20480 0 - Live 0x00000000 (O)
+
+--- WIFI / BT SETTINGS ---
+wifi_on=1
+scan_always=0
+loc_mode=3
+bt_on=1
+Device "wlan0" does not exist.
+
+--- DMESG (WiFi/SDIO/DVB) ---
+[  106.730323] type=1400 audit(1798402940.492:997): avc: denied { write } for pid=3815 comm="b9dvbd" name="value" dev="sysfs" ino=21312 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[  106.748383] type=1400 audit(1798402940.492:998): avc: denied { open } for pid=3815 comm="b9dvbd" path="/sys/devices/platform/pinctrl@14/gpiochip0/gpio/gpio507/value" dev="sysfs" ino=21312 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[  128.260988] type=1400 audit(1798402940.492:998): avc: denied { open } for pid=3815 comm="b9dvbd" path="/sys/devices/platform/pinctrl@14/gpiochip0/gpio/gpio507/value" dev="sysfs" ino=21312 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[  137.563465] type=1400 audit(1798402964.760:1022): avc: denied { open } for pid=3815 comm="b9dvbd" path="/sys/devices/platform/pinctrl@14/gpiochip0/gpio/gpio507/value" dev="sysfs" ino=21312 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[  150.769401] type=1400 audit(1798402984.544:1028): avc: denied { getopt } for pid=3815 comm="b9dvbd" laddr=127.0.0.1 lport=8099 faddr=127.0.0.1 fport=49412 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=tcp_socket permissive=1
+[  150.789685] type=1400 audit(1798402984.544:1028): avc: denied { getopt } for pid=3815 comm="b9dvbd" laddr=127.0.0.1 lport=8099 faddr=127.0.0.1 fport=49412 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=tcp_socket permissive=1
+[  150.809719] type=1400 audit(1798402984.544:1029): avc: denied { write } for pid=3815 comm="b9dvbd" name="fwmarkd" dev="tmpfs" ino=12799 scontext=u:r:init:s0 tcontext=u:object_r:fwmarkd_socket:s0 tclass=sock_file permissive=1
+[  150.829730] type=1400 audit(1798402984.544:1029): avc: denied { write } for pid=3815 comm="b9dvbd" name="fwmarkd" dev="tmpfs" ino=12799 scontext=u:r:init:s0 tcontext=u:object_r:fwmarkd_socket:s0 tclass=sock_file permissive=1
+[  150.849539] type=1400 audit(1798402984.544:1030): avc: denied { connectto } for pid=3815 comm="b9dvbd" path="/dev/socket/fwmarkd" scontext=u:r:init:s0 tcontext=u:r:netd:s0 tclass=unix_stream_socket permissive=1
+[  150.868346] type=1400 audit(1798402984.544:1030): avc: denied { connectto } for pid=3815 comm="b9dvbd" path="/dev/socket/fwmarkd" scontext=u:r:init:s0 tcontext=u:r:netd:s0 tclass=unix_stream_socket permissive=1
+[  155.573735] DVB:++++async fifo 0 buf size 524288, flush size 32768
+[  156.410975] type=1400 audit(1798402989.364:1043): avc: denied { accept } for pid=3815 comm="b9dvbd" laddr=127.0.0.1 lport=8099 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=tcp_socket permissive=1
+[  271.439639] type=1400 audit(1798403105.220:1133): avc: denied { write } for pid=6398 comm="b9dvbd" laddr=127.0.0.1 lport=8099 faddr=127.0.0.1 fport=49412 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=tcp_socket permissive=1
+[  291.615831] type=1400 audit(1798403105.220:1133): avc: denied { write } for pid=6398 comm="b9dvbd" laddr=127.0.0.1 lport=8099 faddr=127.0.0.1 fport=49412 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=tcp_socket permissive=1
+[  294.387234] audit: audit_lost=890 audit_rate_limit=5 audit_backlog_limit=64
+[  347.697457] type=1400 audit(1798403181.480:1182): avc: denied { write } for pid=6398 comm="b9dvbd" laddr=127.0.0.1 lport=8099 faddr=127.0.0.1 fport=49412 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=tcp_socket permissive=1
+[  428.590037] type=1400 audit(1798403239.684:1230): avc: denied { open } for pid=3815 comm="b9dvbd" path="/sys/devices/platform/pinctrl@14/gpiochip0/gpio/gpio507/value" dev="sysfs" ino=21312 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[  515.171285] type=1400 audit(1798403348.956:1275): avc: denied { write } for pid=6398 comm="b9dvbd" laddr=127.0.0.1 lport=8099 faddr=127.0.0.1 fport=49412 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=tcp_socket permissive=1
+[  565.430719] type=1400 audit(1798403348.956:1275): avc: denied { write } for pid=6398 comm="b9dvbd" laddr=127.0.0.1 lport=8099 faddr=127.0.0.1 fport=49412 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=tcp_socket permissive=1
+[  639.059985] type=1400 audit(1798403472.844:1280): avc: denied { write } for pid=3815 comm="b9dvbd" name="value" dev="sysfs" ino=21312 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[  639.078582] type=1400 audit(1798403472.844:1280): avc: denied { write } for pid=3815 comm="b9dvbd" name="value" dev="sysfs" ino=21312 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[  639.096844] type=1400 audit(1798403472.844:1281): avc: denied { open } for pid=3815 comm="b9dvbd" path="/sys/devices/platform/pinctrl@14/gpiochip0/gpio/gpio507/value" dev="sysfs" ino=21312 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[  648.906038] type=1400 audit(1798403472.844:1281): avc: denied { open } for pid=3815 comm="b9dvbd" path="/sys/devices/platform/pinctrl@14/gpiochip0/gpio/gpio507/value" dev="sysfs" ino=21312 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[  648.935173] type=1400 audit(1798403482.704:1282): avc: denied { getopt } for pid=3815 comm="b9dvbd" laddr=127.0.0.1 lport=8099 faddr=127.0.0.1 fport=49434 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=tcp_socket permissive=1
+[  648.955769] type=1400 audit(1798403482.704:1282): avc: denied { getopt } for pid=3815 comm="b9dvbd" laddr=127.0.0.1 lport=8099 faddr=127.0.0.1 fport=49434 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=tcp_socket permissive=1
+[  648.976002] type=1400 audit(1798403482.704:1283): avc: denied { write } for pid=3815 comm="b9dvbd" name="fwmarkd" dev="tmpfs" ino=12799 scontext=u:r:init:s0 tcontext=u:object_r:fwmarkd_socket:s0 tclass=sock_file permissive=1
+[  648.995738] type=1400 audit(1798403482.704:1283): avc: denied { write } for pid=3815 comm="b9dvbd" name="fwmarkd" dev="tmpfs" ino=12799 scontext=u:r:init:s0 tcontext=u:object_r:fwmarkd_socket:s0 tclass=sock_file permissive=1
+[  649.015454] type=1400 audit(1798403482.704:1284): avc: denied { connectto } for pid=3815 comm="b9dvbd" path="/dev/socket/fwmarkd" scontext=u:r:init:s0 tcontext=u:r:netd:s0 tclass=unix_stream_socket permissive=1
+[  649.034345] type=1400 audit(1798403482.704:1284): avc: denied { connectto } for pid=3815 comm="b9dvbd" path="/dev/socket/fwmarkd" scontext=u:r:init:s0 tcontext=u:r:netd:s0 tclass=unix_stream_socket permissive=1
+[  661.771711] type=1400 audit(1798403482.712:1290): avc: denied { accept } for pid=3815 comm="b9dvbd" laddr=127.0.0.1 lport=8099 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=tcp_socket permissive=1
+[  661.787695] type=1400 audit(1798403495.568:1294): avc: denied { write } for pid=3815 comm="b9dvbd" name="fwmarkd" dev="tmpfs" ino=12799 scontext=u:r:init:s0 tcontext=u:object_r:fwmarkd_socket:s0 tclass=sock_file permissive=1
+[  661.804436] type=1400 audit(1798403495.568:1294): avc: denied { write } for pid=3815 comm="b9dvbd" name="fwmarkd" dev="tmpfs" ino=12799 scontext=u:r:init:s0 tcontext=u:object_r:fwmarkd_socket:s0 tclass=sock_file permissive=1
+[  661.860061] type=1400 audit(1798403495.600:1296): avc: denied { ioctl } for pid=3815 comm="b9dvbd" path="/dev/dvb0.frontend0" dev="tmpfs" ino=33682 ioctlcmd=0x6f47 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file permissive=1
+[  662.839693] type=1400 audit(1798403495.600:1296): avc: denied { ioctl } for pid=3815 comm="b9dvbd" path="/dev/dvb0.frontend0" dev="tmpfs" ino=33682 ioctlcmd=0x6f47 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file permissive=1
+[  666.818886] is_reset=1
+[  666.879688] type=1400 audit(1798403500.532:1332): avc: denied { open } for pid=3815 comm="b9dvbd" path="/sys/devices/platform/pinctrl@14/gpiochip0/gpio/gpio507/value" dev="sysfs" ino=21312 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[  666.882283] type=1400 audit(1798403500.680:1334): avc: denied { read open } for pid=7991 comm="UEventObserver" path="/system/bin/logcat" dev="mmcblk0p12" ino=379 scontext=u:r:zygote:s0 tcontext=u:object_r:logcat_exec:s0 tclass=file permissive=1
+[  671.411623] DVB:ASYNC FIFO id=0, link to DMX0, start_addr f580000, buf_size 524288,source value 0x3, factor 4
+[  671.740893] DVB:ASYNC FIFO id=0, link to DMX0, start_addr f580000, buf_size 524288,source value 0x3, factor 4
+[  675.624738] type=1400 audit(1798403505.528:1354): avc: denied { write } for pid=8015 comm="b9dvbd" name="asyncfifo0_flush_size" dev="sysfs" ino=21159 scontext=u:r:init:s0 tcontext=u:object_r:sysfs_stb:s0 tclass=file permissive=1
+[  695.785078] type=1400 audit(1798403529.572:1425): avc: denied { write } for pid=3815 comm="b9dvbd" name="value" dev="sysfs" ino=21312 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[  695.804986] type=1400 audit(1798403529.572:1425): avc: denied { write } for pid=3815 comm="b9dvbd" name="value" dev="sysfs" ino=21312 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[  695.823127] type=1400 audit(1798403529.572:1426): avc: denied { open } for pid=3815 comm="b9dvbd" path="/sys/devices/platform/pinctrl@14/gpiochip0/gpio/gpio507/value" dev="sysfs" ino=21312 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[  696.435734] type=1400 audit(1798403529.572:1426): avc: denied { open } for pid=3815 comm="b9dvbd" path="/sys/devices/platform/pinctrl@14/gpiochip0/gpio/gpio507/value" dev="sysfs" ino=21312 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[  714.505666] type=1400 audit(1798403548.276:1457): avc: denied { getopt } for pid=3815 comm="b9dvbd" laddr=127.0.0.1 lport=8099 faddr=127.0.0.1 fport=49636 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=tcp_socket permissive=1
+[  714.526543] type=1400 audit(1798403548.276:1457): avc: denied { getopt } for pid=3815 comm="b9dvbd" laddr=127.0.0.1 lport=8099 faddr=127.0.0.1 fport=49636 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=tcp_socket permissive=1
+[  714.545943] type=1400 audit(1798403548.276:1458): avc: denied { write } for pid=3815 comm="b9dvbd" name="fwmarkd" dev="tmpfs" ino=12799 scontext=u:r:init:s0 tcontext=u:object_r:fwmarkd_socket:s0 tclass=sock_file permissive=1
+[  714.567057] type=1400 audit(1798403548.276:1458): avc: denied { write } for pid=3815 comm="b9dvbd" name="fwmarkd" dev="tmpfs" ino=12799 scontext=u:r:init:s0 tcontext=u:object_r:fwmarkd_socket:s0 tclass=sock_file permissive=1
+[  714.586380] type=1400 audit(1798403548.276:1459): avc: denied { connectto } for pid=3815 comm="b9dvbd" path="/dev/socket/fwmarkd" scontext=u:r:init:s0 tcontext=u:r:netd:s0 tclass=unix_stream_socket permissive=1
+[  714.605276] type=1400 audit(1798403548.276:1459): avc: denied { connectto } for pid=3815 comm="b9dvbd" path="/dev/socket/fwmarkd" scontext=u:r:init:s0 tcontext=u:r:netd:s0 tclass=unix_stream_socket permissive=1
+[  724.692916] type=1400 audit(1798403558.472:1474): avc: denied { write } for pid=3815 comm="b9dvbd" name="fwmarkd" dev="tmpfs" ino=12799 scontext=u:r:init:s0 tcontext=u:object_r:fwmarkd_socket:s0 tclass=sock_file permissive=1
+[  724.773630] type=1400 audit(1798403558.472:1474): avc: denied { write } for pid=3815 comm="b9dvbd" name="fwmarkd" dev="tmpfs" ino=12799 scontext=u:r:init:s0 tcontext=u:object_r:fwmarkd_socket:s0 tclass=sock_file permissive=1
+[  735.228737] type=1400 audit(1798403569.012:1505): avc: denied { write } for pid=3815 comm="b9dvbd" name="value" dev="sysfs" ino=21312 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[  735.247694] type=1400 audit(1798403569.012:1505): avc: denied { write } for pid=3815 comm="b9dvbd" name="value" dev="sysfs" ino=21312 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[  735.265958] type=1400 audit(1798403569.012:1506): avc: denied { open } for pid=3815 comm="b9dvbd" path="/sys/devices/platform/pinctrl@14/gpiochip0/gpio/gpio507/value" dev="sysfs" ino=21312 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
