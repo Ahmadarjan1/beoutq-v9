@@ -2,14 +2,14 @@
   "items": [
     {
       "type": "ota",
-      "name": "beoutQ V9 Update v2.7 [S2X + S2] (2026-12-27)",
-      "version": "2.7 · 2026-12-27",
+      "name": "beoutQ V9 Update v2.8 [S2X + S2] (2026-12-27)",
+      "version": "2.8 · 2026-12-27",
       "date": "2026-12-27",
-      "desc": "إصلاح ترتيب إعادة تشغيل كهرباء الواي فاي في زر الإصلاح التلقائي (تشغيل SDIO أولاً ثم rescan=2) + إصلاح ظهور علامة التشفير ($) لقنوات .sdx المستوردة + إصلاح مهلة تحديث الإنترنت (120 ثانية + إعادة محاولة تلقائية + update.sh سريع) + فتح المسح النشط لقنوات الواي فاي 1-13 (chan_plan=0x21) + جميع ميزات v2.6",
-      "desc_en": "Fixed Wi-Fi Auto-Fix power-cycle order (enable SDIO power first then rescan=2) + Fixed scrambled ($) icon on imported .sdx channels + Fixed OTA timeout (120s + auto-retry + fast <1s update.sh) + Active Wi-Fi scan on channels 1-13 (chan_plan=0x21) + all v2.6 features",
-      "url": "https://raw.githubusercontent.com/Ahmadarjan1/beoutq-v9/main/ota/beoutq_v9_2.7.b9ota",
-      "sha256": "19ae18b51510f502c6705bdbc771b084d4f5a2bbe9d139447358cce18b846669",
-      "size": 2847942
+      "desc": "إضافة جدول مباريات اليوم بتصميم عريض متناسق مع شعارات وأعلام الأندية + إشعارات عائمة تلقائية قبل انطلاق المباراة بـ 5 دقائق وعند البداية (مع معاينة فورية بزر OK) + إصلاح ظهور علامة التشفير ($) لقنوات .sdx المستوردة + جميع إصلاحات الواي فاي والتحديث السريع من v2.7",
+      "desc_en": "Added wide Obsidian+Gold Today's Matches center with team crests/flags + Automatic on-screen Match Kickoff Alerts (5 min before & at kickoff + OK live preview) + Fixed scrambled ($) icon on imported .sdx channels + all v2.7 Wi-Fi & fast OTA fixes",
+      "url": "https://raw.githubusercontent.com/Ahmadarjan1/beoutq-v9/main/ota/beoutq_v9_2.8.b9ota",
+      "sha256": "2142d5d00aaa83b98b64b9f8dfad3cc7433706f320ee22dec69c38015de0019e",
+      "size": 2854806
     },
     {
       "type": "picons",
