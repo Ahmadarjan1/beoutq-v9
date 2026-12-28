@@ -59,6 +59,18 @@
       "url": "https://github.com/Ahmadarjan1/beoutq-v9/releases/download/v9.0/base_.apk",
       "icon": "",
       "banner": ""
+    },
+    {
+      "name": "xconn نور القرآن",
+      "pkg": "com.xconn.noorqurantv",
+      "category": "Apps",
+      "version": "1.10.3",
+      "size": "783 KB",
+      "rating": "",
+      "desc": "قراءة القرآن الكريم والاستماع إليه، مع الأذكار ومواقيت الصلاة وبث الحرمين",
+      "url": "https://github.com/Ahmadarjan1/beoutq-v9/releases/download/v9.0/XconnNoorQuranTV-v1.10.3_SIZE801388.apk",
+      "icon": "",
+      "banner": ""
     }
   ]
 }
