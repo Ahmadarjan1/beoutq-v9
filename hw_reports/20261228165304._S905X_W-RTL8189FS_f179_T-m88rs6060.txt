@@ -1,0 +1,133 @@
+================ beoutQ V9 BUILT-IN HW DUMP ================
+Date: 2026-12-28 19:53:02
+Model: S905X | Board: franklin | Android: 9
+Kernel: Linux version 4.9.113 (nayam@ubuntu-bionic-android-reference) (gcc version 6.3.1 20170109 (Linaro GCC 6.3-2017.02) ) #1 SMP PREEMPT Sun May 24 14:41:43 UTC 2020
+WiFi Summary: RTL8189FS_f179
+Tuner Summary: m88rs6060
+wlan0 exists: false
+
+--- SDIO DEVICES ---
+sdio:0001:1 -> 024c:f179 | sdio:c07v024CdF179
+
+--- USB DEVICES ---
+1-2 -> 03f0:5607 | v210w
+
+--- I2C DEVICES ---
+0-0069 -> m88rs6060
+i2c-0 -> Meson I2C adapter
+
+--- /proc/modules ---
+b9s2x_fe 40960 0 - Live 0x00000000 (O)
+aml_hardware_dmx 131072 6 b9s2x_fe, Live 0x00000000 (O)
+b9wifi 16384 0 - Live 0x00000000 (O)
+mali 290816 16 - Live 0x00000000 (O)
+encoder 45056 0 - Live 0x00000000 (O)
+amvdec_avs2 176128 0 - Live 0x00000000 (O)
+amvdec_vp9 135168 0 - Live 0x00000000 (O)
+amvdec_vc1 49152 0 - Live 0x00000000 (O)
+amvdec_real 32768 0 - Live 0x00000000 (O)
+amvdec_mmpeg4 32768 0 - Live 0x00000000 (O)
+amvdec_mpeg4 49152 0 - Live 0x00000000 (O)
+amvdec_mmpeg12 40960 0 - Live 0x00000000 (O)
+amvdec_mpeg12 81920 0 - Live 0x00000000 (O)
+amvdec_mmjpeg 24576 0 - Live 0x00000000 (O)
+amvdec_mjpeg 32768 0 - Live 0x00000000 (O)
+amvdec_h265 126976 0 - Live 0x00000000 (O)
+amvdec_h264mvc 49152 0 - Live 0x00000000 (O)
+amvdec_mh264 143360 0 - Live 0x00000000 (O)
+amvdec_h264 110592 0 - Live 0x00000000 (O)
+amvdec_avs 57344 0 - Live 0x00000000 (O)
+stream_input 151552 13 aml_hardware_dmx,amvdec_avs2,amvdec_vp9,amvdec_real,amvdec_mmpeg12,amvdec_mpeg12,amvdec_h265,amvdec_h264mvc,amvdec_mh264,amvdec_h264,amvdec_avs, Live 0x00000000 (O)
+decoder_common 143360 17 encoder,amvdec_avs2,amvdec_vp9,amvdec_vc1,amvdec_real,amvdec_mmpeg4,amvdec_mpeg4,amvdec_mmpeg12,amvdec_mpeg12,amvdec_mmjpeg,amvdec_mjpeg,amvdec_h265,amvdec_h264mvc,amvdec_mh264,amvdec_h264,amvdec_avs,stream_input, Live 0x00000000 (O)
+firmware 24576 18 encoder,amvdec_avs2,amvdec_vp9,amvdec_vc1,amvdec_real,amvdec_mmpeg4,amvdec_mpeg4,amvdec_mmpeg12,amvdec_mpeg12,amvdec_mmjpeg,amvdec_mjpeg,amvdec_h265,amvdec_h264mvc,amvdec_mh264,amvdec_h264,amvdec_avs,stream_input,decoder_common, Live 0x00000000 (O)
+media_clock 36864 12 aml_hardware_dmx,encoder,amvdec_avs2,amvdec_vp9,amvdec_mpeg12,amvdec_h265,amvdec_mh264,amvdec_h264,amvdec_avs,stream_input,decoder_common,firmware, Live 0x00000000 (O)
+tb_detect 20480 0 - Live 0x00000000 (O)
+
+--- WIFI / BT SETTINGS ---
+wifi_on=1
+scan_always=0
+loc_mode=3
+bt_on=1
+Device "wlan0" does not exist.
+
+--- DMESG (WiFi/SDIO/DVB) ---
+[   24.797400] 8189fs: disagrees about version of symbol netif_carrier_off
+[   24.804086] 8189fs: disagrees about version of symbol sdio_register_driver
+[   24.811055] 8189fs: disagrees about version of symbol sdio_readb
+[   24.817185] 8189fs: disagrees about version of symbol sdio_claim_irq
+[   24.823706] 8189fs: disagrees about version of symbol cfg80211_scan_done
+[   24.830471] 8189fs: disagrees about version of symbol cfg80211_roamed
+[   24.837044] 8189fs: disagrees about version of symbol cfg80211_put_bss
+[   24.843693] 8189fs: disagrees about version of symbol sdio_writesb
+[   24.849941] 8189fs: disagrees about version of symbol sdio_memcpy_toio
+[   24.856713] 8189fs: disagrees about version of symbol sdio_enable_func
+[   24.863249] 8189fs: disagrees about version of symbol skb_trim
+[   24.869180] 8189fs: disagrees about version of symbol dev_err
+[   24.875057] 8189fs: disagrees about version of symbol skb_push
+[   24.881082] 8189fs: disagrees about version of symbol sdio_set_block_size
+[   24.888022] 8189fs: disagrees about version of symbol cfg80211_unlink_bss
+[   24.894794] 8189fs: disagrees about version of symbol netif_carrier_on
+[   24.901521] 8189fs: disagrees about version of symbol cfg80211_inform_bss_frame_data
+[   24.909293] 8189fs: disagrees about version of symbol sdio_get_host_pm_caps
+[   24.916344] 8189fs: disagrees about version of symbol sdio_set_host_pm_flags
+[   24.923591] 8189fs: disagrees about version of symbol cfg80211_new_sta
+[   24.930158] 8189fs: disagrees about version of symbol alloc_etherdev_mqs
+[   24.936987] 8189fs: disagrees about version of symbol sdio_release_irq
+[   24.943675] 8189fs: disagrees about version of symbol sdio_release_host
+[   24.950355] 8189fs: disagrees about version of symbol __pskb_copy_fclone
+[   24.957256] 8189fs: disagrees about version of symbol __cfg80211_alloc_reply_skb
+[   24.964698] 8189fs: disagrees about version of symbol cfg80211_rx_mgmt
+[   24.971259] 8189fs: disagrees about version of symbol sdio_memcpy_fromio
+[   24.978130] 8189fs: disagrees about version of symbol wiphy_apply_custom_regulatory
+[   24.985906] 8189fs: disagrees about version of symbol sdio_writeb
+[   24.992162] 8189fs: disagrees about version of symbol sdio_writel
+[   24.998285] 8189fs: disagrees about version of symbol cfg80211_mgmt_tx_status
+[   25.005565] 8189fs: disagrees about version of symbol skb_queue_tail
+[   25.012051] 8189fs: disagrees about version of symbol sdio_writew
+[   25.018204] 8189fs: disagrees about version of symbol eth_type_trans
+[   25.037115] RTW: rtl8189fs v5.3.16_32695.20190327
+[   25.044819] ######platform_wifi_power_on:
+[   25.048969] aml_wifi wifi: [extern_wifi_set_enable] WIFI  Disable! 486
+[   25.561962] aml_wifi wifi: [extern_wifi_set_enable] WIFI  Enable! 486
+[   26.079518] sdio_reset_comm():
+[   26.084067] meson-aml-mmc d0070000.sdio: card claims to support voltages below defined range
+[   26.093994] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   26.093999] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   26.094050] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:52
+[   26.094095] sdio: Error resetting SDIO communications (-110)
+[   26.094101] meson-mmc: [sdio_reinit] finish
+[   26.095384] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   26.095389] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   26.095426] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:52
+[   26.095515] rtl8189fs: probe of sdio:0001:1 failed with error -110
+[   30.174606] aml dvb init
+[   30.175110] DVB: probe amlogic dvb driver
+[   30.175950] DVB: ts0: parallel
+[   30.187288] DVB: ts0_control: 0x0
+[   30.187327] DVB: read error:ts1_control: 0x0
+[   30.189633] DVB: read error:ts2_control: 0x0
+[   30.194110] DVB: registering new adapter (amlogic-dvb)
+[   30.221058] DVB: demux init
+[   30.237919] DVB: demux init
+[   30.260863] DVB: demux init
+[   30.264591] DVB:++++async fifo 0 buf size 524288, flush size 262144
+[   30.708289] i2c i2c-0: found a 'Montage m88rs6060' in cold state
+[   30.713000] i2c i2c-0: downloading firmware from file 'dvb-demod-m88rs6060.fw'
+[   31.419103] i2c i2c-0: found a 'Montage m88rs6060' in warm state
+[   31.447730] amlogic-dvb dvb: DVB: registering adapter 0 frontend 0 (Montage m88rs6060)...
+[   31.451117] b9s2x-fe b9s2x-fe: M88RS6060 registered
+[   32.797503] DVB: demux0 smallsec buf disable
+[   32.797508] DVB: demux0 timeout disable
+[   32.797515] DVB: demux0 timeout enable:timeout(9000),ch(0xfffffff8),match(1)
+[   39.875321] DVB:++++async fifo 0 buf size 524288, flush size 32768
+[   43.728990] type=1400 audit(1798476750.190:857): avc: denied { connectto } for pid=3760 comm="b9dvbd" path="/dev/socket/fwmarkd" scontext=u:r:init:s0 tcontext=u:r:netd:s0 tclass=unix_stream_socket permissive=1
+[   46.172705] b9wifi: switch again
+[   49.412296] type=1400 audit(1798476757.246:922): avc: denied { execute_no_trans } for pid=4911 comm="b9dvb.sh" path="/vendor/bin/toybox_vendor" dev="mmcblk0p12" ino=2804 scontext=u:r:init:s0 tcontext=u:object_r:vendor_toolbox_exec:s0 tclass=file permissive=1
+[   49.568251] type=1400 audit(1798476757.246:922): avc: denied { execute_no_trans } for pid=4911 comm="b9dvb.sh" path="/vendor/bin/toybox_vendor" dev="mmcblk0p12" ino=2804 scontext=u:r:init:s0 tcontext=u:object_r:vendor_toolbox_exec:s0 tclass=file permissive=1
+[   53.582886] b9wifi: insmod 8189fs.ko
+[   67.201393] aml_wifi wifi: [wifi_power_ioctl] ioctl Set sdio wifi power down!
+[   67.203456] aml_wifi wifi: [wifi_power_ioctl] ioctl Set sdio wifi power down!
+[   73.117081] type=1400 audit(1798476780.990:1018): avc: denied { write } for pid=3760 comm="b9dvbd" name="value" dev="sysfs" ino=21457 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[   73.136087] type=1400 audit(1798476780.990:1018): avc: denied { write } for pid=3760 comm="b9dvbd" name="value" dev="sysfs" ino=21457 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[   73.154252] type=1400 audit(1798476780.990:1019): avc: denied { open } for pid=3760 comm="b9dvbd" path="/sys/devices/platform/pinctrl@14/gpiochip0/gpio/gpio507/value" dev="sysfs" ino=21457 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[   74.283439] type=1400 audit(1798476780.990:1019): avc: denied { open } for pid=3760 comm="b9dvbd" path="/sys/devices/platform/pinctrl@14/gpiochip0/gpio/gpio507/value" dev="sysfs" ino=21457 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
