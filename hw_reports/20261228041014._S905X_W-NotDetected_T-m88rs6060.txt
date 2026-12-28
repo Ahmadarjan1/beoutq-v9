@@ -1,0 +1,131 @@
+================ beoutQ V9 BUILT-IN HW DUMP ================
+Date: 2026-12-28 07:10:11
+Model: S905X | Board: franklin | Android: 9
+Kernel: Linux version 4.9.113 (nayam@ubuntu-bionic-android-reference) (gcc version 6.3.1 20170109 (Linaro GCC 6.3-2017.02) ) #1 SMP PREEMPT Sun May 24 14:41:43 UTC 2020
+WiFi Summary: NotDetected
+Tuner Summary: m88rs6060
+wlan0 exists: false
+
+--- SDIO DEVICES ---
+
+--- USB DEVICES ---
+
+--- I2C DEVICES ---
+0-0069 -> m88rs6060
+i2c-0 -> Meson I2C adapter
+
+--- /proc/modules ---
+b9s2x_fe 40960 0 - Live 0x00000000 (O)
+aml_hardware_dmx 131072 1 b9s2x_fe, Live 0x00000000 (O)
+b9wifi 16384 0 - Live 0x00000000 (O)
+mali 290816 16 - Live 0x00000000 (O)
+encoder 45056 0 - Live 0x00000000 (O)
+amvdec_avs2 176128 0 - Live 0x00000000 (O)
+amvdec_vp9 135168 0 - Live 0x00000000 (O)
+amvdec_vc1 49152 0 - Live 0x00000000 (O)
+amvdec_real 32768 0 - Live 0x00000000 (O)
+amvdec_mmpeg4 32768 0 - Live 0x00000000 (O)
+amvdec_mpeg4 49152 0 - Live 0x00000000 (O)
+amvdec_mmpeg12 40960 0 - Live 0x00000000 (O)
+amvdec_mpeg12 81920 0 - Live 0x00000000 (O)
+amvdec_mmjpeg 24576 0 - Live 0x00000000 (O)
+amvdec_mjpeg 32768 0 - Live 0x00000000 (O)
+amvdec_h265 126976 0 - Live 0x00000000 (O)
+amvdec_h264mvc 49152 0 - Live 0x00000000 (O)
+amvdec_mh264 143360 0 - Live 0x00000000 (O)
+amvdec_h264 110592 0 - Live 0x00000000 (O)
+amvdec_avs 57344 0 - Live 0x00000000 (O)
+stream_input 151552 11 aml_hardware_dmx,amvdec_avs2,amvdec_vp9,amvdec_real,amvdec_mmpeg12,amvdec_mpeg12,amvdec_h265,amvdec_h264mvc,amvdec_mh264,amvdec_h264,amvdec_avs, Live 0x00000000 (O)
+decoder_common 143360 17 encoder,amvdec_avs2,amvdec_vp9,amvdec_vc1,amvdec_real,amvdec_mmpeg4,amvdec_mpeg4,amvdec_mmpeg12,amvdec_mpeg12,amvdec_mmjpeg,amvdec_mjpeg,amvdec_h265,amvdec_h264mvc,amvdec_mh264,amvdec_h264,amvdec_avs,stream_input, Live 0x00000000 (O)
+firmware 24576 18 encoder,amvdec_avs2,amvdec_vp9,amvdec_vc1,amvdec_real,amvdec_mmpeg4,amvdec_mpeg4,amvdec_mmpeg12,amvdec_mpeg12,amvdec_mmjpeg,amvdec_mjpeg,amvdec_h265,amvdec_h264mvc,amvdec_mh264,amvdec_h264,amvdec_avs,stream_input,decoder_common, Live 0x00000000 (O)
+media_clock 36864 12 aml_hardware_dmx,encoder,amvdec_avs2,amvdec_vp9,amvdec_mpeg12,amvdec_h265,amvdec_mh264,amvdec_h264,amvdec_avs,stream_input,decoder_common,firmware, Live 0x00000000 (O)
+tb_detect 20480 0 - Live 0x00000000 (O)
+
+--- WIFI / BT SETTINGS ---
+wifi_on=1
+scan_always=1
+loc_mode=3
+bt_on=0
+Device "wlan0" does not exist.
+
+--- DMESG (WiFi/SDIO/DVB) ---
+[   32.059948] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   32.060920] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   32.067351] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:8
+[   32.074936] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   32.079638] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   32.086091] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:5
+[   32.093486] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   32.098355] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   32.104792] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:5
+[   32.111974] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   32.117072] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   32.123503] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:5
+[   32.130410] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   32.135798] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   32.142218] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:5
+[   32.149113] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   32.154502] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   32.160932] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:55
+[   32.173541] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   32.174521] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   32.180942] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:55
+[   32.188022] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   32.193316] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   32.199738] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:55
+[   32.206815] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   32.212128] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   32.218556] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:55
+[   32.225591] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   32.230928] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   32.237364] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:1
+[   32.244279] meson-mmc: [sdio_reinit] finish
+[   32.895948] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   32.896917] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   32.903345] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:52
+[   32.910403] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   32.915728] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   32.922171] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:52
+[   32.934763] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   32.935739] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   32.942179] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:8
+[   32.949099] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   32.954458] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   32.960888] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:5
+[   32.968476] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   32.973190] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   32.979597] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:5
+[   32.986611] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   32.991896] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   33.050846] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:5
+[   33.057996] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   33.063133] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   33.069559] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:5
+[   33.077253] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   33.081846] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   33.088292] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:55
+[   33.095272] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   33.100659] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   33.107059] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:55
+[   33.114551] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   33.119452] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   33.125879] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:55
+[   33.133033] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   33.138257] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   33.144695] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:55
+[   33.151898] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[   33.157063] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[   33.163488] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:1
+[   33.170504] meson-mmc: [sdio_reinit] finish
+[   33.178996] b9wifi: no chip
+[   33.278423] b9wifi: gpio-486 (                    |sdio_wifi           ) out hi
+[   33.281173] b9wifi: gpio-487 (                    |sdio_wifi           ) in  hi
+[   33.288430] b9wifi: gpio-497 (                    |bt_rfkill           ) out hi
+[   40.504001] aml_wifi wifi: [wifi_power_ioctl] ioctl Set sdio wifi power down!
+[   40.854106] aml_wifi wifi: [usb_power_control] Set WiFi power on !
+[   41.089145] aml_wifi wifi: [pci_reinit] pci wifi reinit!
+[   41.089186] aml_wifi wifi: [wifi_power_ioctl] Set sdio wifi power up!
+[   41.109441] aml_wifi wifi: [wifi_power_ioctl] wifi interface dev type: sdio, length = 4
+[   44.730450] b9wifi: sdio retry via wifi_power_ioctl
+[   44.751048] type=1400 audit(1798431008.492:894): avc: denied { execute_no_trans } for pid=5191 comm="b9dvb.sh" path="/vendor/bin/toybox_vendor" dev="mmcblk0p12" ino=3300 scontext=u:r:init:s0 tcontext=u:object_r:vendor_toolbox_exec:s0 tclass=file permissive=1
+[   44.789476] type=1400 audit(1798431008.492:894): avc: denied { execute_no_trans } for pid=5191 comm="b9dvb.sh" path="/vendor/bin/toybox_vendor" dev="mmcblk0p12" ino=3300 scontext=u:r:init:s0 tcontext=u:object_r:vendor_toolbox_exec:s0 tclass=file permissive=1
