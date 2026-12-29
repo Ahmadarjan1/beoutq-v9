@@ -1,0 +1,147 @@
+================ beoutQ V9 HARDWARE DUMP ================
+Date: 2026-12-29 21:04:43
+Model: SS6B7CG_EU120
+Device: SS6B7CG_EU120
+Board: SS6B7CG_EU120
+Hardware: amlogic
+Product: SS6B7CG_EU120
+Android: 6.0.1 (SDK 23)
+Fingerprint: Android/SS6B7CG_EU120/SS6B7CG_EU120:6.0.1/MHC19J/20180507:user/release-keys
+Kernel: Linux version 3.14.29 (jenkins@builder2) (gcc version 4.9.2 20140904 (prerelease) (crosstool-NG linaro-1.13.1-4.9-2014.09 - Linaro GCC 4.9-2014.09) ) #1 SMP PREEMPT Mon May 7 18:09:35 CST 2018
+DT Compatible: 
+DT Model: 
+Cmdline: 
+
+--- SDIO DEVICES (Wi-Fi) ---
+sdio:0001:1 -> 02d0:a9a6 [AP6212 / BCM43430 (SDIO)] | sdio:c00v02D0dA9A6
+sdio:0001:2 -> 02d0:a9a6 [AP6212 / BCM43430 (SDIO)] | sdio:c00v02D0dA9A6
+
+--- USB DEVICES ---
+1-2 -> 6557:0021 |  USB DISK 2.0
+
+--- LOADED MODULES (/proc/modules) ---
+dwc_otg 282604 0 - Live 0x0000000000000000
+dwc3 17989 0 - Live 0x0000000000000000
+dhd 670346 0 - Live 0x0000000000000000 (O)
+mali 234769 41 - Live 0x0000000000000000 (O)
+
+
+--- I2C DEVICES ---
+i2c-0 -> i2c_gpio.40
+i2c-2 -> aml_i2c_adap2
+i2c-3 -> aml_i2c_adap3
+0-0050 -> i2c-gpio-edid
+2-003d -> encryption_chip
+
+--- /dev/dvb* & /sys/class/dvb ---
+/dev/dvb0.net2
+/dev/dvb0.net1
+/dev/dvb0.net0
+/dev/dvb0.dvr2
+/dev/dvb0.dvr1
+/dev/dvb0.dvr0
+/dev/dvb0.dsc1
+/dev/dvb0.dsc0
+/dev/dvb0.demux2
+/dev/dvb0.demux1
+/dev/dvb0.demux0
+/dev/dvb0.frontend0
+/sys/class/dvb/dvb0.frontend0
+/sys/class/dvb/dvb0.demux0
+/sys/class/dvb/dvb0.demux1
+/sys/class/dvb/dvb0.demux2
+/sys/class/dvb/dvb0.dsc0
+/sys/class/dvb/dvb0.dsc1
+/sys/class/dvb/dvb0.dvr0
+/sys/class/dvb/dvb0.dvr1
+/sys/class/dvb/dvb0.dvr2
+/sys/class/dvb/dvb0.net0
+/sys/class/dvb/dvb0.net1
+/sys/class/dvb/dvb0.net2
+
+--- DEVICE TREE DVB/FE/WIFI NODES ---
+
+--- MODULE FILES (/vendor/lib/modules & /system/lib/modules) ---
+
+--- DMESG (Wi-Fi / DVB / Tuner / Fe) ---
+[  230.011293@0] codec:free_alloced_keep_buffer           (null).          (null).          (null)
+[  230.099628@3] dev:0 "ds3103 init pCtrl->setFeStart = 0\n"
+[  230.542410@1] dev:0 "ds3103 init pCtrl->setFeStart = 0\n"
+[  232.767433@0] 11----!!!!!!!!!!!!!!!!!!!event s=32,fepriv->status is 0!!!!!!!!!!!!!!!!!
+[  232.778043@3] dev:0 "ds3103 init pCtrl->setFeStart = 0\n"
+[  232.912951@2] DVB: demux0 smallsec buf disable
+[  232.917198@2] DVB: demux0 timeout disable
+[  232.921163@2] DVB: demux0 timeout enable:timeout(9000),ch(0xfffffff8),match(1)
+[  235.019630@3] dev:0 "ds3103 init pCtrl->setFeStart = 0\n"
+[  237.239644@3] dev:0 "ds3103 init pCtrl->setFeStart = 0\n"
+[  237.488955@1] dev:0 "ds3103 init pCtrl->setFeStart = 0\n"
+[  239.507427@3] 11----!!!!!!!!!!!!!!!!!!!event s=32,fepriv->status is 0!!!!!!!!!!!!!!!!!
+[  239.517849@3] dev:0 "ds3103 init pCtrl->setFeStart = 0\n"
+[  241.740394@2] dev:0 "ds3103 init pCtrl->setFeStart = 0\n"
+[  243.969584@0] dev:0 "ds3103 init pCtrl->setFeStart = 0\n"
+[  244.396142@0] dev:0 "ds3103 init pCtrl->setFeStart = 0\n"
+[  246.617450@1] 11----!!!!!!!!!!!!!!!!!!!event s=32,fepriv->status is 0!!!!!!!!!!!!!!!!!
+[  246.628100@1] dev:0 "ds3103 init pCtrl->setFeStart = 0\n"
+[  248.849841@0] dev:0 "ds3103 init pCtrl->setFeStart = 0\n"
+[  251.069842@0] dev:0 "ds3103 init pCtrl->setFeStart = 0\n"
+[  251.398220@0] dev:0 "ds3103 init pCtrl->setFeStart = 0\n"
+[  253.628170@2] 11----!!!!!!!!!!!!!!!!!!!event s=32,fepriv->status is 0!!!!!!!!!!!!!!!!!
+[  253.639049@2] dev:0 "ds3103 init pCtrl->setFeStart = 0\n"
+[  254.873533@0] codec:free_alloced_keep_buffer           (null).          (null).          (null)
+[  255.220051@2] dev:0 "ds3103 init pCtrl->setFeStart = 0\n"
+[  255.782687@2] 12----!!!!!!!!!!!!!!!!!!!event s=31,fepriv->status is 0!!!!!!!!!!!!!!!!!
+[  255.848818@1] DVB: demux0 smallsec buf disable
+[  255.852962@1] DVB: demux0 timeout disable
+[  255.856928@1] DVB: demux0 timeout enable:timeout(9000),ch(0xfffffff8),match(1)
+[  259.818353@0] DI: disabled, not keep buffer.
+[  259.818411@1] codec:free_alloced_keep_buffer           (null).          (null).          (null)
+[  260.123338@1] dev:0 "ds3103 init pCtrl->setFeStart = 0\n"
+[  260.986187@1] 12----!!!!!!!!!!!!!!!!!!!event s=31,fepriv->status is 0!!!!!!!!!!!!!!!!!
+[  261.032174@1] type=1400 audit(1798570094.355:242): avc: denied { read } for pid=4661 comm="gic.dvb.service" name="digital_raw" dev="sysfs" ino=14270 scontext=u:r:zygote:s0 tcontext=u:object_r:sysfs_xbmc:s0 tclass=file permissive=1
+[  261.107125@0] DVB: demux0 smallsec buf disable
+[  261.111399@0] DVB: demux0 timeout disable
+[  261.115364@0] DVB: demux0 timeout enable:timeout(9000),ch(0xfffffff8),match(1)
+[  264.270453@0] DI: recycle_keep_buffer recycle keep cur di_buf 8 (
+[  273.498189@3] PC is at 0xf6d57ba0
+[  311.818923@0] LR is at 0xcef450c3
+[  339.481890@1] pc : [<00000000f6d57ba0>] lr : [<00000000cef450c3>] pstate: 200d0010
+[  369.359948@3] task: ffffffc00fe18000 ti: ffffffc012574000 task.ti: ffffffc012574000
+[  409.765803@2] type=1400 audit(1798570243.095:243): avc: denied { read } for pid=4840 comm="com.amlogic.dvb" name="external_storage" dev="tmpfs" ino=8511 scontext=u:r:zygote:s0 tcontext=u:object_r:storage_file:s0 tclass=lnk_file permissive=1
+[  409.785991@2] type=1400 audit(1798570243.095:244): avc: denied { read } for pid=4840 comm="com.amlogic.dvb" name="default" dev="tmpfs" ino=10298 scontext=u:r:zygote:s0 tcontext=u:object_r:storage_file:s0 tclass=dir permissive=1
+[  409.801922@2] type=1400 audit(1798570243.095:245): avc: denied { open } for pid=4840 comm="com.amlogic.dvb" path="/storage" dev="tmpfs" ino=10298 scontext=u:r:zygote:s0 tcontext=u:object_r:storage_file:s0 tclass=dir permissive=1
+[  409.822330@2] type=1400 audit(1798570243.105:246): avc: denied { read } for pid=4840 comm="com.amlogic.dvb" name="/" dev="fuse" ino=0 scontext=u:r:zygote:s0 tcontext=u:object_r:fuse:s0 tclass=dir permissive=1
+[  409.841300@2] type=1400 audit(1798570243.105:247): avc: denied { open } for pid=4840 comm="com.amlogic.dvb" path="/storage/9016-4EF8" dev="fuse" ino=0 scontext=u:r:zygote:s0 tcontext=u:object_r:fuse:s0 tclass=dir permissive=1
+[  409.860625@2] type=1400 audit(1798570243.185:248): avc: denied { getattr } for pid=4840 comm="com.amlogic.dvb" path="/storage/9016-4EF8/audio_play_list.txt" dev="fuse" ino=82 scontext=u:r:zygote:s0 tcontext=u:object_r:fuse:s0 tclass=file permissive=1
+[  411.526170@1] DI: disabled, not keep buffer.
+[  411.526412@0] codec:free_alloced_keep_buffer           (null).          (null).          (null)
+[  415.868931@1] dev:0 "ds3103 init pCtrl->setFeStart = 0\n"
+[  416.229303@1] 12----!!!!!!!!!!!!!!!!!!!event s=31,fepriv->status is 0!!!!!!!!!!!!!!!!!
+[  416.926626@3] DVB: demux0 smallsec buf disable
+[  416.930891@3] DVB: demux0 timeout disable
+[  416.934856@3] DVB: demux0 timeout enable:timeout(9000),ch(0xfffffff8),match(1)
+[  418.750531@0] DI: recycle_keep_buffer recycle keep cur di_buf 15 (
+[  453.606369@0] DI: disabled, not keep buffer.
+[  453.613855@0] codec:free_alloced_keep_buffer           (null).          (null).          (null)
+[  453.825228@3] 11----!!!!!!!!!!!!!!!!!!!event s=32,fepriv->status is 0!!!!!!!!!!!!!!!!!
+[  453.974666@0] DVB: clear invalid buffer 0x2
+[  454.028380@0] dev:0 "ds3103 init pCtrl->setFeStart = 0\n"
+[  454.326909@3] 12----!!!!!!!!!!!!!!!!!!!event s=31,fepriv->status is 0!!!!!!!!!!!!!!!!!
+[  454.417939@3] DVB: demux0 smallsec buf disable
+[  454.422194@3] DVB: demux0 timeout disable
+[  454.426162@3] DVB: demux0 timeout enable:timeout(9000),ch(0xfffffff8),match(1)
+[  454.490263@0] codec:video first checkin pts = f69fee58
+[  454.495334@0] codec:first check in vpts <0x0:0xf69fee58> ok!
+[  455.231297@0] codec:after audio:cur_pcr =0xf69f1c0d,cur_apts=0xf69f34a9,cur_vpts=0xf69fee58
+[  455.239572@0] codec:after audio:last_pcr=0xf699fc7f,first_vpts=0xf69ff560,first_checkinvpts=0xf69fee58
+[  456.010525@0] DI: recycle_keep_buffer recycle keep cur di_buf 10 (
+[  473.581894@1] task: ffffffc00f41a000 ti: ffffffc064d3c000 task.ti: ffffffc064d3c000
+[  493.857336@1] task: ffffffc00fe17000 ti: ffffffc0167e4000 task.ti: ffffffc0167e4000
+[  554.307921@2] task: ffffffc04162e000 ti: ffffffc064fe8000 task.ti: ffffffc064fe8000
+[  644.448405@3] task: ffffffc01257a000 ti: ffffffc064fe8000 task.ti: ffffffc064fe8000
+[  654.284463@2] type=1400 audit(1798570487.605:255): avc: denied { transfer } for pid=4840 comm="com.amlogic.dvb" scontext=u:r:zygote:s0 tcontext=u:r:system_server:s0 tclass=binder permissive=1
+[  657.388437@2] DI: disabled, not keep buffer.
+[  657.404741@2] codec:free_alloced_keep_buffer           (null).          (null).          (null)
+[  657.615661@3] DVB: demux0 smallsec buf disable
+[  657.619938@3] DVB: demux0 timeout disable
+[  657.623906@3] DVB: demux0 timeout enable:timeout(9000),ch(0xfffffff8),match(1)
+
