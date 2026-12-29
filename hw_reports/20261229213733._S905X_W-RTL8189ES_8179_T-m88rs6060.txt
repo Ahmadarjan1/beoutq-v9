@@ -1,0 +1,138 @@
+================ beoutQ V9 BUILT-IN HW DUMP ================
+Date: 2026-12-30 00:37:31
+Model: S905X | Board: franklin | Android: 9
+Kernel: Linux version 4.9.113 (nayam@ubuntu-bionic-android-reference) (gcc version 6.3.1 20170109 (Linaro GCC 6.3-2017.02) ) #1 SMP PREEMPT Sun May 24 14:41:43 UTC 2020
+WiFi Summary: RTL8189ES_8179
+Tuner Summary: m88rs6060
+wlan0 exists: true
+
+--- SDIO DEVICES ---
+sdio:0001:1 -> 024c:8179 | sdio:c07v024Cd8179
+
+--- USB DEVICES ---
+
+--- I2C DEVICES ---
+0-0069 -> m88rs6060
+i2c-0 -> Meson I2C adapter
+
+--- /proc/modules ---
+b9s2x_fe 40960 0 - Live 0x00000000 (O)
+aml_hardware_dmx 131072 6 b9s2x_fe, Live 0x00000000 (O)
+8189es 1458176 0 - Live 0x00000000 (O)
+b9wifi 16384 0 - Live 0x00000000 (O)
+mali 290816 36 - Live 0x00000000 (O)
+encoder 45056 0 - Live 0x00000000 (O)
+amvdec_avs2 176128 0 - Live 0x00000000 (O)
+amvdec_vp9 135168 0 - Live 0x00000000 (O)
+amvdec_vc1 49152 0 - Live 0x00000000 (O)
+amvdec_real 32768 0 - Live 0x00000000 (O)
+amvdec_mmpeg4 32768 0 - Live 0x00000000 (O)
+amvdec_mpeg4 49152 0 - Live 0x00000000 (O)
+amvdec_mmpeg12 40960 0 - Live 0x00000000 (O)
+amvdec_mpeg12 81920 0 - Live 0x00000000 (O)
+amvdec_mmjpeg 24576 0 - Live 0x00000000 (O)
+amvdec_mjpeg 32768 0 - Live 0x00000000 (O)
+amvdec_h265 126976 0 - Live 0x00000000 (O)
+amvdec_h264mvc 49152 0 - Live 0x00000000 (O)
+amvdec_mh264 143360 0 - Live 0x00000000 (O)
+amvdec_h264 110592 0 - Live 0x00000000 (O)
+amvdec_avs 57344 0 - Live 0x00000000 (O)
+stream_input 151552 13 aml_hardware_dmx,amvdec_avs2,amvdec_vp9,amvdec_real,amvdec_mmpeg12,amvdec_mpeg12,amvdec_h265,amvdec_h264mvc,amvdec_mh264,amvdec_h264,amvdec_avs, Live 0x00000000 (O)
+decoder_common 143360 17 encoder,amvdec_avs2,amvdec_vp9,amvdec_vc1,amvdec_real,amvdec_mmpeg4,amvdec_mpeg4,amvdec_mmpeg12,amvdec_mpeg12,amvdec_mmjpeg,amvdec_mjpeg,amvdec_h265,amvdec_h264mvc,amvdec_mh264,amvdec_h264,amvdec_avs,stream_input, Live 0x00000000 (O)
+firmware 24576 18 encoder,amvdec_avs2,amvdec_vp9,amvdec_vc1,amvdec_real,amvdec_mmpeg4,amvdec_mpeg4,amvdec_mmpeg12,amvdec_mpeg12,amvdec_mmjpeg,amvdec_mjpeg,amvdec_h265,amvdec_h264mvc,amvdec_mh264,amvdec_h264,amvdec_avs,stream_input,decoder_common, Live 0x00000000 (O)
+media_clock 36864 12 aml_hardware_dmx,encoder,amvdec_avs2,amvdec_vp9,amvdec_mpeg12,amvdec_h265,amvdec_mh264,amvdec_h264,amvdec_avs,stream_input,decoder_common,firmware, Live 0x00000000 (O)
+tb_detect 20480 0 - Live 0x00000000 (O)
+
+--- WIFI / BT SETTINGS ---
+wifi_on=1
+scan_always=0
+loc_mode=3
+bt_on=0
+8: wlan0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc mq state UP group default qlen 1000
+    link/ether 2c:73:60:0e:0b:15 brd ff:ff:ff:ff:ff:ff
+    inet 192.168.100.9/24 brd 192.168.100.255 scope global wlan0
+       valid_lft forever preferred_lft forever
+    inet6 2001:16a2:f90b:9f00:ac4e:e914:6e82:f3fd/64 scope global temporary dynamic 
+       valid_lft 2289504369sec preferred_lft 2289504369sec
+
+--- DMESG (WiFi/SDIO/DVB) ---
+[  559.519141] type=1400 audit(1798580178.006:2257): avc: denied { getattr } for pid=3664 comm="b9dvbd" laddr=127.0.0.1 lport=8099 faddr=127.0.0.1 fport=56184 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=tcp_socket permissive=1
+[  559.536880] type=1400 audit(1798580178.054:2258): avc: denied { write } for pid=14834 comm="basename" path="/data/local/tmp/b9dvbd.log" dev="mmcblk0p13" ino=1198 scontext=u:r:toolbox:s0 tcontext=u:object_r:shell_data_file:s0 tclass=file permissive=1
+[  561.110389] RTL871X: rtw_signal_stat_timer_hdl(wlan0) signal_strength: 44, rssi:-56, signal_qual:100, num_signal_strength:19, num_signal_qual:19, on_cur_ch_ms:12108
+[  563.126345] RTL871X: rtw_signal_stat_timer_hdl(wlan0) signal_strength: 44, rssi:-56, signal_qual:100, num_signal_strength:18, num_signal_qual:18, on_cur_ch_ms:14124
+[  564.592193] RTL871X: cfg80211_rtw_scan(wlan0)
+[  564.598476] RTL871X: rtw_set_ps_mode(wlan0) Leave 802.11 power save - WIFI-LPS_CTRL_LEAVE
+[  564.602065] RTL871X: rtl8188e_set_FwPwrMode_cmd: Mode=0 SmartPS=2 UAPSD=0
+[  564.613811] RTL871X: SetHwReg8188E:(HW_VAR_CHECK_TXBUF)TXBUF Empty(1) in 0 ms
+[  564.615781] RTL871X: SetHwReg8188E(wlan0): [HW_VAR_MACID_SLEEP] macid=0, org reg_0x48c=0x00000000
+[  566.045038] RTL871X: SetHwReg8188E(wlan0): [HW_VAR_MACID_WAKEUP] macid=0, org reg_0x48c=0x00000001
+[  566.050156] RTL871X: survey done event(e) band:0 for wlan0
+[  566.054377] RTL871X: rtw_indicate_scan_done(wlan0)
+[  566.390665] RTL871X: rtw_set_ps_mode(wlan0) Enter 802.11 power save - WIFI-TRAFFIC_IDLE
+[  566.393212] RTL871X: rtl8188e_set_FwPwrMode_cmd: Mode=2 SmartPS=2 UAPSD=0
+[  568.058365] RTL871X: rtw_signal_stat_timer_hdl(wlan0) signal_strength: 44, rssi:-56, signal_qual:100, num_signal_strength:22, num_signal_qual:22, on_cur_ch_ms:2016
+[  568.407163] RTL871X: rtw_set_ps_mode(wlan0) Leave 802.11 power save - WIFI-TRAFFIC_BUSY
+[  568.409779] RTL871X: rtl8188e_set_FwPwrMode_cmd: Mode=0 SmartPS=2 UAPSD=0
+[  569.064252] type=1400 audit(1798580178.054:2258): avc: denied { write } for pid=14834 comm="basename" path="/data/local/tmp/b9dvbd.log" dev="mmcblk0p13" ino=1198 scontext=u:r:toolbox:s0 tcontext=u:object_r:shell_data_file:s0 tclass=file permissive=1
+[  569.081623] type=1400 audit(1798580187.598:2259): avc: denied { write } for pid=3664 comm="b9dvbd" name="fwmarkd" dev="tmpfs" ino=14346 scontext=u:r:init:s0 tcontext=u:object_r:fwmarkd_socket:s0 tclass=sock_file permissive=1
+[  569.169912] type=1400 audit(1798580187.598:2259): avc: denied { write } for pid=3664 comm="b9dvbd" name="fwmarkd" dev="tmpfs" ino=14346 scontext=u:r:init:s0 tcontext=u:object_r:fwmarkd_socket:s0 tclass=sock_file permissive=1
+[  570.070375] RTL871X: rtw_signal_stat_timer_hdl(wlan0) signal_strength: 44, rssi:-56, signal_qual:100, num_signal_strength:20, num_signal_qual:20, on_cur_ch_ms:4028
+[  570.422579] RTL871X: rtw_set_ps_mode(wlan0) Enter 802.11 power save - WIFI-TRAFFIC_IDLE
+[  570.425196] RTL871X: rtl8188e_set_FwPwrMode_cmd: Mode=2 SmartPS=2 UAPSD=0
+[  572.086380] RTL871X: rtw_signal_stat_timer_hdl(wlan0) signal_strength: 44, rssi:-56, signal_qual:100, num_signal_strength:19, num_signal_qual:19, on_cur_ch_ms:6044
+[  574.102358] RTL871X: rtw_signal_stat_timer_hdl(wlan0) signal_strength: 44, rssi:-56, signal_qual:100, num_signal_strength:18, num_signal_qual:18, on_cur_ch_ms:8060
+[  575.413617] type=1400 audit(1798580193.946:2278): avc: denied { write } for pid=3664 comm="b9dvbd" name="value" dev="sysfs" ino=21321 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[  576.118360] RTL871X: rtw_signal_stat_timer_hdl(wlan0) signal_strength: 44, rssi:-56, signal_qual:100, num_signal_strength:20, num_signal_qual:20, on_cur_ch_ms:10076
+[  578.134352] RTL871X: rtw_signal_stat_timer_hdl(wlan0) signal_strength: 44, rssi:-56, signal_qual:100, num_signal_strength:20, num_signal_qual:20, on_cur_ch_ms:12092
+[  580.150358] RTL871X: rtw_signal_stat_timer_hdl(wlan0) signal_strength: 44, rssi:-56, signal_qual:100, num_signal_strength:20, num_signal_qual:20, on_cur_ch_ms:14108
+[  580.509534] RTL871X: rtw_set_ps_mode(wlan0) Leave 802.11 power save - WIFI-TRAFFIC_BUSY
+[  580.512172] RTL871X: rtl8188e_set_FwPwrMode_cmd: Mode=0 SmartPS=2 UAPSD=0
+[  582.166372] RTL871X: rtw_signal_stat_timer_hdl(wlan0) signal_strength: 44, rssi:-56, signal_qual:100, num_signal_strength:18, num_signal_qual:18, on_cur_ch_ms:16124
+[  582.518579] RTL871X: rtw_set_ps_mode(wlan0) Enter 802.11 power save - WIFI-TRAFFIC_IDLE
+[  582.521113] RTL871X: rtl8188e_set_FwPwrMode_cmd: Mode=2 SmartPS=2 UAPSD=0
+[  582.736108] type=1400 audit(1798580201.254:2293): avc: denied { getattr } for pid=3664 comm="b9dvbd" path="/data/data/tv.b9.sat" dev="mmcblk0p13" ino=846 scontext=u:r:init:s0 tcontext=u:object_r:app_data_file:s0:c512,c768 tclass=dir permissive=1
+[  582.838115] type=1400 audit(1798580201.254:2293): avc: denied { getattr } for pid=3664 comm="b9dvbd" path="/data/data/tv.b9.sat" dev="mmcblk0p13" ino=846 scontext=u:r:init:s0 tcontext=u:object_r:app_data_file:s0:c512,c768 tclass=dir permissive=1
+[  584.182383] RTL871X: rtw_signal_stat_timer_hdl(wlan0) signal_strength: 44, rssi:-56, signal_qual:100, num_signal_strength:20, num_signal_qual:20, on_cur_ch_ms:18140
+[  585.579006] RTL871X: issue_addba_rsp(wlan0) ra=46:f2:1c:39:ed:b1 status=0, tid=0, size=16
+[  586.198370] RTL871X: rtw_signal_stat_timer_hdl(wlan0) signal_strength: 44, rssi:-56, signal_qual: 99, num_signal_strength:22, num_signal_qual:22, on_cur_ch_ms:20156
+[  588.214405] RTL871X: rtw_signal_stat_timer_hdl(wlan0) signal_strength: 44, rssi:-56, signal_qual:100, num_signal_strength:18, num_signal_qual:18, on_cur_ch_ms:22172
+[  588.574837] RTL871X: issue_del_ba_ex(wlan0) ra=46:f2:1c:39:ed:b1 reason=39, tid=0, initiator=0, acked, 1/3 in 4 ms
+[  590.230352] RTL871X: rtw_signal_stat_timer_hdl(wlan0) signal_strength: 44, rssi:-56, signal_qual:100, num_signal_strength:20, num_signal_qual:20, on_cur_ch_ms:24188
+[  590.699607] RTL871X: issue_addba_rsp(wlan0) ra=46:f2:1c:39:ed:b1 status=0, tid=0, size=16
+[  592.246359] RTL871X: rtw_signal_stat_timer_hdl(wlan0) signal_strength: 44, rssi:-56, signal_qual: 98, num_signal_strength:24, num_signal_qual:24, on_cur_ch_ms:26204
+[  594.262402] RTL871X: rtw_signal_stat_timer_hdl(wlan0) signal_strength: 44, rssi:-56, signal_qual:100, num_signal_strength:18, num_signal_qual:18, on_cur_ch_ms:28220
+[  596.278349] RTL871X: rtw_signal_stat_timer_hdl(wlan0) signal_strength: 44, rssi:-56, signal_qual: 99, num_signal_strength:21, num_signal_qual:21, on_cur_ch_ms:30236
+[  598.294361] RTL871X: rtw_signal_stat_timer_hdl(wlan0) signal_strength: 44, rssi:-56, signal_qual: 97, num_signal_strength:22, num_signal_qual:22, on_cur_ch_ms:32252
+[  600.310339] RTL871X: rtw_signal_stat_timer_hdl(wlan0) signal_strength: 44, rssi:-56, signal_qual:100, num_signal_strength:19, num_signal_qual:19, on_cur_ch_ms:34268
+[  600.669168] RTL871X: issue_del_ba_ex(wlan0) ra=46:f2:1c:39:ed:b1 reason=39, tid=0, initiator=0, acked, 1/3 in 0 ms
+[  602.326357] RTL871X: rtw_signal_stat_timer_hdl(wlan0) signal_strength: 45, rssi:-55, signal_qual:100, num_signal_strength:20, num_signal_qual:20, on_cur_ch_ms:36284
+[  604.342343] RTL871X: rtw_signal_stat_timer_hdl(wlan0) signal_strength: 46, rssi:-54, signal_qual:100, num_signal_strength:20, num_signal_qual:20, on_cur_ch_ms:38300
+[  606.358343] RTL871X: rtw_signal_stat_timer_hdl(wlan0) signal_strength: 46, rssi:-54, signal_qual:100, num_signal_strength:19, num_signal_qual:19, on_cur_ch_ms:40316
+[  608.374338] RTL871X: rtw_signal_stat_timer_hdl(wlan0) signal_strength: 45, rssi:-55, signal_qual:100, num_signal_strength:20, num_signal_qual:20, on_cur_ch_ms:42332
+[  610.390359] RTL871X: rtw_signal_stat_timer_hdl(wlan0) signal_strength: 45, rssi:-55, signal_qual:100, num_signal_strength:20, num_signal_qual:20, on_cur_ch_ms:44348
+[  612.406359] RTL871X: rtw_signal_stat_timer_hdl(wlan0) signal_strength: 44, rssi:-56, signal_qual:100, num_signal_strength:20, num_signal_qual:20, on_cur_ch_ms:46364
+[  614.422597] RTL871X: rtw_signal_stat_timer_hdl(wlan0) signal_strength: 44, rssi:-56, signal_qual:100, num_signal_strength:18, num_signal_qual:18, on_cur_ch_ms:48380
+[  616.438350] RTL871X: rtw_signal_stat_timer_hdl(wlan0) signal_strength: 44, rssi:-56, signal_qual:100, num_signal_strength:19, num_signal_qual:19, on_cur_ch_ms:50396
+[  618.454466] RTL871X: rtw_signal_stat_timer_hdl(wlan0) signal_strength: 44, rssi:-56, signal_qual:100, num_signal_strength:20, num_signal_qual:20, on_cur_ch_ms:52412
+[  620.136822] RTL871X: cfg80211_rtw_scan(wlan0)
+[  620.141858] RTL871X: rtw_set_ps_mode(wlan0) Leave 802.11 power save - WIFI-LPS_CTRL_LEAVE
+[  620.145122] RTL871X: rtl8188e_set_FwPwrMode_cmd: Mode=0 SmartPS=2 UAPSD=0
+[  620.158846] RTL871X: SetHwReg8188E:(HW_VAR_CHECK_TXBUF)TXBUF Empty(1) in 0 ms
+[  620.160976] RTL871X: SetHwReg8188E(wlan0): [HW_VAR_MACID_SLEEP] macid=0, org reg_0x48c=0x00000000
+[  621.593549] RTL871X: SetHwReg8188E(wlan0): [HW_VAR_MACID_WAKEUP] macid=0, org reg_0x48c=0x00000001
+[  621.598777] RTL871X: survey done event(12) band:0 for wlan0
+[  621.603004] RTL871X: rtw_indicate_scan_done(wlan0)
+[  622.488478] type=1400 audit(1798580240.878:2326): avc: denied { setopt } for pid=3664 comm="b9dvbd" laddr=127.0.0.1 lport=8099 faddr=127.0.0.1 fport=56204 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=tcp_socket permissive=1
+[  622.508762] type=1400 audit(1798580240.878:2326): avc: denied { setopt } for pid=3664 comm="b9dvbd" laddr=127.0.0.1 lport=8099 faddr=127.0.0.1 fport=56204 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=tcp_socket permissive=1
+[  622.528985] type=1400 audit(1798580240.878:2327): avc: denied { read } for pid=3664 comm="b9dvbd" laddr=127.0.0.1 lport=8099 faddr=127.0.0.1 fport=56204 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=tcp_socket permissive=1
+[  623.606352] RTL871X: rtw_signal_stat_timer_hdl(wlan0) signal_strength: 44, rssi:-56, signal_qual: 99, num_signal_strength:26, num_signal_qual:26, on_cur_ch_ms:2016
+[  624.854778] RTL871X: rtw_set_ps_mode(wlan0) Enter 802.11 power save - WIFI-TRAFFIC_IDLE
+[  624.857561] RTL871X: rtl8188e_set_FwPwrMode_cmd: Mode=2 SmartPS=2 UAPSD=0
+[  625.622345] RTL871X: rtw_signal_stat_timer_hdl(wlan0) signal_strength: 44, rssi:-56, signal_qual:100, num_signal_strength:20, num_signal_qual:20, on_cur_ch_ms:4032
+[  627.638392] RTL871X: rtw_signal_stat_timer_hdl(wlan0) signal_strength: 44, rssi:-56, signal_qual:100, num_signal_strength:19, num_signal_qual:19, on_cur_ch_ms:6048
+[  629.269782] type=1400 audit(1798580240.878:2327): avc: denied { read } for pid=3664 comm="b9dvbd" laddr=127.0.0.1 lport=8099 faddr=127.0.0.1 fport=56204 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=tcp_socket permissive=1
+[  629.654340] RTL871X: rtw_signal_stat_timer_hdl(wlan0) signal_strength: 44, rssi:-56, signal_qual:100, num_signal_strength:20, num_signal_qual:20, on_cur_ch_ms:8064
+[  631.670350] RTL871X: rtw_signal_stat_timer_hdl(wlan0) signal_strength: 44, rssi:-56, signal_qual:100, num_signal_strength:20, num_signal_qual:20, on_cur_ch_ms:10080
+[  633.171446] type=1400 audit(1798580251.662:2346): avc: denied { open } for pid=3796 comm="pool-4-thread-1" path="/sys/bus/sdio/devices" dev="sysfs" ino=7733 scontext=u:r:untrusted_app_27:s0:c512,c768 tcontext=u:object_r:sysfs:s0 tclass=dir permissive=1
+[  633.206293] type=1400 audit(1798580251.662:2346): avc: denied { open } for pid=3796 comm="pool-4-thread-1" path="/sys/bus/sdio/devices" dev="sysfs" ino=7733 scontext=u:r:untrusted_app_27:s0:c512,c768 tcontext=u:object_r:sysfs:s0 tclass=dir permissive=1
+[  633.686342] RTL871X: rtw_signal_stat_timer_hdl(wlan0) signal_strength: 44, rssi:-56, signal_qual:100, num_signal_strength:19, num_signal_qual:19, on_cur_ch_ms:12096
