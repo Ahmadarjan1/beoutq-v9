@@ -1,0 +1,135 @@
+================ beoutQ V9 BUILT-IN HW DUMP ================
+Date: 2026-12-29 23:26:34
+Model: S905X | Board: franklin | Android: 9
+Kernel: Linux version 4.9.113 (nayam@ubuntu-bionic-android-reference) (gcc version 6.3.1 20170109 (Linaro GCC 6.3-2017.02) ) #1 SMP PREEMPT Sun May 24 14:41:43 UTC 2020
+WiFi Summary: RTL8189ES_8179
+Tuner Summary: m88rs6060
+wlan0 exists: true
+
+--- SDIO DEVICES ---
+sdio:0001:1 -> 024c:8179 | sdio:c07v024Cd8179
+
+--- USB DEVICES ---
+1-1 -> 090c:1000 | Flash Disk
+
+--- I2C DEVICES ---
+0-0069 -> m88rs6060
+i2c-0 -> Meson I2C adapter
+
+--- /proc/modules ---
+b9s2x_fe 40960 0 - Live 0x00000000 (O)
+aml_hardware_dmx 131072 9 b9s2x_fe, Live 0x00000000 (O)
+8189es 1458176 0 - Live 0x00000000 (O)
+b9wifi 16384 0 - Live 0x00000000 (O)
+mali 290816 21 - Live 0x00000000 (O)
+encoder 45056 0 - Live 0x00000000 (O)
+amvdec_avs2 176128 0 - Live 0x00000000 (O)
+amvdec_vp9 135168 0 - Live 0x00000000 (O)
+amvdec_vc1 49152 0 - Live 0x00000000 (O)
+amvdec_real 32768 0 - Live 0x00000000 (O)
+amvdec_mmpeg4 32768 0 - Live 0x00000000 (O)
+amvdec_mpeg4 49152 0 - Live 0x00000000 (O)
+amvdec_mmpeg12 40960 0 - Live 0x00000000 (O)
+amvdec_mpeg12 81920 0 - Live 0x00000000 (O)
+amvdec_mmjpeg 24576 0 - Live 0x00000000 (O)
+amvdec_mjpeg 32768 0 - Live 0x00000000 (O)
+amvdec_h265 126976 0 - Live 0x00000000 (O)
+amvdec_h264mvc 49152 0 - Live 0x00000000 (O)
+amvdec_mh264 143360 0 - Live 0x00000000 (O)
+amvdec_h264 110592 0 - Live 0x00000000 (O)
+amvdec_avs 57344 0 - Live 0x00000000 (O)
+stream_input 151552 13 aml_hardware_dmx,amvdec_avs2,amvdec_vp9,amvdec_real,amvdec_mmpeg12,amvdec_mpeg12,amvdec_h265,amvdec_h264mvc,amvdec_mh264,amvdec_h264,amvdec_avs, Live 0x00000000 (O)
+decoder_common 143360 17 encoder,amvdec_avs2,amvdec_vp9,amvdec_vc1,amvdec_real,amvdec_mmpeg4,amvdec_mpeg4,amvdec_mmpeg12,amvdec_mpeg12,amvdec_mmjpeg,amvdec_mjpeg,amvdec_h265,amvdec_h264mvc,amvdec_mh264,amvdec_h264,amvdec_avs,stream_input, Live 0x00000000 (O)
+firmware 24576 18 encoder,amvdec_avs2,amvdec_vp9,amvdec_vc1,amvdec_real,amvdec_mmpeg4,amvdec_mpeg4,amvdec_mmpeg12,amvdec_mpeg12,amvdec_mmjpeg,amvdec_mjpeg,amvdec_h265,amvdec_h264mvc,amvdec_mh264,amvdec_h264,amvdec_avs,stream_input,decoder_common, Live 0x00000000 (O)
+media_clock 36864 12 aml_hardware_dmx,encoder,amvdec_avs2,amvdec_vp9,amvdec_mpeg12,amvdec_h265,amvdec_mh264,amvdec_h264,amvdec_avs,stream_input,decoder_common,firmware, Live 0x00000000 (O)
+tb_detect 20480 0 - Live 0x00000000 (O)
+
+--- WIFI / BT SETTINGS ---
+wifi_on=1
+scan_always=1
+loc_mode=3
+bt_on=0
+10: wlan0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc mq state UP group default qlen 1000
+    link/ether f0:85:c1:31:1d:44 brd ff:ff:ff:ff:ff:ff
+    inet 192.168.1.10/24 brd 192.168.1.255 scope global wlan0
+       valid_lft forever preferred_lft forever
+    inet6 fe80::f285:c1ff:fe31:1d44/64 scope link 
+       valid_lft forever preferred_lft forever
+
+--- DMESG (WiFi/SDIO/DVB) ---
+[ 3453.174830] RTL871X: wlan0: 1 DL RSVD page success! DLBcnCount:1, poll:1
+[ 3453.187230] RTL871X: =>mlmeext_joinbss_event_callback - End to Connection without 4-way
+[ 3453.244922] RTL871X: UpdateHalRAMask8188E => mac_id:0, rate_id:0, networkType:0x0b, mask:0x000fffff\x0a\x09 ==> rssi_level:2, rate_bitmap:0x000ff000
+[ 3454.995162] RTL871X: rtw_signal_stat_timer_hdl(wlan0) signal_strength: 21, rssi:-79, signal_qual: 57, num_signal_strength:25, num_signal_qual:25, on_cur_ch_ms:2380
+[ 3455.074817] RTL871X: cfg80211_rtw_add_key(wlan0) adding key for f4:f6:47:f3:7e:04
+[ 3455.085937] RTL871X: issue_addba_rsp(wlan0) ra=f4:f6:47:f3:7e:04 status=0, tid=6, size=16
+[ 3455.273634] RTL871X: UpdateHalRAMask8188E => mac_id:0, rate_id:0, networkType:0x0b, mask:0x000fffff\x0a\x09 ==> rssi_level:3, rate_bitmap:0x000ff015
+[ 3455.344148] RTL871X: cfg80211_rtw_set_default_key(wlan0) key_index=0, unicast=1, multicast=0
+[ 3455.345057] RTL871X: cfg80211_rtw_add_key(wlan0) adding key for   (null)
+[ 3455.346242] RTL871X: cfg80211_rtw_change_station(wlan0)
+[ 3455.424266] RTL871X: SetHwReg8188E, 4823, RCR= 700060ce 
+[ 3455.437012] RTL871X: cfg80211_rtw_set_power_mgmt(wlan0) enabled:0, timeout:-1
+[ 3455.627511] type=1400 audit(1798575967.944:3495): avc: granted { read open } for pid=11526 comm="b9dvbd" path="/dev/dvb0.demux0" dev="tmpfs" ino=32891 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 3455.627567] type=1400 audit(1798575968.448:3496): avc: granted { read } for pid=11526 comm="b9dvbd" name="dvb0.demux0" dev="tmpfs" ino=32891 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 3456.077707] RTL871X: issue_addba_rsp(wlan0) ra=f4:f6:47:f3:7e:04 status=0, tid=0, size=16
+[ 3456.225007] type=1400 audit(1798575969.044:3500): avc: granted { read } for pid=11526 comm="b9dvbd" name="dvb0.demux0" dev="tmpfs" ino=32891 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 3456.238632] type=1400 audit(1798575969.044:3501): avc: granted { read open } for pid=11526 comm="b9dvbd" path="/dev/dvb0.demux0" dev="tmpfs" ino=32891 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 3456.324368] type=1400 audit(1798575969.044:3501): avc: granted { read open } for pid=11526 comm="b9dvbd" path="/dev/dvb0.demux0" dev="tmpfs" ino=32891 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 3456.338845] type=1400 audit(1798575969.144:3502): avc: granted { read } for pid=11526 comm="b9dvbd" name="dvb0.demux0" dev="tmpfs" ino=32891 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 3456.357773] type=1400 audit(1798575969.144:3502): avc: granted { read } for pid=11526 comm="b9dvbd" name="dvb0.demux0" dev="tmpfs" ino=32891 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 3456.376355] type=1400 audit(1798575969.144:3503): avc: granted { read open } for pid=11526 comm="b9dvbd" path="/dev/dvb0.demux0" dev="tmpfs" ino=32891 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 3456.396198] type=1400 audit(1798575969.144:3503): avc: granted { read open } for pid=11526 comm="b9dvbd" path="/dev/dvb0.demux0" dev="tmpfs" ino=32891 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 3457.011154] RTL871X: rtw_signal_stat_timer_hdl(wlan0) signal_strength: 21, rssi:-79, signal_qual: 60, num_signal_strength:27, num_signal_qual:27, on_cur_ch_ms:4396
+[ 3457.660754] RTL871X: cfg80211_rtw_set_power_mgmt(wlan0) enabled:1, timeout:-1
+[ 3459.031160] RTL871X: rtw_signal_stat_timer_hdl(wlan0) signal_strength: 23, rssi:-77, signal_qual: 53, num_signal_strength:37, num_signal_qual:37, on_cur_ch_ms:6416
+[ 3459.291832] RTL871X: UpdateHalRAMask8188E => mac_id:0, rate_id:0, networkType:0x0b, mask:0x000fffff\x0a\x09 ==> rssi_level:2, rate_bitmap:0x000ff000
+[ 3461.043195] RTL871X: rtw_signal_stat_timer_hdl(wlan0) signal_strength: 23, rssi:-77, signal_qual: 58, num_signal_strength:24, num_signal_qual:24, on_cur_ch_ms:8428
+[ 3463.059149] RTL871X: rtw_signal_stat_timer_hdl(wlan0) signal_strength: 23, rssi:-77, signal_qual: 49, num_signal_strength:26, num_signal_qual:26, on_cur_ch_ms:10444
+[ 3464.925308] type=1400 audit(1798575972.744:3529): avc: granted { read open } for pid=11526 comm="b9dvbd" path="/dev/dvb0.demux0" dev="tmpfs" ino=32891 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 3464.943213] type=1400 audit(1798575977.744:3530): avc: granted { read } for pid=11526 comm="b9dvbd" name="dvb0.demux0" dev="tmpfs" ino=32891 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 3464.958640] type=1400 audit(1798575977.744:3530): avc: granted { read } for pid=11526 comm="b9dvbd" name="dvb0.demux0" dev="tmpfs" ino=32891 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 3464.977946] type=1400 audit(1798575977.744:3531): avc: granted { read open } for pid=11526 comm="b9dvbd" path="/dev/dvb0.demux0" dev="tmpfs" ino=32891 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 3465.025338] type=1400 audit(1798575977.744:3531): avc: granted { read open } for pid=11526 comm="b9dvbd" path="/dev/dvb0.demux0" dev="tmpfs" ino=32891 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 3465.039526] type=1400 audit(1798575977.844:3532): avc: granted { read } for pid=11526 comm="b9dvbd" name="dvb0.demux0" dev="tmpfs" ino=32891 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 3465.058501] type=1400 audit(1798575977.844:3532): avc: granted { read } for pid=11526 comm="b9dvbd" name="dvb0.demux0" dev="tmpfs" ino=32891 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 3465.075152] RTL871X: rtw_signal_stat_timer_hdl(wlan0) signal_strength: 22, rssi:-78, signal_qual: 56, num_signal_strength:17, num_signal_qual:17, on_cur_ch_ms:12460
+[ 3465.091902] type=1400 audit(1798575977.844:3533): avc: granted { read open } for pid=11526 comm="b9dvbd" path="/dev/dvb0.demux0" dev="tmpfs" ino=32891 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 3467.091154] RTL871X: rtw_signal_stat_timer_hdl(wlan0) signal_strength: 21, rssi:-79, signal_qual: 67, num_signal_strength:16, num_signal_qual:16, on_cur_ch_ms:14476
+[ 3467.381529] type=1400 audit(1798575977.844:3533): avc: granted { read open } for pid=11526 comm="b9dvbd" path="/dev/dvb0.demux0" dev="tmpfs" ino=32891 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 3467.397225] type=1400 audit(1798575980.200:3534): avc: denied { getattr } for pid=3737 comm="b9dvbd" laddr=127.0.0.1 lport=8099 faddr=127.0.0.1 fport=34050 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=tcp_socket permissive=1
+[ 3468.789307] RTL871X: cfg80211_rtw_scan(wlan0)
+[ 3468.789657] RTL871X: SetHwReg8188E:(HW_VAR_CHECK_TXBUF)TXBUF Empty(1) in 0 ms
+[ 3468.795978] RTL871X: SetHwReg8188E(wlan0): [HW_VAR_MACID_SLEEP] macid=0, org reg_0x48c=0x00000000
+[ 3470.222298] RTL871X: SetHwReg8188E(wlan0): [HW_VAR_MACID_WAKEUP] macid=0, org reg_0x48c=0x00000001
+[ 3470.227423] type=1400 audit(1798575982.544:3560): avc: granted { read open } for pid=11526 comm="b9dvbd" path="/dev/dvb0.demux0" dev="tmpfs" ino=32891 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 3470.245838] RTL871X: survey done event(b) band:0 for wlan0
+[ 3470.245972] RTL871X: rtw_indicate_scan_done(wlan0)
+[ 3470.256211] type=1400 audit(1798575983.048:3561): avc: granted { read } for pid=11526 comm="b9dvbd" name="dvb0.demux0" dev="tmpfs" ino=32891 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 3470.275338] type=1400 audit(1798575983.048:3561): avc: granted { read } for pid=11526 comm="b9dvbd" name="dvb0.demux0" dev="tmpfs" ino=32891 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 3470.293907] type=1400 audit(1798575983.048:3562): avc: granted { read open } for pid=11526 comm="b9dvbd" path="/dev/dvb0.demux0" dev="tmpfs" ino=32891 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 3470.825497] type=1400 audit(1798575983.048:3562): avc: granted { read open } for pid=11526 comm="b9dvbd" path="/dev/dvb0.demux0" dev="tmpfs" ino=32891 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 3470.840395] type=1400 audit(1798575983.644:3565): avc: granted { read } for pid=11526 comm="b9dvbd" name="dvb0.demux0" dev="tmpfs" ino=32891 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 3470.858854] type=1400 audit(1798575983.644:3565): avc: granted { read } for pid=11526 comm="b9dvbd" name="dvb0.demux0" dev="tmpfs" ino=32891 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 3470.877527] type=1400 audit(1798575983.644:3566): avc: granted { read open } for pid=11526 comm="b9dvbd" path="/dev/dvb0.demux0" dev="tmpfs" ino=32891 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 3470.925123] type=1400 audit(1798575983.644:3566): avc: granted { read open } for pid=11526 comm="b9dvbd" path="/dev/dvb0.demux0" dev="tmpfs" ino=32891 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 3470.939481] type=1400 audit(1798575983.744:3567): avc: granted { read } for pid=11526 comm="b9dvbd" name="dvb0.demux0" dev="tmpfs" ino=32891 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 3472.275147] RTL871X: rtw_signal_stat_timer_hdl(wlan0) signal_strength: 21, rssi:-79, signal_qual: 63, num_signal_strength:26, num_signal_qual:26, on_cur_ch_ms:2056
+[ 3474.291140] RTL871X: rtw_signal_stat_timer_hdl(wlan0) signal_strength: 21, rssi:-79, signal_qual: 64, num_signal_strength:18, num_signal_qual:18, on_cur_ch_ms:4072
+[ 3475.411596] RTL871X: rtw_set_ps_mode(wlan0) Enter 802.11 power save - WIFI-TRAFFIC_IDLE
+[ 3475.421323] RTL871X: rtl8188e_set_FwPwrMode_cmd: Mode=2 SmartPS=2 UAPSD=0
+[ 3476.307154] RTL871X: rtw_signal_stat_timer_hdl(wlan0) signal_strength: 21, rssi:-79, signal_qual: 62, num_signal_strength:19, num_signal_qual:19, on_cur_ch_ms:6088
+[ 3478.323136] RTL871X: rtw_signal_stat_timer_hdl(wlan0) signal_strength: 22, rssi:-78, signal_qual: 73, num_signal_strength:7, num_signal_qual:7, on_cur_ch_ms:8104
+[ 3478.391517] RTL871X: cfg80211_rtw_scan(wlan0)
+[ 3478.397278] RTL871X: rtw_set_ps_mode(wlan0) Leave 802.11 power save - WIFI-LPS_CTRL_LEAVE
+[ 3478.401479] RTL871X: rtl8188e_set_FwPwrMode_cmd: Mode=0 SmartPS=2 UAPSD=0
+[ 3478.409157] RTL871X: SetHwReg8188E:(HW_VAR_CHECK_TXBUF)TXBUF Empty(1) in 0 ms
+[ 3478.414753] RTL871X: SetHwReg8188E(wlan0): [HW_VAR_MACID_SLEEP] macid=0, org reg_0x48c=0x00000000
+[ 3479.747096] type=1400 audit(1798575983.744:3568): avc: granted { read open } for pid=11526 comm="b9dvbd" path="/dev/dvb0.demux0" dev="tmpfs" ino=32891 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 3479.762368] type=1400 audit(1798575992.564:3569): avc: granted { read } for pid=11526 comm="b9dvbd" name="dvb0.demux0" dev="tmpfs" ino=32891 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 3479.780995] type=1400 audit(1798575992.564:3569): avc: granted { read } for pid=11526 comm="b9dvbd" name="dvb0.demux0" dev="tmpfs" ino=32891 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 3479.799923] type=1400 audit(1798575992.564:3570): avc: granted { read open } for pid=11526 comm="b9dvbd" path="/dev/dvb0.demux0" dev="tmpfs" ino=32891 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 3479.841312] RTL871X: SetHwReg8188E(wlan0): [HW_VAR_MACID_WAKEUP] macid=0, org reg_0x48c=0x00000001
+[ 3479.848761] RTL871X: survey done event(d) band:0 for wlan0
+[ 3479.850558] RTL871X: rtw_indicate_scan_done(wlan0)
+[ 3481.741900] type=1400 audit(1798575992.564:3570): avc: granted { read open } for pid=11526 comm="b9dvbd" path="/dev/dvb0.demux0" dev="tmpfs" ino=32891 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 3481.809667] type=1400 audit(1798575994.560:3572): avc: denied { open } for pid=3912 comm="pool-4-thread-1" path="/sys/bus/sdio/devices" dev="sysfs" ino=7733 scontext=u:r:untrusted_app_27:s0:c512,c768 tcontext=u:object_r:sysfs:s0 tclass=dir permissive=1
