@@ -1,0 +1,110 @@
+================ beoutQ V9 BUILT-IN HW DUMP ================
+Date: 2026-12-29 13:50:01
+Model: S905X | Board: franklin | Android: 9
+Kernel: Linux version 4.9.113 (nayam@ubuntu-bionic-android-reference) (gcc version 6.3.1 20170109 (Linaro GCC 6.3-2017.02) ) #1 SMP PREEMPT Sun May 24 14:41:43 UTC 2020
+WiFi Summary: NotDetected
+Tuner Summary: m88rs6060
+wlan0 exists: false
+
+--- SDIO DEVICES ---
+
+--- USB DEVICES ---
+1-1 -> 1919:1919 | USB Receiver
+
+--- I2C DEVICES ---
+0-0069 -> m88rs6060
+i2c-0 -> Meson I2C adapter
+
+--- /proc/modules ---
+b9s2x_fe 40960 0 - Live 0x00000000 (O)
+aml_hardware_dmx 131072 6 b9s2x_fe, Live 0x00000000 (O)
+b9wifi 16384 0 - Live 0x00000000 (O)
+mali 290816 26 - Live 0x00000000 (O)
+encoder 45056 0 - Live 0x00000000 (O)
+amvdec_avs2 176128 0 - Live 0x00000000 (O)
+amvdec_vp9 135168 0 - Live 0x00000000 (O)
+amvdec_vc1 49152 0 - Live 0x00000000 (O)
+amvdec_real 32768 0 - Live 0x00000000 (O)
+amvdec_mmpeg4 32768 0 - Live 0x00000000 (O)
+amvdec_mpeg4 49152 0 - Live 0x00000000 (O)
+amvdec_mmpeg12 40960 0 - Live 0x00000000 (O)
+amvdec_mpeg12 81920 0 - Live 0x00000000 (O)
+amvdec_mmjpeg 24576 0 - Live 0x00000000 (O)
+amvdec_mjpeg 32768 0 - Live 0x00000000 (O)
+amvdec_h265 126976 0 - Live 0x00000000 (O)
+amvdec_h264mvc 49152 0 - Live 0x00000000 (O)
+amvdec_mh264 143360 0 - Live 0x00000000 (O)
+amvdec_h264 110592 0 - Live 0x00000000 (O)
+amvdec_avs 57344 0 - Live 0x00000000 (O)
+stream_input 151552 13 aml_hardware_dmx,amvdec_avs2,amvdec_vp9,amvdec_real,amvdec_mmpeg12,amvdec_mpeg12,amvdec_h265,amvdec_h264mvc,amvdec_mh264,amvdec_h264,amvdec_avs, Live 0x00000000 (O)
+decoder_common 143360 17 encoder,amvdec_avs2,amvdec_vp9,amvdec_vc1,amvdec_real,amvdec_mmpeg4,amvdec_mpeg4,amvdec_mmpeg12,amvdec_mpeg12,amvdec_mmjpeg,amvdec_mjpeg,amvdec_h265,amvdec_h264mvc,amvdec_mh264,amvdec_h264,amvdec_avs,stream_input, Live 0x00000000 (O)
+firmware 24576 18 encoder,amvdec_avs2,amvdec_vp9,amvdec_vc1,amvdec_real,amvdec_mmpeg4,amvdec_mpeg4,amvdec_mmpeg12,amvdec_mpeg12,amvdec_mmjpeg,amvdec_mjpeg,amvdec_h265,amvdec_h264mvc,amvdec_mh264,amvdec_h264,amvdec_avs,stream_input,decoder_common, Live 0x00000000 (O)
+media_clock 36864 12 aml_hardware_dmx,encoder,amvdec_avs2,amvdec_vp9,amvdec_mpeg12,amvdec_h265,amvdec_mh264,amvdec_h264,amvdec_avs,stream_input,decoder_common,firmware, Live 0x00000000 (O)
+tb_detect 20480 0 - Live 0x00000000 (O)
+
+--- WIFI / BT SETTINGS ---
+wifi_on=1
+scan_always=1
+loc_mode=3
+bt_on=0
+Device "wlan0" does not exist.
+
+--- DMESG (WiFi/SDIO/DVB) ---
+[ 2735.931223] type=1400 audit(1798544842.661:6076): avc: denied { read } for pid=3780 comm="b9dvbd" laddr=127.0.0.1 lport=8099 faddr=127.0.0.1 fport=43862 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=tcp_socket permissive=1
+[ 2735.951386] type=1400 audit(1798544842.661:6076): avc: denied { read } for pid=3780 comm="b9dvbd" laddr=127.0.0.1 lport=8099 faddr=127.0.0.1 fport=43862 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=tcp_socket permissive=1
+[ 2735.971221] type=1400 audit(1798544842.661:6077): avc: denied { accept } for pid=3780 comm="b9dvbd" laddr=127.0.0.1 lport=8099 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=tcp_socket permissive=1
+[ 2738.834837] DVB:ASYNC FIFO id=0, link to DMX0, start_addr 23200000, buf_size 524288,source value 0x3, factor 4
+[ 2741.763209] type=1400 audit(1798544845.673:6099): avc: granted { read } for pid=27794 comm="b9dvbd" name="dvb0.demux0" dev="tmpfs" ino=32850 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 2741.778876] type=1400 audit(1798544848.597:6114): avc: denied { connectto } for pid=3780 comm="b9dvbd" path="/dev/socket/fwmarkd" scontext=u:r:init:s0 tcontext=u:r:netd:s0 tclass=unix_stream_socket permissive=1
+[ 2744.948523] type=1400 audit(1798544848.597:6114): avc: denied { connectto } for pid=3780 comm="b9dvbd" path="/dev/socket/fwmarkd" scontext=u:r:init:s0 tcontext=u:r:netd:s0 tclass=unix_stream_socket permissive=1
+[ 2749.918698] type=1400 audit(1798544852.673:6123): avc: denied { write } for pid=3780 comm="b9dvbd" name="value" dev="sysfs" ino=21122 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[ 2758.439061] type=1400 audit(1798544864.237:6129): avc: denied { write } for pid=28978 comm="sed" path="/data/local/tmp/b9dvbd.log" dev="mmcblk0p15" ino=1132 scontext=u:r:toolbox:s0 tcontext=u:object_r:shell_data_file:s0 tclass=file permissive=1
+[ 2758.722165] type=1400 audit(1798544864.237:6129): avc: denied { write } for pid=28978 comm="sed" path="/data/local/tmp/b9dvbd.log" dev="mmcblk0p15" ino=1132 scontext=u:r:toolbox:s0 tcontext=u:object_r:shell_data_file:s0 tclass=file permissive=1
+[ 2758.749476] type=1400 audit(1798544865.553:6130): avc: denied { getopt } for pid=3780 comm="b9dvbd" laddr=127.0.0.1 lport=8099 faddr=127.0.0.1 fport=43930 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=tcp_socket permissive=1
+[ 2758.769828] type=1400 audit(1798544865.553:6130): avc: denied { getopt } for pid=3780 comm="b9dvbd" laddr=127.0.0.1 lport=8099 faddr=127.0.0.1 fport=43930 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=tcp_socket permissive=1
+[ 2758.789904] type=1400 audit(1798544865.553:6131): avc: denied { write } for pid=3780 comm="b9dvbd" name="fwmarkd" dev="tmpfs" ino=14211 scontext=u:r:init:s0 tcontext=u:object_r:fwmarkd_socket:s0 tclass=sock_file permissive=1
+[ 2761.867870] DVB:ASYNC FIFO id=0, link to DMX0, start_addr 23200000, buf_size 524288,source value 0x3, factor 4
+[ 2764.097010] type=1400 audit(1798544870.917:6415): avc: granted { read } for pid=29111 comm="b9dvbd" name="dvb0.demux0" dev="tmpfs" ino=32850 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 2764.116513] type=1400 audit(1798544870.917:6415): avc: granted { read } for pid=29111 comm="b9dvbd" name="dvb0.demux0" dev="tmpfs" ino=32850 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 2764.134641] type=1400 audit(1798544870.917:6416): avc: granted { read open } for pid=29111 comm="b9dvbd" path="/dev/dvb0.demux0" dev="tmpfs" ino=32850 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 2777.475472] type=1400 audit(1798544870.917:6416): avc: granted { read open } for pid=29111 comm="b9dvbd" path="/dev/dvb0.demux0" dev="tmpfs" ino=32850 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 2780.746699] type=1400 audit(1798544887.569:6420): avc: denied { write } for pid=3780 comm="b9dvbd" name="value" dev="sysfs" ino=21122 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[ 2780.765151] type=1400 audit(1798544887.569:6420): avc: denied { write } for pid=3780 comm="b9dvbd" name="value" dev="sysfs" ino=21122 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[ 2780.783527] type=1400 audit(1798544887.569:6421): avc: denied { open } for pid=3780 comm="b9dvbd" path="/sys/devices/platform/pinctrl@14/gpiochip0/gpio/gpio507/value" dev="sysfs" ino=21122 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[ 2789.494610] type=1400 audit(1798544887.569:6421): avc: denied { open } for pid=3780 comm="b9dvbd" path="/sys/devices/platform/pinctrl@14/gpiochip0/gpio/gpio507/value" dev="sysfs" ino=21122 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[ 2789.513083] type=1400 audit(1798544896.325:6422): avc: denied { getopt } for pid=3780 comm="b9dvbd" laddr=127.0.0.1 lport=8099 faddr=127.0.0.1 fport=43956 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=tcp_socket permissive=1
+[ 2789.534631] type=1400 audit(1798544896.325:6422): avc: denied { getopt } for pid=3780 comm="b9dvbd" laddr=127.0.0.1 lport=8099 faddr=127.0.0.1 fport=43956 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=tcp_socket permissive=1
+[ 2789.565198] type=1400 audit(1798544896.329:6423): avc: denied { write } for pid=3780 comm="b9dvbd" name="fwmarkd" dev="tmpfs" ino=14211 scontext=u:r:init:s0 tcontext=u:object_r:fwmarkd_socket:s0 tclass=sock_file permissive=1
+[ 2789.589103] type=1400 audit(1798544896.329:6423): avc: denied { write } for pid=3780 comm="b9dvbd" name="fwmarkd" dev="tmpfs" ino=14211 scontext=u:r:init:s0 tcontext=u:object_r:fwmarkd_socket:s0 tclass=sock_file permissive=1
+[ 2789.603854] type=1400 audit(1798544896.329:6424): avc: denied { connectto } for pid=3780 comm="b9dvbd" path="/dev/socket/fwmarkd" scontext=u:r:init:s0 tcontext=u:r:netd:s0 tclass=unix_stream_socket permissive=1
+[ 2789.622762] type=1400 audit(1798544896.329:6424): avc: denied { connectto } for pid=3780 comm="b9dvbd" path="/dev/socket/fwmarkd" scontext=u:r:init:s0 tcontext=u:r:netd:s0 tclass=unix_stream_socket permissive=1
+[ 2789.642203] type=1400 audit(1798544896.329:6425): avc: denied { setopt } for pid=3780 comm="b9dvbd" laddr=127.0.0.1 lport=8099 faddr=127.0.0.1 fport=43956 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=tcp_socket permissive=1
+[ 2789.661638] type=1400 audit(1798544896.329:6425): avc: denied { setopt } for pid=3780 comm="b9dvbd" laddr=127.0.0.1 lport=8099 faddr=127.0.0.1 fport=43956 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=tcp_socket permissive=1
+[ 2789.666471] DVB:ASYNC FIFO id=0, link to DMX0, start_addr 23200000, buf_size 524288,source value 0x3, factor 4
+[ 2789.695577] type=1400 audit(1798544896.329:6426): avc: denied { read } for pid=3780 comm="b9dvbd" laddr=127.0.0.1 lport=8099 faddr=127.0.0.1 fport=43956 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=tcp_socket permissive=1
+[ 2810.918088] type=1400 audit(1798544906.069:6489): avc: denied { open } for pid=3780 comm="b9dvbd" path="/sys/devices/platform/pinctrl@14/gpiochip0/gpio/gpio507/value" dev="sysfs" ino=21122 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[ 2810.936808] type=1400 audit(1798544917.749:6490): avc: denied { write } for pid=3780 comm="b9dvbd" name="fwmarkd" dev="tmpfs" ino=14211 scontext=u:r:init:s0 tcontext=u:object_r:fwmarkd_socket:s0 tclass=sock_file permissive=1
+[ 2810.956160] type=1400 audit(1798544917.749:6490): avc: denied { write } for pid=3780 comm="b9dvbd" name="fwmarkd" dev="tmpfs" ino=14211 scontext=u:r:init:s0 tcontext=u:object_r:fwmarkd_socket:s0 tclass=sock_file permissive=1
+[ 2810.976120] type=1400 audit(1798544917.749:6491): avc: denied { connectto } for pid=3780 comm="b9dvbd" path="/dev/socket/fwmarkd" scontext=u:r:init:s0 tcontext=u:r:netd:s0 tclass=unix_stream_socket permissive=1
+[ 2810.994763] type=1400 audit(1798544917.749:6491): avc: denied { connectto } for pid=3780 comm="b9dvbd" path="/dev/socket/fwmarkd" scontext=u:r:init:s0 tcontext=u:r:netd:s0 tclass=unix_stream_socket permissive=1
+[ 2811.013254] type=1400 audit(1798544917.753:6492): avc: denied { getattr } for pid=3780 comm="b9dvbd" laddr=127.0.0.1 lport=8099 faddr=127.0.0.1 fport=43974 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=tcp_socket permissive=1
+[ 2811.033711] type=1400 audit(1798544917.753:6492): avc: denied { getattr } for pid=3780 comm="b9dvbd" laddr=127.0.0.1 lport=8099 faddr=127.0.0.1 fport=43974 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=tcp_socket permissive=1
+[ 2811.053781] type=1400 audit(1798544917.753:6493): avc: denied { getattr } for pid=3780 comm="b9dvbd" path="/data/data/tv.b9.sat" dev="mmcblk0p15" ino=1149 scontext=u:r:init:s0 tcontext=u:object_r:app_data_file:s0:c512,c768 tclass=dir permissive=1
+[ 2811.086731] type=1400 audit(1798544917.753:6493): avc: denied { getattr } for pid=3780 comm="b9dvbd" path="/data/data/tv.b9.sat" dev="mmcblk0p15" ino=1149 scontext=u:r:init:s0 tcontext=u:object_r:app_data_file:s0:c512,c768 tclass=dir permissive=1
+[ 2811.108488] type=1400 audit(1798544917.753:6494): avc: denied { execute_no_trans } for pid=30598 comm="b9dvbd" path="/system/bin/sh" dev="mmcblk0p12" ino=487 scontext=u:r:init:s0 tcontext=u:object_r:shell_exec:s0 tclass=file permissive=1
+[ 2816.242777] type=1400 audit(1798544923.061:6777): avc: granted { read } for pid=30684 comm="b9dvbd" name="dvb0.demux0" dev="tmpfs" ino=32850 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 2816.262096] type=1400 audit(1798544923.061:6777): avc: granted { read } for pid=30684 comm="b9dvbd" name="dvb0.demux0" dev="tmpfs" ino=32850 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 2816.279594] type=1400 audit(1798544923.061:6778): avc: granted { read open } for pid=30684 comm="b9dvbd" path="/dev/dvb0.demux0" dev="tmpfs" ino=32850 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 2822.677311] type=1400 audit(1798544923.061:6778): avc: granted { read open } for pid=30684 comm="b9dvbd" path="/dev/dvb0.demux0" dev="tmpfs" ino=32850 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 2822.698809] DVB:ASYNC FIFO id=0, link to DMX0, start_addr 23200000, buf_size 524288,source value 0x3, factor 4
+[ 2822.699731] type=1400 audit(1798544929.529:6783): avc: granted { read } for pid=3780 comm="b9dvbd" name="dvb0.demux0" dev="tmpfs" ino=32850 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 2822.822448] DVB:ASYNC FIFO id=0, link to DMX0, start_addr 23200000, buf_size 524288,source value 0x3, factor 4
+[ 2824.715746] DVB:ASYNC FIFO id=0, link to DMX0, start_addr 23200000, buf_size 524288,source value 0x3, factor 4
+[ 2825.161177] DVB:ASYNC FIFO id=0, link to DMX0, start_addr 23200000, buf_size 524288,source value 0x3, factor 4
+[ 2827.577794] DVB:ASYNC FIFO id=0, link to DMX0, start_addr 23200000, buf_size 524288,source value 0x3, factor 4
+[ 2828.327850] type=1400 audit(1798544934.277:6847): avc: granted { read open } for pid=30758 comm="b9dvbd" path="/dev/dvb0.demux0" dev="tmpfs" ino=32850 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 2829.990463] DVB:ASYNC FIFO id=0, link to DMX0, start_addr 23200000, buf_size 524288,source value 0x3, factor 4
+[ 2829.990730] type=1400 audit(1798544936.821:6859): avc: granted { read } for pid=3780 comm="b9dvbd" name="dvb0.demux0" dev="tmpfs" ino=32850 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 2829.991011] type=1400 audit(1798544936.821:6859): avc: granted { read } for pid=3780 comm="b9dvbd" name="dvb0.demux0" dev="tmpfs" ino=32850 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 2829.991058] type=1400 audit(1798544936.821:6860): avc: granted { read open } for pid=3780 comm="b9dvbd" path="/dev/dvb0.demux0" dev="tmpfs" ino=32850 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
+[ 2830.122352] type=1400 audit(1798544936.821:6860): avc: granted { read open } for pid=3780 comm="b9dvbd" path="/dev/dvb0.demux0" dev="tmpfs" ino=32850 scontext=u:r:init:s0 tcontext=u:object_r:dvb_device:s0 tclass=chr_file
