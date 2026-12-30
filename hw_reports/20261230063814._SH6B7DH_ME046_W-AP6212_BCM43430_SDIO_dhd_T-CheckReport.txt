@@ -1,0 +1,149 @@
+================ beoutQ V9 HARDWARE DUMP ================
+Date: 2026-12-30 08:39:31
+Model: SH6B7DH_ME046
+Device: SH6B7DH_ME046
+Board: SH6B7DH_ME046
+Hardware: amlogic
+Product: SH6B7DH_ME046
+Android: 7.1.2 (SDK 25)
+Fingerprint: Android/SH6B7DH_ME046/SH6B7DH_ME046:7.1.2/NHG47L/20180404:user/release-keys
+Kernel: Linux version 3.14.29 (jenkins@builder2) (gcc version 4.9.2 20140904 (prerelease) (crosstool-NG linaro-1.13.1-4.9-2014.09 - Linaro GCC 4.9-2014.09) ) #1 SMP PREEMPT Mon Mar 19 16:37:20 CST 2018
+DT Compatible: 
+DT Model: 
+Cmdline: 
+
+--- SDIO DEVICES (Wi-Fi) ---
+sdio:0001:1 -> 02d0:a9a6 [AP6212 / BCM43430 (SDIO)] | sdio:c00v02D0dA9A6
+sdio:0001:2 -> 02d0:a9a6 [AP6212 / BCM43430 (SDIO)] | sdio:c00v02D0dA9A6
+
+--- USB DEVICES ---
+1-2 -> 6557:0021 |  USB DISK 2.0
+
+--- LOADED MODULES (/proc/modules) ---
+dwc_otg 282644 0 - Live 0x0000000000000000
+dwc3 18203 0 - Live 0x0000000000000000
+dhd 807843 0 - Live 0x0000000000000000 (O)
+cfg80211 373185 1 dhd, Live 0x0000000000000000
+ddr_window 4386 0 - Live 0x0000000000000000
+mali 228788 26 - Live 0x0000000000000000 (O)
+
+
+--- I2C DEVICES ---
+i2c-0 -> i2c_gpio.40
+i2c-2 -> aml_i2c_adap2
+i2c-3 -> aml_i2c_adap3
+0-0050 -> i2c-gpio-edid
+2-003d -> encryption_chip
+
+--- /dev/dvb* & /sys/class/dvb ---
+/dev/dvb0.net2
+/dev/dvb0.net1
+/dev/dvb0.net0
+/dev/dvb0.dvr2
+/dev/dvb0.dvr1
+/dev/dvb0.dvr0
+/dev/dvb0.dsc1
+/dev/dvb0.dsc0
+/dev/dvb0.demux2
+/dev/dvb0.demux1
+/dev/dvb0.demux0
+/dev/dvb0.frontend0
+/sys/class/dvb/dvb0.frontend0
+/sys/class/dvb/dvb0.demux0
+/sys/class/dvb/dvb0.demux1
+/sys/class/dvb/dvb0.demux2
+/sys/class/dvb/dvb0.dsc0
+/sys/class/dvb/dvb0.dsc1
+/sys/class/dvb/dvb0.dvr0
+/sys/class/dvb/dvb0.dvr1
+/sys/class/dvb/dvb0.dvr2
+/sys/class/dvb/dvb0.net0
+/sys/class/dvb/dvb0.net1
+/sys/class/dvb/dvb0.net2
+
+--- DEVICE TREE DVB/FE/WIFI NODES ---
+
+--- MODULE FILES (/vendor/lib/modules & /system/lib/modules) ---
+
+--- DMESG (Wi-Fi / DVB / Tuner / Fe) ---
+[    0.000000@0] Kernel command line: rootfstype=ramfs init=/init console=ttyS0,115200 no_console_suspend earlyprintk=aml-uart,0xc81004c0 ramoops.pstore_en=1 ramoops.record_size=0x8000 ramoops.console_size=0x4000 battery_enable=false internal_wifi_disable=false androidboot.selinux=permissive logo=osd1,loaded,0x3d800000,1080p60hz maxcpus=4 vout=1080p60hz,enable hdmimode=1080p60hz cvbsmode=576cvbs hdmitx=,rgb0 cvbsdrv=0 androidboot.firstboot=1 jtag=apao androidboot.hardware=amlogic mac=D4:CF:F9:0C:E4:BC androidboot.mac=D4:CF:F9:0C:E4:BC buildvariant=user
+[    0.133333@0] hw perfevents: enabled with arm/armv8-pmuv3 PMU driver, 7 counters available
+[    1.350854@0] register gxtv_demod demod driver
+[    1.351273@0] [amlatvdemod..]aml_atvdemod_init.
+[    1.354282@0] AVL6762: "register avl6762 demod driver"DS3103: register ds3103 demod driver
+[    1.442180@0] wifi: power_on_pin_OD = 0;
+[    1.445725@0] aml_wifi wifi.35: [wifi_dev_probe] no power_on_pin2
+[    1.451884@0] aml_wifi wifi.35: [pwm_double_channel_conf_dt] pwm phandle val=34;pwm-channel1=4;pwm-channel2=12
+[    1.461949@0] aml_wifi wifi.35: [pwm_double_channel_conf_dt] pwm_config1[0] = 30541
+[    1.469613@0] aml_wifi wifi.35: [pwm_double_channel_conf_dt] pwm_config2[0] = 30518
+[    1.477324@0] aml_wifi wifi.35: [pwm_double_channel_conf_dt] pwm_config1[1] = 15270
+[    1.485013@0] aml_wifi wifi.35: [pwm_double_channel_conf_dt] pwm_config2[1] = 15259
+[    1.492730@0] aml_wifi wifi.35: [pwm_double_channel_conf_dt] pwm_config1[2] = 6
+[    1.500063@0] aml_wifi wifi.35: [pwm_double_channel_conf_dt] pwm_config2[2] = 9
+[    1.507424@0] aml_wifi wifi.35: [pwm_double_channel_conf_dt] wifi pwm dt ok
+[    1.518514@1] aml_wifi wifi.35: [pwm_double_channel_conf] wifi pwm conf ok
+[    1.524244@1] aml_wifi wifi.35: [wifi_dev_probe] dhd_static_buf setup
+[    1.530765@1] Wifi: bcmdhd_init_wlan_mem: bcmdhd_init_wlan_mem: WIFI MEM Allocated
+[    1.538294@1] aml_wifi wifi.35: [wifi_dev_probe] interrupt_pin=241
+[    1.544513@1] aml_wifi wifi.35: [wifi_dev_probe] irq_num=100, irq_trigger_type=1
+[    1.551950@1] aml_wifi wifi.35: [wifi_dev_probe] power_on_pin=240
+[    1.558068@1] aml_wifi wifi.35: [wifi_dev_probe] clock_32k_pin=0
+[    1.564402@1] aml_wifi wifi.35: [wifi_setup_dt] wifi_setup_dt
+[    1.569918@1] aml_wifi wifi.35: [wifi_setup_dt] interrupt_pin(241)
+[    1.578858@1] aml_wifi wifi.35: [wifi_setup_dt] power_on_pin(240)
+[    2.213645@0] cx231xx: Cx231xx dvb Extension initialized
+[    2.719159@2] get property:                  pinname, str:sdio
+[    2.719210@2] sdio:pdata->caps = 7810f
+[    2.719212@2] sdio:pdata->caps2 = 0
+[    2.719216@2] sdio:pdata->pm_caps = 1
+[    3.117876@1] 0x000000fe:Y=fe,U=0,V=0
+[    3.118614@1] efusekeyname:        mac_wifi	offset:    12	size:     6
+[    3.127029@1] tvafe_drv_init: major 230
+[    3.127487@1] tvafe: tvafe_init.
+[    3.136372@1] aml dvb init
+[    3.136582@1] DVB: probe amlogic dvb driver
+[    3.136607@1] DVB: dmx rst ctl = ffffffc0601f3880
+[    3.136613@1] DVB: asyncfifo rst ctl = ffffffc0601f3680
+[    3.136619@1] DVB: ahbarb0 rst ctl = ffffffc0601f3480
+[    3.136626@1] DVB: uparsertop rst ctl = ffffffc0601f3280
+[    3.136633@1] DVB: ts0: serial
+[    3.136738@1] DVB: ts0_control: 0x800
+[    3.136741@1] DVB: ts0_invert: 0x0
+[    3.136743@1] DVB: ts1: serial
+[    3.136758@1] DVB: ts1_control: 0x800
+[    3.136760@1] DVB: ts1_invert: 0x1
+[    3.136767@1] DVB: registering new adapter (amlogic-dvb)
+[    3.137469@1] DVB: demux init
+[    3.138107@1] DVB: demux init
+[    3.139088@1] DVB: demux init
+[    3.139365@1] DVB:async fifo 0 buf size 524288, flush size 262144
+[    3.140221@1] FE: cannot find resource "tuner0"
+[    3.140226@1] FE: cannot find resource "atv_demod0"
+[    3.140259@1] FE: cannot find resource "dtv_demod0_tunerpower-gpios"
+[    3.140265@1] FE: cannot find resource "dtv_demod0_ant_power-gpios"
+[    3.140269@1] FE: cannot find resource "dtv_demod0_lnbpower-gpios"
+[    3.140272@1] FE: cannot find resource "dtv_demod0_antoverload-gpios"
+[    3.140275@1] FE: cannot find resource "dtv_demod0_highvoltage_gpio-gpi"
+[    3.140278@1] FE: cannot find resource "dtv_demod0_lnb_hz_gpio-gpios"
+[    3.140283@1] FE: cannot find resource "dtv_demod0_lock_led-gpios"
+[    3.140295@1] DS3103:  =========================demod init
+[    3.178494@1] FE: cannot find resource "tuner1"
+[    3.178497@1] FE: cannot find resource "atv_demod1"
+[    3.178500@1] FE: cannot find resource "dtv_demod1"
+[    3.178523@1] amlogic-dvb dvb.52: DVB: registering adapter 0 frontend 0 ()...
+[    3.182045@1] defendkey c8834500.defendkey: defendkey_devno:df00000
+[    3.182340@1] defendkey c8834500.defendkey: defendkey: device defendkey created ok
+[    3.182593@1] defendkey: driver init
+[    3.188223@1] remote: platform_data irq =228
+[    5.083026@1] Smartcard: INTR: 0x01fe0000
+[    6.065979@2] init: (Parsing init.amlogic.wifi.rc took 0.01s.)
+[   38.557135@0] accelerate: old buffer is: 1408
+[   38.668980@0] e2fsck: Pass 4: Checking reference counts
+[   39.123914@0] e2fsck: Pass 4: Checking reference counts
+[   39.138281@0] e2fsck: Block bitmap differences:  +(557056--557061) +(557063--557065) +557067 +557070 +557074 +(557076--557095) +(557097--557098) +(557100--557101) +557104 +557108 +(557110--557248) +(557250--557280) +(557282--557326) +(557328--557358) +(557360--557380) +(557389--557488) +557490 +(557492--557503) +(557506--557507) +557509 +557511 +557516 +(557521--557536) +(557538--557567) -557664 -(557728--557729) -557731 -557768 -557776 -557780 -557782 -(557794--557796) -557825 -557830 -(557856--557857) -557860 -(557e2fsck: Fix? yes
+[   39.380741@0] e2fsck: Pass 4: Checking reference counts
+[   39.937007@0] amlkey_init() storagekey_info.buffer=ffffff8001900000, storagekey_info.size = 40000!
+[   40.454074@0] fb: Frame buffer memory assigned at
+[   40.874293@0] fb: Frame buffer memory assigned at
+[   42.451272@0] DVB: demux0 smallsec buf disable
+
