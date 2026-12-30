@@ -1,0 +1,133 @@
+================ beoutQ V9 BUILT-IN HW DUMP ================
+Date: 2026-12-30 18:31:37
+Model: S905X | Board: franklin | Android: 9
+Kernel: Linux version 4.9.113 (nayam@ubuntu-bionic-android-reference) (gcc version 6.3.1 20170109 (Linaro GCC 6.3-2017.02) ) #1 SMP PREEMPT Sun May 24 14:41:43 UTC 2020
+WiFi Summary: RTL8189FS_f179
+Tuner Summary: m88rs6060
+wlan0 exists: false
+
+--- SDIO DEVICES ---
+sdio:0001:1 -> 024c:f179 | sdio:c07v024CdF179
+
+--- USB DEVICES ---
+
+--- I2C DEVICES ---
+0-0069 -> m88rs6060
+i2c-0 -> Meson I2C adapter
+
+--- /proc/modules ---
+8189fs 1703936 0 - Live 0x00000000 (O)
+b9s2x_fe 40960 0 - Live 0x00000000 (O)
+aml_hardware_dmx 131072 1 b9s2x_fe, Live 0x00000000 (O)
+b9wifi 16384 0 - Live 0x00000000 (O)
+mali 290816 41 - Live 0x00000000 (O)
+encoder 45056 0 - Live 0x00000000 (O)
+amvdec_avs2 176128 0 - Live 0x00000000 (O)
+amvdec_vp9 135168 0 - Live 0x00000000 (O)
+amvdec_vc1 49152 0 - Live 0x00000000 (O)
+amvdec_real 32768 0 - Live 0x00000000 (O)
+amvdec_mmpeg4 32768 0 - Live 0x00000000 (O)
+amvdec_mpeg4 49152 0 - Live 0x00000000 (O)
+amvdec_mmpeg12 40960 0 - Live 0x00000000 (O)
+amvdec_mpeg12 81920 0 - Live 0x00000000 (O)
+amvdec_mmjpeg 24576 0 - Live 0x00000000 (O)
+amvdec_mjpeg 32768 0 - Live 0x00000000 (O)
+amvdec_h265 126976 0 - Live 0x00000000 (O)
+amvdec_h264mvc 49152 0 - Live 0x00000000 (O)
+amvdec_mh264 143360 0 - Live 0x00000000 (O)
+amvdec_h264 110592 0 - Live 0x00000000 (O)
+amvdec_avs 57344 0 - Live 0x00000000 (O)
+stream_input 151552 11 aml_hardware_dmx,amvdec_avs2,amvdec_vp9,amvdec_real,amvdec_mmpeg12,amvdec_mpeg12,amvdec_h265,amvdec_h264mvc,amvdec_mh264,amvdec_h264,amvdec_avs, Live 0x00000000 (O)
+decoder_common 143360 17 encoder,amvdec_avs2,amvdec_vp9,amvdec_vc1,amvdec_real,amvdec_mmpeg4,amvdec_mpeg4,amvdec_mmpeg12,amvdec_mpeg12,amvdec_mmjpeg,amvdec_mjpeg,amvdec_h265,amvdec_h264mvc,amvdec_mh264,amvdec_h264,amvdec_avs,stream_input, Live 0x00000000 (O)
+firmware 24576 18 encoder,amvdec_avs2,amvdec_vp9,amvdec_vc1,amvdec_real,amvdec_mmpeg4,amvdec_mpeg4,amvdec_mmpeg12,amvdec_mpeg12,amvdec_mmjpeg,amvdec_mjpeg,amvdec_h265,amvdec_h264mvc,amvdec_mh264,amvdec_h264,amvdec_avs,stream_input,decoder_common, Live 0x00000000 (O)
+media_clock 36864 12 aml_hardware_dmx,encoder,amvdec_avs2,amvdec_vp9,amvdec_mpeg12,amvdec_h265,amvdec_mh264,amvdec_h264,amvdec_avs,stream_input,decoder_common,firmware, Live 0x00000000 (O)
+tb_detect 20480 0 - Live 0x00000000 (O)
+
+--- WIFI / BT SETTINGS ---
+wifi_on=1
+scan_always=1
+loc_mode=3
+bt_on=0
+Device "wlan0" does not exist.
+
+--- DMESG (WiFi/SDIO/DVB) ---
+[  465.956731] 8189fs: disagrees about version of symbol wiphy_new_nm
+[  465.963243] 8189fs: disagrees about version of symbol cfg80211_get_bss
+[  465.969687] 8189fs: disagrees about version of symbol sdio_readw
+[  465.975792] 8189fs: disagrees about version of symbol sdio_claim_host
+[  465.982354] 8189fs: disagrees about version of symbol __cfg80211_send_event_skb
+[  465.989763] 8189fs: disagrees about version of symbol init_net
+[  465.995728] 8189fs: disagrees about version of symbol cfg80211_disconnected
+[  466.002780] 8189fs: disagrees about version of symbol cfg80211_michael_mic_failure
+[  466.010435] 8189fs: disagrees about version of symbol skb_dequeue
+[  466.016689] 8189fs: disagrees about version of symbol cfg80211_ibss_joined
+[  466.023631] 8189fs: disagrees about version of symbol skb_copy_bits
+[  466.030013] 8189fs: disagrees about version of symbol skb_copy
+[  466.036020] 8189fs: disagrees about version of symbol netif_carrier_off
+[  466.042689] 8189fs: disagrees about version of symbol sdio_register_driver
+[  466.049662] 8189fs: disagrees about version of symbol sdio_readb
+[  466.055823] 8189fs: disagrees about version of symbol sdio_claim_irq
+[  466.062268] 8189fs: disagrees about version of symbol cfg80211_scan_done
+[  466.069111] 8189fs: disagrees about version of symbol cfg80211_roamed
+[  466.075646] 8189fs: disagrees about version of symbol cfg80211_put_bss
+[  466.082281] 8189fs: disagrees about version of symbol sdio_writesb
+[  466.088546] 8189fs: disagrees about version of symbol sdio_memcpy_toio
+[  466.095199] 8189fs: disagrees about version of symbol sdio_enable_func
+[  466.101878] 8189fs: disagrees about version of symbol skb_trim
+[  466.107796] 8189fs: disagrees about version of symbol dev_err
+[  466.113663] 8189fs: disagrees about version of symbol skb_push
+[  466.119609] 8189fs: disagrees about version of symbol sdio_set_block_size
+[  466.126613] 8189fs: disagrees about version of symbol cfg80211_unlink_bss
+[  466.133435] 8189fs: disagrees about version of symbol netif_carrier_on
+[  466.140159] 8189fs: disagrees about version of symbol cfg80211_inform_bss_frame_data
+[  466.148080] 8189fs: disagrees about version of symbol sdio_get_host_pm_caps
+[  466.154996] 8189fs: disagrees about version of symbol sdio_set_host_pm_flags
+[  466.162261] 8189fs: disagrees about version of symbol cfg80211_new_sta
+[  466.168787] 8189fs: disagrees about version of symbol alloc_etherdev_mqs
+[  466.175654] 8189fs: disagrees about version of symbol sdio_release_irq
+[  466.182273] 8189fs: disagrees about version of symbol sdio_release_host
+[  466.188966] 8189fs: disagrees about version of symbol __pskb_copy_fclone
+[  466.195867] 8189fs: disagrees about version of symbol __cfg80211_alloc_reply_skb
+[  466.203358] 8189fs: disagrees about version of symbol cfg80211_rx_mgmt
+[  466.209972] 8189fs: disagrees about version of symbol sdio_memcpy_fromio
+[  466.216732] 8189fs: disagrees about version of symbol wiphy_apply_custom_regulatory
+[  466.224490] 8189fs: disagrees about version of symbol sdio_writeb
+[  466.230798] 8189fs: disagrees about version of symbol sdio_writel
+[  466.236922] 8189fs: disagrees about version of symbol cfg80211_mgmt_tx_status
+[  466.244182] 8189fs: disagrees about version of symbol skb_queue_tail
+[  466.250638] 8189fs: disagrees about version of symbol sdio_writew
+[  466.256846] 8189fs: disagrees about version of symbol eth_type_trans
+[  466.273429] RTW: rtl8189fs v5.3.16_32695.20190327
+[  466.281070] ######platform_wifi_power_on:
+[  466.285219] aml_wifi wifi: [extern_wifi_set_enable] WIFI  Disable! 486
+[  466.801632] aml_wifi wifi: [extern_wifi_set_enable] WIFI  Enable! 486
+[  467.313652] sdio_reset_comm():
+[  467.314770] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[  467.317829] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[  467.324261] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:52
+[  467.331268] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[  467.336634] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[  467.343094] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:52
+[  467.353767] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[  467.355432] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[  467.361853] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:5
+[  467.368702] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[  467.374155] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[  467.380553] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:5
+[  467.387395] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[  467.392864] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[  467.399269] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:5
+[  467.406087] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[  467.411578] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[  467.417975] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:5
+[  467.423792] sdio: Error resetting SDIO communications (-110)
+[  467.429579] meson-mmc: [sdio_reinit] finish
+[  467.439622] meson-mmc: sdio: resp_timeout,vstat:0xa3ff2800,virqc:3fff
+[  467.445044] meson-mmc: sdio: err: wait for irq service, bus_fsm:0x8
+[  467.451461] meson-mmc: meson_mmc_irq_thread 2770 sdio: cmd:52
+[  467.457385] rtl8189fs: probe of sdio:0001:1 failed with error -110
+[  482.897817] type=1400 audit(1798644697.708:2054): avc: denied { write } for pid=3668 comm="b9dvbd" name="value" dev="sysfs" ino=21086 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[  482.916946] type=1400 audit(1798644697.708:2054): avc: denied { write } for pid=3668 comm="b9dvbd" name="value" dev="sysfs" ino=21086 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[  482.935060] type=1400 audit(1798644697.708:2055): avc: denied { open } for pid=3668 comm="b9dvbd" path="/sys/devices/platform/pinctrl@14/gpiochip0/gpio/gpio507/value" dev="sysfs" ino=21086 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[  482.958675] type=1400 audit(1798644697.708:2055): avc: denied { open } for pid=3668 comm="b9dvbd" path="/sys/devices/platform/pinctrl@14/gpiochip0/gpio/gpio507/value" dev="sysfs" ino=21086 scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[  483.056090] type=1400 audit(1798644697.712:2058): avc: denied { open } for pid=3848 comm="pool-4-thread-1" path="/sys/bus/sdio/devices" dev="sysfs" ino=7733 scontext=u:r:untrusted_app_27:s0:c512,c768 tcontext=u:object_r:sysfs:s0 tclass=dir permissive=1
