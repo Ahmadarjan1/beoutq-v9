@@ -2,13 +2,13 @@
   "items": [
     {
       "type": "ota",
-      "name": "beoutQ V9 Update v3.0 (2026-12-28)",
-      "version": "3.0 · 2026-12-28",
-      "date": "2026-12-28",
-      "desc": "إصلاح حفظ تقارير الفلاشة (fsync+sync) | إصلاح الشاشة السوداء عند التبديل بين 4K و 1080p | تطبيق الهاتف المدمج (/app) | مباريات اليوم بالأعلام | جميع إصلاحات v2.9 للواي فاي و .sdx",
-      "url": "https://raw.githubusercontent.com/Ahmadarjan1/beoutq-v9/main/ota/beoutq_v9_3.0.b9ota",
-      "sha256": "1e319fea14039066efb42728f89edbf2387c40b8f313716c35758d0eeef97260",
-      "size": 2860230
+      "name": "beoutQ V9 Update v3.1 (2027-01-02)",
+      "version": "3.1 · 2027-01-02",
+      "date": "2027-01-02",
+      "desc": "دعم شامل لشريحة واي فاي RTL8189FTV (024c:f179) مع الحفاظ الكامل على سرعة RTL8189ES وباقي الشرائح | تنبيه لأجهزة FTV: بعد التحديث افصل الكهرباء من الحيط 30 ثانية ثم أعد التشغيل",
+      "url": "https://raw.githubusercontent.com/Ahmadarjan1/beoutq-v9/main/ota/beoutq_v9_3.1.b9ota",
+      "sha256": "1deb1dea5c23fdf8f66a7387b063caf708ab4a71eb20b2445537a754a2dae90f",
+      "size": 3663798
     },
     {
       "type": "picons",
